@@ -14,9 +14,15 @@ Reply with JSON only, no markdown fences, in exactly this shape:
 
 function parseJson(text: string) {
   const cleaned = text.replace(/^```(?:json)?/i, "").replace(/```$/, "").trim();
+  if (!cleaned) throw new Error("Model returned an empty response");
   const start = cleaned.indexOf("{");
   const end = cleaned.lastIndexOf("}");
-  return JSON.parse(start >= 0 && end > start ? cleaned.slice(start, end + 1) : cleaned);
+  const candidate = start >= 0 && end > start ? cleaned.slice(start, end + 1) : cleaned;
+  try {
+    return JSON.parse(candidate);
+  } catch {
+    throw new Error(`Model reply was not valid JSON (len ${cleaned.length}): ${cleaned.slice(0, 200)}`);
+  }
 }
 
 export async function POST(req: Request) {
@@ -30,7 +36,7 @@ export async function POST(req: Request) {
     const raw = await chat([
       { role: "system", content: SYSTEM },
       { role: "user", content: situation },
-    ]);
+    ],2000);
     const plan = parseJson(raw);
 
     // 2) Sarvam-Translate — put the lesson in the learner's language
