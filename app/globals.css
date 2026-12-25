@@ -305,28 +305,3 @@ button:disabled {
   margin: 0 0 8px;
   white-space: pre-line;
 }
-
-/* ---------- Classes ---------- */
-.classes {
-  margin-top: 18px;
-  border-top: 1px solid #e5e7eb;
-  padding-top: 14px;
-}
-
-.class-item {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 8px 0;
-  border-top: 1px solid #e5e7eb;
-  font-size: 14px;
-}
-
-.class-item:first-of-type {
-  border-top: none;
-}
-
-.class-meta {
-  text-align: right;
-  white-space: nowrap;
-}

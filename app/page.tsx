@@ -1,7 +1,6 @@
 "use client";
 
 import { useRef, useState } from "react";
-import classesData from "@/data/classes.json";
 
 type Day = { title: string; summary: string };
 type Plan = {
@@ -14,6 +13,7 @@ type Plan = {
   audio: string; // base64 WAV from Bulbul
 };
 type Chant = { lines: string[]; linesInYourLanguage: string; audio: string };
+type DayLesson = { lessonInYourLanguage: string; audio: string };
 
 const LANGUAGES = [
   { code: "hi-IN", label: "Hindi" },
@@ -36,6 +36,8 @@ export default function Home() {
   const [status, setStatus] = useState("");
   const [day, setDay] = useState(0);
   const [lessonOpen, setLessonOpen] = useState(false);
+  const [dayLessons, setDayLessons] = useState<Record<number, DayLesson>>({});
+  const [dayLoading, setDayLoading] = useState(false);
   const [transcript, setTranscript] = useState("");
   const [chant, setChant] = useState<Chant | null>(null);
   const [chantStatus, setChantStatus] = useState("");
@@ -52,6 +54,7 @@ export default function Home() {
     setChant(null);
     setLessonOpen(false);
     setDay(0);
+    setDayLessons({});
     try {
       const res = await fetch("/api/skill", {
         method: "POST",
@@ -59,10 +62,40 @@ export default function Home() {
         body: JSON.stringify({ situation, language }),
       });
       if (!res.ok) throw new Error(await res.text());
-      setPlan(await res.json());
+      const data = await res.json();
+      setPlan(data);
+      setDayLessons({ 0: { lessonInYourLanguage: data.lessonInYourLanguage, audio: data.audio } });
       setStatus("");
     } catch (err) {
       setStatus("Something went wrong: " + (err instanceof Error ? err.message : "unknown error"));
+    }
+  }
+
+  async function openLesson(i: number) {
+    if (!plan) return;
+    setDay(i);
+    setLessonOpen(true);
+    if (dayLessons[i] || dayLoading) return;
+    setDayLoading(true);
+    try {
+      const res = await fetch("/api/day", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          skill: plan.skill,
+          day: i + 1,
+          title: plan.days[i]?.title,
+          summary: plan.days[i]?.summary,
+          language,
+        }),
+      });
+      if (!res.ok) throw new Error(await res.text());
+      const data: DayLesson = await res.json();
+      setDayLessons((m) => ({ ...m, [i]: data }));
+    } catch (err) {
+      setStatus("Could not load this day's lesson: " + (err instanceof Error ? err.message : "unknown error"));
+    } finally {
+      setDayLoading(false);
     }
   }
 
@@ -130,7 +163,6 @@ export default function Home() {
           <a href="#home" className="active">Home</a>
           <a href="#dashboard">Dashboard</a>
           <a href="#games">Interactive Games</a>
-          <a href="#classes">Classes</a>
         </nav>
         <div className="nav-right">
           <select
@@ -218,19 +250,25 @@ export default function Home() {
                 <div className="tag">Today · {plan.days[day]?.title}</div>
                 <p>{plan.days[day]?.summary}</p>
 
-                <button className="primary wide" onClick={() => setLessonOpen((v) => !v)}>
+                <button className="primary wide" onClick={() => openLesson(day)} disabled={dayLoading}>
                   <span>▶ Start lesson {day + 1}</span>
                   <span className="on-primary">in {langLabel}</span>
                 </button>
 
                 {lessonOpen && (
                   <div className="lesson-box">
-                    <p>{plan.lessonInYourLanguage}</p>
-                    <audio controls src={`data:audio/wav;base64,${plan.audio}`} style={{ width: "100%" }} />
-                    <button onClick={() => (recording === "answer" ? stopRec() : startRec("answer"))}>
-                      {recording === "answer" ? "Stop and transcribe" : "Say it back"}
-                    </button>
-                    {transcript && <p>Heard: {transcript}</p>}
+                    {dayLessons[day] ? (
+                      <>
+                        <p>{dayLessons[day].lessonInYourLanguage}</p>
+                        <audio controls src={`data:audio/wav;base64,${dayLessons[day].audio}`} style={{ width: "100%" }} />
+                        <button onClick={() => (recording === "answer" ? stopRec() : startRec("answer"))}>
+                          {recording === "answer" ? "Stop and transcribe" : "Say it back"}
+                        </button>
+                        {transcript && <p>Heard: {transcript}</p>}
+                      </>
+                    ) : (
+                      <p className="muted">Writing day {day + 1}…</p>
+                    )}
                   </div>
                 )}
 
@@ -248,24 +286,6 @@ export default function Home() {
                   </div>
                 )}
 
-                <div className="classes" id="classes">
-                  <div className="tag">📍 Classes near me <span className="muted">demo data</span></div>
-                  <p className="muted">
-                    Three {langLabel} classes within 4 km, ranked by rating and review sentiment.
-                  </p>
-                  {classesData.map((c) => (
-                    <div className="class-item" key={c.name}>
-                      <div>
-                        <b>{c.name}</b>
-                        <div className="muted">{c.area} · {c.distanceKm} km</div>
-                      </div>
-                      <div className="class-meta">
-                        <b>★ {c.rating}</b>
-                        <div className="muted">{c.reviews} reviews · {c.sentiment}</div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
               </div>
             </aside>
           )}
