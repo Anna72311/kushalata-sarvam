@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Sahaj Marathi Classes",
+    "area": "Kothrud, Pune",
+    "distanceKm": 1.4,
+    "rating": 4.8,
+    "reviews": 126,
+    "sentiment": "Positive"
+  },
+  {
+    "name": "Pune Bolu Marathi",
+    "area": "Deccan, Pune",
+    "distanceKm": 2.6,
+    "rating": 4.5,
+    "reviews": 84,
+    "sentiment": "Positive"
+  },
+  {
+    "name": "Aamhi Marathi Mandal",
+    "area": "Shivajinagar, Pune",
+    "distanceKm": 3.8,
+    "rating": 4.2,
+    "reviews": 57,
+    "sentiment": "Mixed"
+  }
+]
