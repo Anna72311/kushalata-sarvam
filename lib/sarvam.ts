@@ -24,11 +24,16 @@ export async function chat(messages: ChatMessage[], maxTokens = 900): Promise<st
       messages,
       temperature: 0.6,
       max_tokens: maxTokens,
+      reasoning_effort: "none",
     }),
   });
   if (!res.ok) throw new Error(`Sarvam 105B failed (${res.status}): ${await res.text()}`);
   const data = await res.json();
-  return data.choices?.[0]?.message?.content ?? "";
+  const msg = data.choices?.[0]?.message;
+  if (!msg?.content) {
+    throw new Error(`Sarvam returned empty content (finish_reason: ${data.choices?.[0]?.finish_reason})`);
+  }
+  return msg.content;
 }
 
 /** Sarvam-Translate — formal translation (POST /translate). */
