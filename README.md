@@ -73,3 +73,5 @@ scripts/smoke.mjs       key check from the terminal
 - `data/facts.json` with ~40 curated facts, so the "Did you know" line is never invented
 - Classes near me (demo dataset, sentiment per review)
 - Sarvam Vision: parse a course PDF into lesson text
+
+Live: https://kushalata.vercel.app 
