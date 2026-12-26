@@ -305,3 +305,96 @@ button:disabled {
   margin: 0 0 8px;
   white-space: pre-line;
 }
+
+/* ---------- Guidebook ---------- */
+.home-col {
+  max-width: 820px;
+}
+
+.lang-tabs {
+  display: flex;
+  gap: 10px;
+  margin: 18px 0 14px;
+}
+
+.lang-tabs button {
+  padding: 8px 18px;
+}
+
+.lang-tabs button.active {
+  background: #2f5d8a;
+  border-color: #2f5d8a;
+  color: #fff;
+}
+
+.note {
+  color: #5b6270;
+  font-size: 14px;
+  margin: 0 0 18px;
+}
+
+.guide-section {
+  border: 2px solid #16181d;
+  border-radius: 14px;
+  background: #fff;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.guide-section summary {
+  cursor: pointer;
+  padding: 12px 16px;
+  font-weight: 700;
+  list-style: none;
+}
+
+.guide-section summary::-webkit-details-marker {
+  display: none;
+}
+
+.guide-section summary::before {
+  content: "▸ ";
+  color: #2f5d8a;
+}
+
+.guide-section[open] summary::before {
+  content: "▾ ";
+}
+
+.phrase-list {
+  border-top: 1px solid #e5e7eb;
+}
+
+.phrase-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 16px;
+  border-top: 1px solid #eef0f3;
+}
+
+.phrase-row:first-child {
+  border-top: none;
+}
+
+.phrase-en {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.phrase-native {
+  font-size: 17px;
+  margin-top: 2px;
+}
+
+.hear-btn {
+  padding: 8px 14px;
+  border-radius: 999px;
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+.hear-btn:disabled {
+  opacity: 0.6;
+}
