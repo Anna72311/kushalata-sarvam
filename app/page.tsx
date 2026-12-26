@@ -11,6 +11,8 @@ type Plan = {
   while?: WhileSkill | WhileSkill[];
 };
 
+const LANGUAGE = "mr-IN";
+
 export default function Home() {
   const [situation, setSituation] = useState("I'm moving to Pune in March for a new job");
   const [plan, setPlan] = useState<Plan | null>(null);
@@ -32,7 +34,7 @@ export default function Home() {
       const res = await fetch("/api/skill", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ situation }),
+        body: JSON.stringify({ situation, language: LANGUAGE }),
       });
       if (!res.ok) throw new Error(await res.text());
       setPlan(await res.json());
