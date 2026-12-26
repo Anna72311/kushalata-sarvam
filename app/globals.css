@@ -403,3 +403,97 @@ button:disabled {
   background: #f7f0dd;
   border-color: #16181d;
 }
+
+/* ---------- Games & Dashboard ---------- */
+.game-card {
+  border: 2px solid #16181d;
+  border-radius: 16px;
+  padding: 18px 20px;
+  background: #fff;
+  margin-top: 8px;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.option {
+  text-align: left;
+  padding: 12px 14px;
+}
+
+.option.correct {
+  background: #d1fae5;
+  border-color: #059669;
+}
+
+.option.wrong {
+  background: #fee2e2;
+  border-color: #dc2626;
+}
+
+.timer {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2f5d8a;
+  margin: 8px 0 12px;
+}
+
+.chat {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.bubble {
+  padding: 10px 14px;
+  border-radius: 14px;
+  max-width: 85%;
+  line-height: 1.35;
+}
+
+.bubble.assistant {
+  background: #e8f0f9;
+  border: 1px solid #b9cfe6;
+  align-self: flex-start;
+}
+
+.bubble.user {
+  background: #f7f0dd;
+  border: 1px solid #d9cfa9;
+  align-self: flex-end;
+}
+
+.score-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.score-card {
+  border: 2px solid #16181d;
+  border-radius: 14px;
+  padding: 14px 16px;
+  background: #fff;
+}
+
+.score-value {
+  font-size: 26px;
+  font-weight: 700;
+  margin: 4px 0 2px;
+}
+
+.button-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: #2f5d8a;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}

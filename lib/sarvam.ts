@@ -12,7 +12,11 @@ function apiKey(): string {
 export type ChatMessage = { role: "system" | "user" | "assistant"; content: string };
 
 /** Sarvam 105B — chat completions (POST /v2/chat/completions). */
-export async function chat(messages: ChatMessage[], maxTokens = 900): Promise<string> {
+export async function chat(
+  messages: ChatMessage[],
+  maxTokens = 900,
+  model: "sarvam-105b" | "sarvam-105b-conversations" = "sarvam-105b",
+): Promise<string> {
   const res = await fetch(`${BASE}/v2/chat/completions`, {
     method: "POST",
     headers: {
@@ -20,7 +24,7 @@ export async function chat(messages: ChatMessage[], maxTokens = 900): Promise<st
       "Content-Type": "application/json",
     },
     body: JSON.stringify({
-      model: "sarvam-105b",
+      model,
       messages,
       temperature: 0.6,
       max_tokens: maxTokens,
@@ -36,12 +40,12 @@ export async function chat(messages: ChatMessage[], maxTokens = 900): Promise<st
   return msg.content;
 }
 
-/** Sarvam-Translate — formal translation (POST /translate). */
+/** Mayura / Sarvam-Translate — short-text translation (POST /translate). */
 export async function translate(
   input: string,
   sourceLanguageCode: string,
   targetLanguageCode: string,
-  model: "sarvam-translate:v1" | "mayura:v1" = "sarvam-translate:v1",
+  model: "sarvam-translate:v1" | "mayura:v1" = "mayura:v1",
 ): Promise<string> {
   const res = await fetch(`${BASE}/translate`, {
     method: "POST",
@@ -59,6 +63,30 @@ export async function translate(
   if (!res.ok) throw new Error(`Sarvam-Translate failed (${res.status}): ${await res.text()}`);
   const data = await res.json();
   return data.translated_text ?? "";
+}
+
+/** Sarvam Prism — decisions (POST /v2/systemone). Returns one answer per question id. */
+export type PrismQuestion = {
+  type: "noul" | "choice" | "score";
+  instructions?: string;
+  criteria?: Record<string, string> | string[];
+};
+
+export async function decide(
+  state: string,
+  questions: Record<string, PrismQuestion>,
+): Promise<Record<string, { type: string; choice?: string; confidence?: number; probabilities?: Record<string, number>; noul?: number; score?: number }>> {
+  const res = await fetch(`${BASE}/v2/systemone`, {
+    method: "POST",
+    headers: {
+      "api-subscription-key": apiKey(),
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({ model: "sarvam-prism", state, questions }),
+  });
+  if (!res.ok) throw new Error(`Sarvam Prism failed (${res.status}): ${await res.text()}`);
+  const data = await res.json();
+  return data.answers ?? {};
 }
 
 /** Bulbul — text to speech (POST /text-to-speech). Returns base64 WAV audio. */

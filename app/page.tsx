@@ -1,88 +1,246 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import guidebook from "@/data/guidebook.json";
+import { addScore } from "@/lib/scores";
 
-type Plan = {
-  skill: string;
-  why: string;
-  fact: string;
-  lesson: string;
-  days?: { title: string; summary: string }[];
-  while?: { skill: string; why: string; fact?: string }[];
-  lessonInYourLanguage: string;
-  audio: string; // base64 WAV from Bulbul
-};
-type Chant = { lines: string[]; linesInYourLanguage: string; audio: string };
+const LANGS = guidebook.languages.map((l) => ({ code: l.code, label: l.label }));
 
-const LANGUAGES = [
-  { code: "hi-IN", label: "Hindi" },
-  { code: "mr-IN", label: "Marathi" },
-  { code: "bn-IN", label: "Bengali" },
-  { code: "ta-IN", label: "Tamil" },
-  { code: "te-IN", label: "Telugu" },
-  { code: "kn-IN", label: "Kannada" },
-  { code: "ml-IN", label: "Malayalam" },
-  { code: "gu-IN", label: "Gujarati" },
-  { code: "pa-IN", label: "Punjabi" },
-  { code: "od-IN", label: "Odia" },
-  { code: "en-IN", label: "English" },
+type GameId = "listen" | "complete" | "conversation";
+const GAMES: { id: GameId; label: string; models: string }[] = [
+  { id: "listen", label: "Listen and pick", models: "Bulbul + Mayura" },
+  { id: "complete", label: "Complete the sentence", models: "105B + Saaras + Bulbul" },
+  { id: "conversation", label: "Final challenge", models: "105B Conversations + Saaras + Bulbul" },
 ];
 
-export default function Home() {
-  const [situation, setSituation] = useState("I'm moving to Pune in March for a new job");
+function normalize(s: string) {
+  return s
+    .toLowerCase()
+    .replace(/[.,!?।;:"'()\-]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+export default function GamesPage() {
   const [language, setLanguage] = useState("mr-IN");
-  const [plan, setPlan] = useState<Plan | null>(null);
+  const [game, setGame] = useState<GameId>("listen");
+
+  useEffect(() => {
+    const g = new URLSearchParams(window.location.search).get("game");
+    if (g === "listen" || g === "complete" || g === "conversation") setGame(g);
+  }, []);
+
+  return (
+    <>
+      <header className="topbar">
+        <div className="brand">कुशलता · Kuśalatā</div>
+        <nav className="navlinks">
+          <a href="/">Home</a>
+          <a href="/dashboard">Dashboard</a>
+          <a href="/games" className="active">Interactive Games</a>
+          <a href="/guidebook">The Traveller&apos;s guidebook</a>
+        </nav>
+        <div className="nav-right">
+          <div className="avatar">A</div>
+        </div>
+      </header>
+
+      <main className="wrap">
+        <section className="home-col">
+          <h1>Interactive Games</h1>
+          <p className="sub">Practise your phrases — listen, speak and hold a conversation.</p>
+
+          <div className="lang-tabs">
+            {LANGS.map((l) => (
+              <button
+                key={l.code}
+                className={l.code === language ? "active" : ""}
+                onClick={() => setLanguage(l.code)}
+              >
+                {l.label}
+              </button>
+            ))}
+          </div>
+
+          <div className="lang-tabs">
+            {GAMES.map((g) => (
+              <button key={g.id} className={g.id === game ? "active" : ""} onClick={() => setGame(g.id)}>
+                {g.label}
+              </button>
+            ))}
+          </div>
+
+          {game === "listen" && <ListenGame language={language} />}
+          {game === "complete" && <CompleteGame language={language} />}
+          {game === "conversation" && <ConversationGame language={language} />}
+        </section>
+      </main>
+    </>
+  );
+}
+
+/* ---------------- 1. Listen and pick ---------------- */
+
+type ListenQ = {
+  audio: string;
+  options: string[];
+  answerIndex: number;
+  meaning: string;
+  meaningInYourLanguage: string;
+  native: string;
+  say: string;
+};
+
+function ListenGame({ language }: { language: string }) {
+  const [q, setQ] = useState<ListenQ | null>(null);
+  const [picked, setPicked] = useState<number | null>(null);
   const [status, setStatus] = useState("");
-  const [lessonOpen, setLessonOpen] = useState(false);
-  const [transcript, setTranscript] = useState("");
-  const [chant, setChant] = useState<Chant | null>(null);
-  const [chantStatus, setChantStatus] = useState("");
-  const [recording, setRecording] = useState<null | "situation" | "answer">(null);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+
+  function play(audio: string) {
+    const el = audioRef.current;
+    if (el) {
+      el.src = `data:audio/wav;base64,${audio}`;
+      el.play().catch(() => {});
+    }
+  }
+
+  async function next() {
+    setStatus("Loading a phrase…");
+    setPicked(null);
+    setQ(null);
+    try {
+      const res = await fetch("/api/game/listen", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ language }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error ?? "failed");
+      setQ(data);
+      setStatus("");
+      play(data.audio);
+    } catch (err) {
+      setStatus("Could not load a phrase: " + (err instanceof Error ? err.message : "unknown error"));
+    }
+  }
+
+  useEffect(() => {
+    next();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [language]);
+
+  function choose(i: number) {
+    if (picked !== null || !q) return;
+    setPicked(i);
+    addScore({ activity: "listen", correct: i === q.answerIndex ? 1 : 0, total: 1, at: Date.now() });
+  }
+
+  return (
+    <div className="game-card">
+      <div className="tag">LISTEN AND PICK</div>
+      <p className="muted">Hear a phrase, then choose what it means.</p>
+
+      {status && <div className="status">{status}</div>}
+
+      {q && (
+        <>
+          <button className="primary wide" onClick={() => play(q.audio)}>
+            <span>▶ Play the phrase</span>
+          </button>
+
+          <div className="options">
+            {q.options.map((o, i) => (
+              <button
+                key={o + i}
+                className={
+                  "option" +
+                  (picked !== null
+                    ? i === q.answerIndex
+                      ? " correct"
+                      : i === picked
+                        ? " wrong"
+                        : ""
+                    : "")
+                }
+                onClick={() => choose(i)}
+                disabled={picked !== null}
+              >
+                {o}
+              </button>
+            ))}
+          </div>
+
+          {picked !== null && (
+            <div className="lesson-box">
+              <p>
+                {picked === q.answerIndex ? "Correct!" : "Not quite."} The phrase is <b>{q.native}</b> — {q.say}
+              </p>
+              <p className="muted">In your language: {q.meaningInYourLanguage}</p>
+              <button className="primary" onClick={next}>Next phrase →</button>
+            </div>
+          )}
+        </>
+      )}
+
+      <audio ref={audioRef} style={{ display: "none" }} />
+    </div>
+  );
+}
+
+/* ---------------- 2. Complete the sentence ---------------- */
+
+type CompleteQ = { sentence: string; answer: string; english: string; audio: string };
+
+function CompleteGame({ language }: { language: string }) {
+  const [q, setQ] = useState<CompleteQ | null>(null);
+  const [status, setStatus] = useState("");
+  const [recording, setRecording] = useState(false);
+  const [heard, setHeard] = useState("");
+  const [result, setResult] = useState<boolean | null>(null);
   const recorderRef = useRef<MediaRecorder | null>(null);
   const chunksRef = useRef<Blob[]>([]);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
 
-  const langLabel = LANGUAGES.find((l) => l.code === language)?.label ?? "your language";
+  function play() {
+    const el = audioRef.current;
+    if (el && q) {
+      el.src = `data:audio/wav;base64,${q.audio}`;
+      el.play().catch(() => {});
+    }
+  }
 
-  async function getSkill() {
-    setStatus("Thinking…");
-    setPlan(null);
-    setTranscript("");
-    setChant(null);
-    setLessonOpen(false);
+  async function next() {
+    setStatus("Writing a sentence…");
+    setQ(null);
+    setHeard("");
+    setResult(null);
     try {
-      const res = await fetch("/api/skill", {
+      const res = await fetch("/api/game/complete", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ situation, language }),
+        body: JSON.stringify({ language }),
       });
-      if (!res.ok) throw new Error(await res.text());
-      setPlan(await res.json());
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error ?? "failed");
+      setQ(data);
       setStatus("");
     } catch (err) {
-      setStatus("Something went wrong: " + (err instanceof Error ? err.message : "unknown error"));
+      setStatus("Could not load a sentence: " + (err instanceof Error ? err.message : "unknown error"));
     }
   }
 
-  async function makeChant() {
-    if (!plan) return;
-    setChantStatus("Writing your chant…");
-    setChant(null);
-    try {
-      const res = await fetch("/api/chant", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ skill: plan.skill, language }),
-      });
-      if (!res.ok) throw new Error(await res.text());
-      setChant(await res.json());
-      setChantStatus("");
-    } catch (err) {
-      setChantStatus("Could not make a chant: " + (err instanceof Error ? err.message : "unknown error"));
-    }
-  }
+  useEffect(() => {
+    next();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [language]);
 
-  async function startRec(target: "situation" | "answer") {
-    if (recording) return;
+  async function toggleRec() {
+    const rec = recorderRef.current;
+    if (rec && rec.state === "recording") {
+      rec.stop();
+      return;
+    }
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
       const mr = new MediaRecorder(stream);
@@ -90,152 +248,221 @@ export default function Home() {
       mr.ondataavailable = (e) => chunksRef.current.push(e.data);
       mr.onstop = async () => {
         stream.getTracks().forEach((t) => t.stop());
-        setRecording(null);
+        setRecording(false);
         const blob = new Blob(chunksRef.current, { type: "audio/webm" });
         const form = new FormData();
         form.append("audio", blob, "audio.webm");
-        form.append("language_code", target === "situation" ? "en-IN" : language);
+        form.append("language_code", language);
         setStatus("Transcribing…");
         try {
           const res = await fetch("/api/listen", { method: "POST", body: form });
           const data = await res.json();
           if (!res.ok) throw new Error(data.error ?? "could not transcribe");
-          if (target === "situation") setSituation(data.transcript);
-          else setTranscript(data.transcript);
+          const transcript: string = data.transcript ?? "";
+          setHeard(transcript);
+          const t = normalize(transcript);
+          const a = normalize(q?.answer ?? "");
+          const ok = !!t && !!a && (t.includes(a) || a.includes(t));
+          setResult(ok);
+          addScore({ activity: "complete", correct: ok ? 1 : 0, total: 1, at: Date.now() });
         } catch {
           setStatus("Could not transcribe.");
+          return;
         }
         setStatus("");
       };
       mr.start();
       recorderRef.current = mr;
-      setRecording(target);
+      setRecording(true);
     } catch {
       setStatus("Microphone permission was blocked.");
     }
   }
 
-  function stopRec() {
-    recorderRef.current?.stop();
+  return (
+    <div className="game-card">
+      <div className="tag">COMPLETE THE SENTENCE</div>
+      <p className="muted">Hear the sentence, then speak the missing word.</p>
+
+      {status && <div className="status">{status}</div>}
+
+      {q && (
+        <>
+          <p className="phrase-native">{q.sentence}</p>
+          <button className="wide" onClick={play}>
+            <span>▶ Hear the sentence</span>
+          </button>
+
+          <button
+            className="primary wide"
+            onClick={toggleRec}
+            disabled={result !== null}
+          >
+            <span>{recording ? "Stop and check" : "Speak the missing word"}</span>
+          </button>
+
+          {heard && <p className="muted">Heard: {heard}</p>}
+
+          {result !== null && (
+            <div className="lesson-box">
+              <p>{result ? "Correct!" : "Not quite."} The missing word is <b>{q.answer}</b>.</p>
+              <p className="muted">{q.english}</p>
+              <button className="primary" onClick={next}>Next sentence →</button>
+            </div>
+          )}
+        </>
+      )}
+
+      <audio ref={audioRef} style={{ display: "none" }} />
+    </div>
+  );
+}
+
+/* ---------------- 3. Final challenge: 2-minute conversation ---------------- */
+
+type Turn = { role: "user" | "assistant"; content: string };
+
+function ConversationGame({ language }: { language: string }) {
+  const [turns, setTurns] = useState<Turn[]>([]);
+  const [seconds, setSeconds] = useState(120);
+  const [running, setRunning] = useState(false);
+  const [status, setStatus] = useState("");
+  const [recording, setRecording] = useState(false);
+  const recorderRef = useRef<MediaRecorder | null>(null);
+  const chunksRef = useRef<Blob[]>([]);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const turnsRef = useRef<Turn[]>([]);
+
+  function updateTurns(t: Turn[]) {
+    turnsRef.current = t;
+    setTurns(t);
+  }
+
+  function playAudio(audio: string) {
+    const el = audioRef.current;
+    if (el) {
+      el.src = `data:audio/wav;base64,${audio}`;
+      el.play().catch(() => {});
+    }
+  }
+
+  async function ask(history: Turn[]) {
+    setStatus("Thinking…");
+    try {
+      const res = await fetch("/api/game/conversation", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ language, history }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error ?? "failed");
+      updateTurns([...history, { role: "assistant", content: data.reply }]);
+      setStatus("");
+      playAudio(data.audio);
+    } catch (err) {
+      setStatus("Something went wrong: " + (err instanceof Error ? err.message : "unknown error"));
+    }
+  }
+
+  async function start() {
+    updateTurns([]);
+    setSeconds(120);
+    setRunning(true);
+    await ask([]);
+  }
+
+  useEffect(() => {
+    if (!running) return;
+    if (seconds <= 0) {
+      setRunning(false);
+      const spoken = turnsRef.current.filter((t) => t.role === "user").length;
+      addScore({ activity: "conversation", correct: spoken, total: 6, at: Date.now() });
+      return;
+    }
+    const id = setTimeout(() => setSeconds((s) => s - 1), 1000);
+    return () => clearTimeout(id);
+  }, [running, seconds]);
+
+  async function toggleRec() {
+    const rec = recorderRef.current;
+    if (rec && rec.state === "recording") {
+      rec.stop();
+      return;
+    }
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      const mr = new MediaRecorder(stream);
+      chunksRef.current = [];
+      mr.ondataavailable = (e) => chunksRef.current.push(e.data);
+      mr.onstop = async () => {
+        stream.getTracks().forEach((t) => t.stop());
+        setRecording(false);
+        const blob = new Blob(chunksRef.current, { type: "audio/webm" });
+        const form = new FormData();
+        form.append("audio", blob, "audio.webm");
+        form.append("language_code", language);
+        setStatus("Transcribing…");
+        try {
+          const res = await fetch("/api/listen", { method: "POST", body: form });
+          const data = await res.json();
+          if (!res.ok) throw new Error(data.error ?? "could not transcribe");
+          const transcript: string = data.transcript ?? "";
+          const history: Turn[] = [...turnsRef.current, { role: "user", content: transcript }];
+          updateTurns(history);
+          await ask(history);
+        } catch {
+          setStatus("Could not transcribe.");
+        }
+      };
+      mr.start();
+      recorderRef.current = mr;
+      setRecording(true);
+    } catch {
+      setStatus("Microphone permission was blocked.");
+    }
   }
 
   return (
-    <>
-      <header className="topbar">
-        <div className="brand">कुशलता · Kuśalatā</div>
-        <nav className="navlinks">
-          <a href="/" className="active">Home</a>
-          <a href="#dashboard">Dashboard</a>
-          <a href="#games">Interactive Games</a>
-          <a href="/guidebook">The Traveller&apos;s guidebook</a>
-        </nav>
-        <div className="nav-right">
-          <select
-            aria-label="Teach me in"
-            className="lang-select"
-            value={language}
-            onChange={(e) => setLanguage(e.target.value)}
-          >
-            {LANGUAGES.map((l) => (
-              <option key={l.code} value={l.code}>
-                {l.label}
-              </option>
-            ))}
-          </select>
-          <div className="avatar">A</div>
-        </div>
-      </header>
+    <div className="game-card">
+      <div className="tag">FINAL CHALLENGE · TWO-MINUTE CONVERSATION</div>
+      <p className="muted">Hold a two-minute conversation in the language you are learning.</p>
 
-      <main className="wrap">
-        <section className="home-col">
-          <h1>What&apos;s changing in 2026?</h1>
-          <p className="sub">A move, a new job, a trip. One sentence is enough.</p>
+      {status && <div className="status">{status}</div>}
 
-          <div className="prompt-row">
-            <input
-              id="situation"
-              value={situation}
-              onChange={(e) => setSituation(e.target.value)}
-              placeholder="I'm moving to Pune in March for a new job"
-            />
-            <button onClick={() => (recording === "situation" ? stopRec() : startRec("situation"))}>
-              {recording === "situation" ? "Stop" : "Speak it"}
-            </button>
-            <button className="primary" onClick={getSkill} disabled={status === "Thinking…"}>
-              Show me →
-            </button>
+      {!running && turns.length === 0 && (
+        <button className="primary wide" onClick={start}>
+          <span>▶ Start the two-minute challenge</span>
+        </button>
+      )}
+
+      {running && (
+        <>
+          <div className="timer">
+            {Math.floor(seconds / 60)}:{String(seconds % 60).padStart(2, "0")} left
           </div>
 
-          <div className="status">{status}</div>
-
-          {plan && (
-            <>
-              <div className="divider"><span>YOUR 2026 SKILL</span></div>
-
-              <div className="skill-card">
-                <h2>◎ {plan.skill}</h2>
-                <p><b>Why:</b> {plan.why}</p>
-                <div className="progress-row">
-                  <div className="bar">
-                    <div style={{ width: `${100 / Math.max(plan.days?.length || 5, 1)}%` }} />
-                  </div>
-                  <span className="muted">Day 1 of {plan.days?.length || 5}</span>
-                </div>
+          <div className="chat">
+            {turns.map((t, i) => (
+              <div key={i} className={"bubble " + t.role}>
+                {t.content}
               </div>
+            ))}
+          </div>
 
-              <div className="fact-card">
-                <div className="tag">DID YOU KNOW</div>
-                <p>{plan.fact}</p>
-              </div>
+          <button className="primary wide" onClick={toggleRec}>
+            <span>{recording ? "Stop and send" : "Speak your reply"}</span>
+          </button>
+        </>
+      )}
 
-              {plan.while?.length ? (
-                <>
-                  <div className="divider"><span>WHILE YOU&apos;RE THERE</span></div>
-                  {plan.while.map((w) => (
-                    <div className="skill-card while-card" key={w.skill}>
-                      <h2>✦ {w.skill}</h2>
-                      <p><b>Why:</b> {w.why}</p>
-                      {w.fact && <p className="muted">{w.fact}</p>}
-                    </div>
-                  ))}
-                </>
-              ) : null}
+      {!running && turns.length > 0 && (
+        <div className="lesson-box">
+          <p>Time&apos;s up! You took {turns.filter((t) => t.role === "user").length} turns in the conversation.</p>
+          <button className="primary" onClick={start}>Try again</button>
+        </div>
+      )}
 
-              <div className="plan-card">
-                <button className="primary wide" onClick={() => setLessonOpen((v) => !v)}>
-                  <span>▶ Start lesson</span>
-                  <span className="on-primary">in {langLabel}</span>
-                </button>
-
-                {lessonOpen && (
-                  <div className="lesson-box">
-                    <p>{plan.lessonInYourLanguage}</p>
-                    <audio controls src={`data:audio/wav;base64,${plan.audio}`} style={{ width: "100%" }} />
-                    <button onClick={() => (recording === "answer" ? stopRec() : startRec("answer"))}>
-                      {recording === "answer" ? "Stop and transcribe" : "Say it back"}
-                    </button>
-                    {transcript && <p>Heard: {transcript}</p>}
-                  </div>
-                )}
-
-                <button className="wide" onClick={makeChant} disabled={chantStatus === "Writing your chant…"}>
-                  <span>♫ Make it a chant</span>
-                  <span className="muted">10 sec</span>
-                </button>
-
-                {chantStatus && <div className="status">{chantStatus}</div>}
-
-                {chant && (
-                  <div className="lesson-box">
-                    <p>{chant.linesInYourLanguage}</p>
-                    <audio controls src={`data:audio/wav;base64,${chant.audio}`} style={{ width: "100%" }} />
-                  </div>
-                )}
-              </div>
-            </>
-          )}
-        </section>
-      </main>
-    </>
+      <audio ref={audioRef} style={{ display: "none" }} />
+    </div>
   );
 }
