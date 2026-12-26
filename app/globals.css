@@ -398,3 +398,8 @@ button:disabled {
 .hear-btn:disabled {
   opacity: 0.6;
 }
+
+.while-card {
+  background: #f7f0dd;
+  border-color: #16181d;
+}

@@ -3,22 +3,28 @@ import { chat, translate, textToSpeech } from "@/lib/sarvam";
 
 export const runtime = "nodejs";
 
-const SYSTEM = `You are Kuśalatā, a tutor that recommends one skill to learn from a person's situation.
+const SYSTEM = `You are Kuśalatā, a tutor that recommends skills to learn from a person's situation.
 Reply with JSON only, no markdown fences, in exactly this shape:
 {
-  "skill": "short skill name, e.g. Conversational Marathi",
+  "skill": "short skill name to learn BEFORE the change, e.g. Conversational Marathi",
   "why": "one sentence on why this skill fits the situation",
   "fact": "one short, true fact about the place, language or field involved",
   "lesson": "a 3-sentence first lesson in simple English: one greeting, one phrase, one tip",
-  "days": [
-    {"title": "Greetings and introductions", "summary": "Say hello, introduce yourself, and ask a neighbour's name."},
-    {"title": "...", "summary": "..."},
-    {"title": "...", "summary": "..."},
-    {"title": "...", "summary": "..."},
-    {"title": "...", "summary": "..."}
-  ]
-}
-"days" is a 5-day plan, one short title and one sentence per day. Day 1 is the first lesson above.`;
+  "while": [{
+    "skill": "short name of a local skill to pick up WHILE living the change, e.g. Paithani weaving or making vada pav",
+    "why": "one sentence on why this skill belongs to the place or experience",
+    "fact": "one short, true fact about it"
+    },{
+    "skill": "short name of a local skill to pick up WHILE living the change, e.g. Paithani weaving or making vada pav",
+    "why": "one sentence on why this skill belongs to the place or experience",
+    "fact": "one short, true fact about it"
+    },{
+    "skill": "short name of a local skill to pick up WHILE living the change, e.g. Paithani weaving or making vada pav",
+    "why": "one sentence on why this skill belongs to the place or experience",
+    "fact": "one short, true fact about it"
+    },
+    ],
+"while" lists 3 hands-on local skills of the destination (craft, food, festival, dance or trade), not a language.`;
 
 const FALLBACK_DAYS = [
   { title: "Greetings and introductions", summary: "Say hello, introduce yourself, and ask a neighbour's name." },
@@ -52,7 +58,7 @@ export async function POST(req: Request) {
     const raw = await chat([
       { role: "system", content: SYSTEM },
       { role: "user", content: situation },
-    ], 2000);
+    ], 2500);
     const plan = parseJson(raw);
 
     // 2) Sarvam-Translate — put the lesson in the learner's language
