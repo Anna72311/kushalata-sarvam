@@ -130,16 +130,23 @@ export default function Home() {
       <main className="wrap">
         <section className="home-col">
           <div className="hero">
-            <div className="hero-kicker">कुशलता · Kuśalatā — Learn a New Skill</div>
-            <h1 className="hero-title">
-              Tell us what&apos;s changing.
-              <br />
-              <span>Learn the skill for it.</span>
-            </h1>
-            <p className="sub">
-              A move, a new job, a trip. One sentence is enough — Kuśalatā picks the skill, writes your
-              guidebook and fills your practice plan.
-            </p>
+            <div className="hero-text">
+              <div className="hero-kicker">कुशलता · Kuśalatā — Learn a New Skill</div>
+              <h1 className="hero-title">
+                Tell us what&apos;s changing.
+                <br />
+                <span>Learn the skill for it.</span>
+              </h1>
+              <p className="sub">
+                A move, a new job, a trip. One sentence is enough — Kuśalatā picks the skill, writes your
+                guidebook and fills your practice plan.
+              </p>
+            </div>
+            <img
+              className="hero-img"
+              src="/skills-tablet.jpg"
+              alt="A tablet showing a lightbulb marked Skills"
+            />
           </div>
 
           <div className="prompt-row">

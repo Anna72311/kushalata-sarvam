@@ -959,7 +959,31 @@ button:hover:not(:disabled) {
 
 /* ---------- Home hero ---------- */
 .hero {
+  display: grid;
+  grid-template-columns: 1fr 250px;
+  gap: 24px;
+  align-items: center;
   margin-bottom: 6px;
+}
+
+.hero-img {
+  display: block;
+  width: 100%;
+  max-width: 250px;
+  justify-self: end;
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--ink);
+}
+
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-img {
+    max-width: 240px;
+    justify-self: start;
+  }
 }
 
 .hero-kicker {

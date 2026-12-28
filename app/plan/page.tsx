@@ -127,6 +127,12 @@ export default function PlanPage() {
 
       <main className="wrap">
         <section className="home-col">
+          <img
+            className="illustration banner"
+            src="/learning-plan.jpg"
+            alt="Learning plan: a step-by-step roadmap to learning"
+          />
+
           <h1>Learning plan</h1>
           <p className="sub">
             Tell us the skill and the time you have. Kuśalatā makes a five-step plan and fills your
