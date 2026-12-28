@@ -20,6 +20,8 @@ export async function POST(req: Request) {
         criteria: {
           listen: "Listen and pick — hear a phrase and choose its meaning (Bulbul, Mayura)",
           complete: "Complete the sentence — speak the missing word (105B, Saaras, Bulbul)",
+          match: "Match the pairs — join a phrase to its English meaning",
+          scramble: "Build the sentence — tap the words in the right order",
           conversation: "Final challenge — hold a two-minute conversation (105B Conversations, Saaras, Bulbul)",
         },
       },

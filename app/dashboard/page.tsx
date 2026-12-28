@@ -1,11 +1,14 @@
 "use client";
 
+import Nav from "@/components/Nav";
 import { useEffect, useState } from "react";
 import { getScores, type ScoreEntry } from "@/lib/scores";
 
 const LABELS: Record<string, string> = {
   listen: "Listen and pick",
   complete: "Complete the sentence",
+  match: "Match the pairs",
+  scramble: "Build the sentence",
   conversation: "Final challenge",
 };
 
@@ -43,7 +46,7 @@ export default function DashboardPage() {
     if (list.length) askPrism(list);
   }, []);
 
-  const summary = (["listen", "complete", "conversation"] as const).map((activity) => {
+  const summary = (["listen", "complete", "match", "scramble", "conversation"] as const).map((activity) => {
     const list = scores.filter((s) => s.activity === activity);
     const correct = list.reduce((n, s) => n + s.correct, 0);
     const total = list.reduce((n, s) => n + s.total, 0);
@@ -52,18 +55,7 @@ export default function DashboardPage() {
 
   return (
     <>
-      <header className="topbar">
-        <div className="brand">कुशलता · Kuśalatā</div>
-        <nav className="navlinks">
-          <a href="/">Home</a>
-          <a href="/dashboard" className="active">Dashboard</a>
-          <a href="/games">Interactive Games</a>
-          <a href="/guidebook">The Traveller&apos;s guidebook</a>
-        </nav>
-        <div className="nav-right">
-          <div className="avatar">A</div>
-        </div>
-      </header>
+      <Nav active="/dashboard" />
 
       <main className="wrap">
         <section className="home-col">

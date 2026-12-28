@@ -1,5 +1,5 @@
 // Tiny localStorage store for game scores (client only).
-export type Activity = "listen" | "complete" | "conversation";
+export type Activity = "listen" | "complete" | "match" | "scramble" | "conversation";
 export type ScoreEntry = { activity: Activity; correct: number; total: number; at: number };
 
 const KEY = "kushalata_scores";

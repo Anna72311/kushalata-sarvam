@@ -672,6 +672,677 @@
    ]
   },
   {
+   "code": "hi-IN",
+   "label": "Hindi",
+   "title": "Everyday Hindi Conversations",
+   "note": "For someone moving to a new city, such as Delhi. In the pronunciation column, a doubled vowel (aa, ee, oo) is long, and capital T, D, R are said with the tongue curled back. Where two forms are given, choose the one that fits the speaker or listener, as marked.",
+   "footer": "In an emergency in India, you can dial 112.",
+   "sections": [
+    {
+     "title": "1. Greetings: informal (friends, people your age)",
+     "phrases": [
+      {
+       "en": "Hi, how are you?",
+       "native": "हाय, कैसे हो? (to a man) / कैसी हो? (to a woman)",
+       "say": "haay, kaise ho? / kaisee ho?",
+       "speak": "हाय, कैसे हो?, कैसी हो?"
+      },
+      {
+       "en": "I am fine.",
+       "native": "मैं बढ़िया हूँ।",
+       "say": "main baRhiyaa hoon.",
+       "speak": "मैं बढ़िया हूँ।"
+      },
+      {
+       "en": "What's new?",
+       "native": "और क्या चल रहा है?",
+       "say": "aur kyaa chal rahaa hai?",
+       "speak": "और क्या चल रहा है?"
+      },
+      {
+       "en": "Nothing much.",
+       "native": "कुछ खास नहीं।",
+       "say": "kuchh khaas naheen.",
+       "speak": "कुछ खास नहीं।"
+      },
+      {
+       "en": "Did you eat?",
+       "native": "खाना खाया?",
+       "say": "khaanaa khaayaa?",
+       "speak": "खाना खाया?"
+      },
+      {
+       "en": "See you.",
+       "native": "फिर मिलते हैं।",
+       "say": "phir milte hain.",
+       "speak": "फिर मिलते हैं।"
+      }
+     ]
+    },
+    {
+     "title": "2. Greetings: formal (elders, office, strangers)",
+     "phrases": [
+      {
+       "en": "Hello.",
+       "native": "नमस्ते।",
+       "say": "namaste.",
+       "speak": "नमस्ते।"
+      },
+      {
+       "en": "How are you?",
+       "native": "आप कैसे हैं?",
+       "say": "aap kaise hain?",
+       "speak": "आप कैसे हैं?"
+      },
+      {
+       "en": "I am well, thank you.",
+       "native": "मैं ठीक हूँ, धन्यवाद।",
+       "say": "main Theek hoon, dhanyavaad.",
+       "speak": "मैं ठीक हूँ, धन्यवाद।"
+      },
+      {
+       "en": "Good morning.",
+       "native": "सुप्रभात।",
+       "say": "suprabhaat.",
+       "speak": "सुप्रभात।"
+      },
+      {
+       "en": "Nice to meet you.",
+       "native": "आपसे मिलकर खुशी हुई।",
+       "say": "aapse milkar khushee huee.",
+       "speak": "आपसे मिलकर खुशी हुई।"
+      },
+      {
+       "en": "Please excuse me.",
+       "native": "माफ़ कीजिए।",
+       "say": "maaf keejiye.",
+       "speak": "माफ़ कीजिए।"
+      },
+      {
+       "en": "I will take your leave.",
+       "native": "अब मैं चलता हूँ। (man) / चलती हूँ। (woman)",
+       "say": "ab main chaltaa hoon. / chaltee hoon.",
+       "speak": "अब मैं चलता हूँ।, चलती हूँ।"
+      }
+     ]
+    },
+    {
+     "title": "3. Introducing yourself",
+     "phrases": [
+      {
+       "en": "What is your name?",
+       "native": "आपका नाम क्या है?",
+       "say": "aapkaa naam kyaa hai?",
+       "speak": "आपका नाम क्या है?"
+      },
+      {
+       "en": "My name is ___.",
+       "native": "मेरा नाम ___ है।",
+       "say": "meraa naam ___ hai.",
+       "speak": "मेरा नाम ___ है।"
+      },
+      {
+       "en": "Where are you from?",
+       "native": "आप कहाँ से हैं?",
+       "say": "aap kahaan se hain?",
+       "speak": "आप कहाँ से हैं?"
+      },
+      {
+       "en": "I am from ___.",
+       "native": "मैं ___ से हूँ।",
+       "say": "main ___ se hoon.",
+       "speak": "मैं ___ से हूँ।"
+      },
+      {
+       "en": "I have a new job here.",
+       "native": "यहाँ मेरी नई नौकरी लगी है।",
+       "say": "yahaan meree naee naukree lagee hai.",
+       "speak": "यहाँ मेरी नई नौकरी लगी है।"
+      },
+      {
+       "en": "I don't know much Hindi.",
+       "native": "मुझे ज़्यादा हिंदी नहीं आती।",
+       "say": "mujhe zyaadaa hindee naheen aatee.",
+       "speak": "मुझे ज़्यादा हिंदी नहीं आती।"
+      },
+      {
+       "en": "Please speak slowly.",
+       "native": "कृपया धीरे बोलिए।",
+       "say": "kripayaa dheere boliye.",
+       "speak": "कृपया धीरे बोलिए।"
+      }
+     ]
+    },
+    {
+     "title": "4. At the grocery shop",
+     "phrases": [
+      {
+       "en": "Brother, I need one kilo of rice.",
+       "native": "भैया, मुझे एक किलो चावल चाहिए।",
+       "say": "bhaiyaa, mujhe ek kilo chaaval chaahiye.",
+       "speak": "भैया, मुझे एक किलो चावल चाहिए।"
+      },
+      {
+       "en": "Do you have wheat flour?",
+       "native": "गेहूँ का आटा है क्या?",
+       "say": "gehoon kaa aaTaa hai kyaa?",
+       "speak": "गेहूँ का आटा है क्या?"
+      },
+      {
+       "en": "Give half a kilo of sugar.",
+       "native": "आधा किलो चीनी दीजिए।",
+       "say": "aadhaa kilo cheenee deejiye.",
+       "speak": "आधा किलो चीनी दीजिए।"
+      },
+      {
+       "en": "How much is this?",
+       "native": "यह कितने का है?",
+       "say": "yah kitne kaa hai?",
+       "speak": "यह कितने का है?"
+      },
+      {
+       "en": "One litre of oil, please.",
+       "native": "एक लीटर तेल दीजिए।",
+       "say": "ek leeTar tel deejiye.",
+       "speak": "एक लीटर तेल दीजिए।"
+      },
+      {
+       "en": "How much is the total?",
+       "native": "कुल कितना हुआ?",
+       "say": "kul kitnaa huaa?",
+       "speak": "कुल कितना हुआ?"
+      },
+      {
+       "en": "Can I pay by UPI?",
+       "native": "UPI से पैसे दे दूँ?",
+       "say": "yoo-pee-aay se paise de doon?",
+       "speak": "UPI से पैसे दे दूँ?"
+      },
+      {
+       "en": "Please give a bag.",
+       "native": "एक थैली दे दीजिए।",
+       "say": "ek thailee de deejiye.",
+       "speak": "एक थैली दे दीजिए।"
+      }
+     ]
+    },
+    {
+     "title": "5. At the vegetable market",
+     "phrases": [
+      {
+       "en": "How much are the onions?",
+       "native": "प्याज़ कैसे दिए?",
+       "say": "pyaaz kaise diye?",
+       "speak": "प्याज़ कैसे दिए?"
+      },
+      {
+       "en": "That is too expensive.",
+       "native": "यह तो बहुत महँगा है।",
+       "say": "yah to bahut mahangaa hai.",
+       "speak": "यह तो बहुत महँगा है।"
+      },
+      {
+       "en": "Reduce it a little.",
+       "native": "थोड़ा कम कीजिए।",
+       "say": "thoRaa kam keejiye.",
+       "speak": "थोड़ा कम कीजिए।"
+      },
+      {
+       "en": "Give fresh ones.",
+       "native": "ताज़े वाले दीजिए।",
+       "say": "taaze vaale deejiye.",
+       "speak": "ताज़े वाले दीजिए।"
+      },
+      {
+       "en": "A quarter kilo of tomatoes.",
+       "native": "पाव किलो टमाटर दीजिए।",
+       "say": "paav kilo TamaaTar deejiye.",
+       "speak": "पाव किलो टमाटर दीजिए।"
+      },
+      {
+       "en": "Add some coriander.",
+       "native": "थोड़ा धनिया भी डाल दीजिए।",
+       "say": "thoRaa dhaniyaa bhee Daal deejiye.",
+       "speak": "थोड़ा धनिया भी डाल दीजिए।"
+      }
+     ]
+    },
+    {
+     "title": "6. At the medicine shop",
+     "phrases": [
+      {
+       "en": "I need this medicine.",
+       "native": "मुझे यह दवा चाहिए।",
+       "say": "mujhe yah davaa chaahiye.",
+       "speak": "मुझे यह दवा चाहिए।"
+      },
+      {
+       "en": "Here is the prescription.",
+       "native": "यह रही डॉक्टर की पर्ची।",
+       "say": "yah rahee DaakTar kee parchee.",
+       "speak": "यह रही डॉक्टर की पर्ची।"
+      },
+      {
+       "en": "I have a fever.",
+       "native": "मुझे बुखार है।",
+       "say": "mujhe bukhaar hai.",
+       "speak": "मुझे बुखार है।"
+      },
+      {
+       "en": "I have a headache.",
+       "native": "मेरे सिर में दर्द है।",
+       "say": "mere sir mein dard hai.",
+       "speak": "मेरे सिर में दर्द है।"
+      },
+      {
+       "en": "I am allergic to this.",
+       "native": "मुझे इससे एलर्जी है।",
+       "say": "mujhe isse allergy hai.",
+       "speak": "मुझे इससे एलर्जी है।"
+      },
+      {
+       "en": "When should I take it?",
+       "native": "यह कब लेनी है?",
+       "say": "yah kab lenee hai?",
+       "speak": "यह कब लेनी है?"
+      },
+      {
+       "en": "Before food or after food?",
+       "native": "खाने से पहले या खाने के बाद?",
+       "say": "khaane se pahle yaa khaane ke baad?",
+       "speak": "खाने से पहले या खाने के बाद?"
+      },
+      {
+       "en": "Is there a doctor nearby?",
+       "native": "पास में कोई डॉक्टर है?",
+       "say": "paas mein koee DaakTar hai?",
+       "speak": "पास में कोई डॉक्टर है?"
+      }
+     ]
+    },
+    {
+     "title": "7. At the stationery shop",
+     "phrases": [
+      {
+       "en": "I need a blue pen.",
+       "native": "मुझे एक नीला पेन चाहिए।",
+       "say": "mujhe ek neelaa pen chaahiye.",
+       "speak": "मुझे एक नीला पेन चाहिए।"
+      },
+      {
+       "en": "Do you have notebooks?",
+       "native": "कॉपियाँ हैं क्या?",
+       "say": "kaapiyaan hain kyaa?",
+       "speak": "कॉपियाँ हैं क्या?"
+      },
+      {
+       "en": "I need a file folder.",
+       "native": "मुझे एक फ़ाइल चाहिए।",
+       "say": "mujhe ek file chaahiye.",
+       "speak": "मुझे एक फ़ाइल चाहिए।"
+      },
+      {
+       "en": "Can you make a photocopy?",
+       "native": "फ़ोटोकॉपी हो जाएगी?",
+       "say": "photocopy ho jaayegee?",
+       "speak": "फ़ोटोकॉपी हो जाएगी?"
+      },
+      {
+       "en": "Two copies, please.",
+       "native": "दो कॉपी कर दीजिए।",
+       "say": "do copy kar deejiye.",
+       "speak": "दो कॉपी कर दीजिए।"
+      },
+      {
+       "en": "Do you have glue and scissors?",
+       "native": "गोंद और कैंची है क्या?",
+       "say": "gond aur kainchee hai kyaa?",
+       "speak": "गोंद और कैंची है क्या?"
+      }
+     ]
+    },
+    {
+     "title": "8. At the sweet shop",
+     "phrases": [
+      {
+       "en": "Which sweets are fresh?",
+       "native": "कौन सी मिठाई ताज़ी है?",
+       "say": "kaun see miThaaee taazee hai?",
+       "speak": "कौन सी मिठाई ताज़ी है?"
+      },
+      {
+       "en": "Half a kilo of pedhe.",
+       "native": "आधा किलो पेड़े दीजिए।",
+       "say": "aadhaa kilo peRe deejiye.",
+       "speak": "आधा किलो पेड़े दीजिए।"
+      },
+      {
+       "en": "May I taste a little?",
+       "native": "थोड़ा चखकर देख लूँ?",
+       "say": "thoRaa chakhkar dekh loon?",
+       "speak": "थोड़ा चखकर देख लूँ?"
+      },
+      {
+       "en": "Is it very sweet?",
+       "native": "क्या यह बहुत मीठी है?",
+       "say": "kyaa yah bahut meeThee hai?",
+       "speak": "क्या यह बहुत मीठी है?"
+      },
+      {
+       "en": "Please pack it in a box.",
+       "native": "डिब्बे में पैक कर दीजिए।",
+       "say": "Dibbe mein pack kar deejiye.",
+       "speak": "डिब्बे में पैक कर दीजिए।"
+      },
+      {
+       "en": "How long will it stay good?",
+       "native": "यह कितने दिन तक ठीक रहेगी?",
+       "say": "yah kitne din tak Theek rahegee?",
+       "speak": "यह कितने दिन तक ठीक रहेगी?"
+      }
+     ]
+    },
+    {
+     "title": "9. In an auto or cab",
+     "phrases": [
+      {
+       "en": "Will you come to the station?",
+       "native": "स्टेशन चलेंगे?",
+       "say": "station chalenge?",
+       "speak": "स्टेशन चलेंगे?"
+      },
+      {
+       "en": "Please go by the meter.",
+       "native": "मीटर से चलिए।",
+       "say": "meeTar se chaliye.",
+       "speak": "मीटर से चलिए।"
+      },
+      {
+       "en": "Turn left.",
+       "native": "बाएँ मुड़िए।",
+       "say": "baayen muRiye.",
+       "speak": "बाएँ मुड़िए।"
+      },
+      {
+       "en": "Turn right.",
+       "native": "दाएँ मुड़िए।",
+       "say": "daayen muRiye.",
+       "speak": "दाएँ मुड़िए।"
+      },
+      {
+       "en": "Go straight.",
+       "native": "सीधे चलिए।",
+       "say": "seedhe chaliye.",
+       "speak": "सीधे चलिए।"
+      },
+      {
+       "en": "Stop here.",
+       "native": "यहाँ रोक दीजिए।",
+       "say": "yahaan rok deejiye.",
+       "speak": "यहाँ रोक दीजिए।"
+      },
+      {
+       "en": "How much is the fare?",
+       "native": "किराया कितना हुआ?",
+       "say": "kiraayaa kitnaa huaa?",
+       "speak": "किराया कितना हुआ?"
+      }
+     ]
+    },
+    {
+     "title": "10. At the bus stop or railway station",
+     "phrases": [
+      {
+       "en": "Which bus goes to Connaught Place?",
+       "native": "कनॉट प्लेस के लिए कौन सी बस जाती है?",
+       "say": "Connaught Place ke liye kaun see bas jaatee hai?",
+       "speak": "कनॉट प्लेस के लिए कौन सी बस जाती है?"
+      },
+      {
+       "en": "One ticket, please.",
+       "native": "एक टिकट दीजिए।",
+       "say": "ek TikaT deejiye.",
+       "speak": "एक टिकट दीजिए।"
+      },
+      {
+       "en": "When will the train come?",
+       "native": "ट्रेन कब आएगी?",
+       "say": "train kab aayegee?",
+       "speak": "ट्रेन कब आएगी?"
+      },
+      {
+       "en": "Which platform?",
+       "native": "कौन सा प्लेटफ़ॉर्म?",
+       "say": "kaun saa platform?",
+       "speak": "कौन सा प्लेटफ़ॉर्म?"
+      },
+      {
+       "en": "Is this seat free?",
+       "native": "क्या यह सीट खाली है?",
+       "say": "kyaa yah seat khaalee hai?",
+       "speak": "क्या यह सीट खाली है?"
+      },
+      {
+       "en": "Tell me when my stop comes.",
+       "native": "मेरा स्टॉप आए तो बता दीजिए।",
+       "say": "meraa stop aaye to bataa deejiye.",
+       "speak": "मेरा स्टॉप आए तो बता दीजिए।"
+      }
+     ]
+    },
+    {
+     "title": "11. At a restaurant",
+     "phrases": [
+      {
+       "en": "A table for two.",
+       "native": "दो लोगों के लिए टेबल चाहिए।",
+       "say": "do logon ke liye Tebal chaahiye.",
+       "speak": "दो लोगों के लिए टेबल चाहिए।"
+      },
+      {
+       "en": "Please show the menu.",
+       "native": "मेन्यू दिखाइए।",
+       "say": "menu dikhaaiye.",
+       "speak": "मेन्यू दिखाइए।"
+      },
+      {
+       "en": "Less spicy, please.",
+       "native": "मिर्च कम रखिए।",
+       "say": "mirch kam rakhiye.",
+       "speak": "मिर्च कम रखिए।"
+      },
+      {
+       "en": "Some water, please.",
+       "native": "थोड़ा पानी दीजिए।",
+       "say": "thoRaa paanee deejiye.",
+       "speak": "थोड़ा पानी दीजिए।"
+      },
+      {
+       "en": "The food was very good.",
+       "native": "खाना बहुत अच्छा था।",
+       "say": "khaanaa bahut achchhaa thaa.",
+       "speak": "खाना बहुत अच्छा था।"
+      },
+      {
+       "en": "Please bring the bill.",
+       "native": "बिल ले आइए।",
+       "say": "bil le aaiye.",
+       "speak": "बिल ले आइए।"
+      }
+     ]
+    },
+    {
+     "title": "12. With a landlord",
+     "phrases": [
+      {
+       "en": "Is there a room for rent?",
+       "native": "किराए पर कमरा मिलेगा?",
+       "say": "kiraaye par kamraa milegaa?",
+       "speak": "किराए पर कमरा मिलेगा?"
+      },
+      {
+       "en": "What is the rent?",
+       "native": "किराया कितना है?",
+       "say": "kiraayaa kitnaa hai?",
+       "speak": "किराया कितना है?"
+      },
+      {
+       "en": "How much is the deposit?",
+       "native": "डिपॉज़िट कितना है?",
+       "say": "deposit kitnaa hai?",
+       "speak": "डिपॉज़िट कितना है?"
+      },
+      {
+       "en": "Is water available all day?",
+       "native": "क्या पानी पूरे दिन आता है?",
+       "say": "kyaa paanee poore din aataa hai?",
+       "speak": "क्या पानी पूरे दिन आता है?"
+      },
+      {
+       "en": "The tap is leaking.",
+       "native": "नल टपक रहा है।",
+       "say": "nal Tapak rahaa hai.",
+       "speak": "नल टपक रहा है।"
+      },
+      {
+       "en": "There is no electricity.",
+       "native": "बिजली चली गई है।",
+       "say": "bijlee chalee gaee hai.",
+       "speak": "बिजली चली गई है।"
+      }
+     ]
+    },
+    {
+     "title": "13. With neighbours",
+     "phrases": [
+      {
+       "en": "I have just moved in next door.",
+       "native": "हम अभी पड़ोस में रहने आए हैं।",
+       "say": "ham abhee paRos mein rahne aaye hain.",
+       "speak": "हम अभी पड़ोस में रहने आए हैं।"
+      },
+      {
+       "en": "When is the garbage collected?",
+       "native": "कचरे वाला कब आता है?",
+       "say": "kachre vaalaa kab aataa hai?",
+       "speak": "कचरे वाला कब आता है?"
+      },
+      {
+       "en": "Could you help me?",
+       "native": "क्या आप थोड़ी मदद करेंगे?",
+       "say": "kyaa aap thoRee madad karenge?",
+       "speak": "क्या आप थोड़ी मदद करेंगे?"
+      },
+      {
+       "en": "Please come to our home.",
+       "native": "हमारे घर आइए।",
+       "say": "hamaare ghar aaiye.",
+       "speak": "हमारे घर आइए।"
+      },
+      {
+       "en": "Thank you very much.",
+       "native": "बहुत-बहुत धन्यवाद।",
+       "say": "bahut-bahut dhanyavaad.",
+       "speak": "बहुत-बहुत धन्यवाद।"
+      }
+     ]
+    },
+    {
+     "title": "14. Asking for directions",
+     "phrases": [
+      {
+       "en": "Where is the hospital?",
+       "native": "अस्पताल कहाँ है?",
+       "say": "aspataal kahaan hai?",
+       "speak": "अस्पताल कहाँ है?"
+      },
+      {
+       "en": "How far is it?",
+       "native": "कितनी दूर है?",
+       "say": "kitnee door hai?",
+       "speak": "कितनी दूर है?"
+      },
+      {
+       "en": "Is it nearby?",
+       "native": "क्या पास में ही है?",
+       "say": "kyaa paas mein hee hai?",
+       "speak": "क्या पास में ही है?"
+      },
+      {
+       "en": "I have lost my way.",
+       "native": "मैं रास्ता भूल गया हूँ। (man) / भूल गई हूँ। (woman)",
+       "say": "main raastaa bhool gayaa hoon. / bhool gaee hoon.",
+       "speak": "मैं रास्ता भूल गया हूँ।, भूल गई हूँ।"
+      }
+     ]
+    },
+    {
+     "title": "15. Emergencies",
+     "phrases": [
+      {
+       "en": "Help!",
+       "native": "बचाओ! / मदद करो!",
+       "say": "bachaao! / madad karo!",
+       "speak": "बचाओ!, मदद करो!"
+      },
+      {
+       "en": "Call an ambulance.",
+       "native": "एम्बुलेंस बुलाइए।",
+       "say": "ambulance bulaaiye.",
+       "speak": "एम्बुलेंस बुलाइए।"
+      },
+      {
+       "en": "Call the police.",
+       "native": "पुलिस को बुलाइए।",
+       "say": "police ko bulaaiye.",
+       "speak": "पुलिस को बुलाइए।"
+      },
+      {
+       "en": "I have lost my phone.",
+       "native": "मेरा फ़ोन खो गया है।",
+       "say": "meraa phone kho gayaa hai.",
+       "speak": "मेरा फ़ोन खो गया है।"
+      }
+     ]
+    },
+    {
+     "title": "16. Numbers for shopping",
+     "phrases": [
+      {
+       "en": "One, two, three",
+       "native": "एक, दो, तीन",
+       "say": "ek, do, teen",
+       "speak": "एक, दो, तीन"
+      },
+      {
+       "en": "Four, five, six",
+       "native": "चार, पाँच, छह",
+       "say": "chaar, paanch, chhah",
+       "speak": "चार, पाँच, छह"
+      },
+      {
+       "en": "Seven, eight, nine",
+       "native": "सात, आठ, नौ",
+       "say": "saat, aaTh, nau",
+       "speak": "सात, आठ, नौ"
+      },
+      {
+       "en": "Ten, twenty, fifty",
+       "native": "दस, बीस, पचास",
+       "say": "das, bees, pachaas",
+       "speak": "दस, बीस, पचास"
+      },
+      {
+       "en": "One hundred, five hundred",
+       "native": "एक सौ, पाँच सौ",
+       "say": "ek sau, paanch sau",
+       "speak": "एक सौ, पाँच सौ"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "code": "ta-IN",
    "label": "Tamil",
    "title": "Everyday Tamil Conversations",
@@ -1343,671 +2014,4697 @@
    ]
   },
   {
-   "code": "hi-IN",
-   "label": "Hindi",
-   "title": "Everyday Hindi Conversations",
-   "note": "For someone moving to a new city, such as Delhi. In the pronunciation column, a doubled vowel (aa, ee, oo) is long, and capital T, D, R are said with the tongue curled back. Where two forms are given, choose the one that fits the speaker or listener, as marked.",
+   "code": "te-IN",
+   "label": "Telugu",
+   "title": "Everyday Telugu Conversations",
+   "note": "Machine-translated from the English guide with Sarvam-Translate. Tap Hear to listen in Telugu.",
    "footer": "In an emergency in India, you can dial 112.",
    "sections": [
     {
-     "title": "1. Greetings: informal (friends, people your age)",
+     "title": "1. పలకరింపులు: అనధికారికం (స్నేహితులు, మీ వయస్సు ఉన్నవారు)",
      "phrases": [
       {
        "en": "Hi, how are you?",
-       "native": "हाय, कैसे हो? (to a man) / कैसी हो? (to a woman)",
-       "say": "haay, kaise ho? / kaisee ho?",
-       "speak": "हाय, कैसे हो?, कैसी हो?"
+       "native": "హాయ్, ఎలా ఉన్నారు?",
+       "say": "",
+       "speak": "హాయ్, ఎలా ఉన్నారు?"
       },
       {
        "en": "I am fine.",
-       "native": "मैं बढ़िया हूँ।",
-       "say": "main baRhiyaa hoon.",
-       "speak": "मैं बढ़िया हूँ।"
+       "native": "నేను బాగున్నాను.",
+       "say": "",
+       "speak": "నేను బాగున్నాను."
       },
       {
        "en": "What's new?",
-       "native": "और क्या चल रहा है?",
-       "say": "aur kyaa chal rahaa hai?",
-       "speak": "और क्या चल रहा है?"
+       "native": "కొత్తగా ఏం జరిగింది?",
+       "say": "",
+       "speak": "కొత్తగా ఏం జరిగింది?"
       },
       {
        "en": "Nothing much.",
-       "native": "कुछ खास नहीं।",
-       "say": "kuchh khaas naheen.",
-       "speak": "कुछ खास नहीं।"
+       "native": "పెద్దగా ఏమీ లేదు.",
+       "say": "",
+       "speak": "పెద్దగా ఏమీ లేదు."
       },
       {
        "en": "Did you eat?",
-       "native": "खाना खाया?",
-       "say": "khaanaa khaayaa?",
-       "speak": "खाना खाया?"
+       "native": "భోజనం చేశారా?",
+       "say": "",
+       "speak": "భోజనం చేశారా?"
       },
       {
        "en": "See you.",
-       "native": "फिर मिलते हैं।",
-       "say": "phir milte hain.",
-       "speak": "फिर मिलते हैं।"
+       "native": "తరువాత కలుద్దాం.",
+       "say": "",
+       "speak": "తరువాత కలుద్దాం."
       }
      ]
     },
     {
-     "title": "2. Greetings: formal (elders, office, strangers)",
+     "title": "2. పలకరింపులు: అధికారికం (పెద్దలు, ఆఫీసు, కొత్తవారు)",
      "phrases": [
       {
        "en": "Hello.",
-       "native": "नमस्ते।",
-       "say": "namaste.",
-       "speak": "नमस्ते।"
+       "native": "నమస్కారం.",
+       "say": "",
+       "speak": "నమస్కారం."
       },
       {
        "en": "How are you?",
-       "native": "आप कैसे हैं?",
-       "say": "aap kaise hain?",
-       "speak": "आप कैसे हैं?"
+       "native": "ఎలా ఉన్నారు?",
+       "say": "",
+       "speak": "ఎలా ఉన్నారు?"
       },
       {
        "en": "I am well, thank you.",
-       "native": "मैं ठीक हूँ, धन्यवाद।",
-       "say": "main Theek hoon, dhanyavaad.",
-       "speak": "मैं ठीक हूँ, धन्यवाद।"
+       "native": "నేను బాగున్నాను, ధన్యవాదాలు.",
+       "say": "",
+       "speak": "నేను బాగున్నాను, ధన్యవాదాలు."
       },
       {
        "en": "Good morning.",
-       "native": "सुप्रभात।",
-       "say": "suprabhaat.",
-       "speak": "सुप्रभात।"
+       "native": "శుభోదయం.",
+       "say": "",
+       "speak": "శుభోదయం."
       },
       {
        "en": "Nice to meet you.",
-       "native": "आपसे मिलकर खुशी हुई।",
-       "say": "aapse milkar khushee huee.",
-       "speak": "आपसे मिलकर खुशी हुई।"
+       "native": "మిమ్మల్ని కలవడం సంతోషంగా ఉంది.",
+       "say": "",
+       "speak": "మిమ్మల్ని కలవడం సంతోషంగా ఉంది."
       },
       {
        "en": "Please excuse me.",
-       "native": "माफ़ कीजिए।",
-       "say": "maaf keejiye.",
-       "speak": "माफ़ कीजिए।"
+       "native": "నన్ను క్షమించండి.",
+       "say": "",
+       "speak": "నన్ను క్షమించండి."
       },
       {
        "en": "I will take your leave.",
-       "native": "अब मैं चलता हूँ। (man) / चलती हूँ। (woman)",
-       "say": "ab main chaltaa hoon. / chaltee hoon.",
-       "speak": "अब मैं चलता हूँ।, चलती हूँ।"
+       "native": "నేను వెళ్తున్నాను.",
+       "say": "",
+       "speak": "నేను వెళ్తున్నాను."
       }
      ]
     },
     {
-     "title": "3. Introducing yourself",
+     "title": "3. మీ గురించి పరిచయం చేసుకోవడం",
      "phrases": [
       {
        "en": "What is your name?",
-       "native": "आपका नाम क्या है?",
-       "say": "aapkaa naam kyaa hai?",
-       "speak": "आपका नाम क्या है?"
+       "native": "మీ పేరు ఏమిటి?",
+       "say": "",
+       "speak": "మీ పేరు ఏమిటి?"
       },
       {
        "en": "My name is ___.",
-       "native": "मेरा नाम ___ है।",
-       "say": "meraa naam ___ hai.",
-       "speak": "मेरा नाम ___ है।"
+       "native": "నా పేరు ___.",
+       "say": "",
+       "speak": "నా పేరు ___."
       },
       {
        "en": "Where are you from?",
-       "native": "आप कहाँ से हैं?",
-       "say": "aap kahaan se hain?",
-       "speak": "आप कहाँ से हैं?"
+       "native": "మీరు ఎక్కడి నుండి వచ్చారు?",
+       "say": "",
+       "speak": "మీరు ఎక్కడి నుండి వచ్చారు?"
       },
       {
        "en": "I am from ___.",
-       "native": "मैं ___ से हूँ।",
-       "say": "main ___ se hoon.",
-       "speak": "मैं ___ से हूँ।"
+       "native": "నేను ___ నుండి వచ్చాను.",
+       "say": "",
+       "speak": "నేను ___ నుండి వచ్చాను."
       },
       {
        "en": "I have a new job here.",
-       "native": "यहाँ मेरी नई नौकरी लगी है।",
-       "say": "yahaan meree naee naukree lagee hai.",
-       "speak": "यहाँ मेरी नई नौकरी लगी है।"
+       "native": "నాకు ఇక్కడ కొత్త ఉద్యోగం వచ్చింది.",
+       "say": "",
+       "speak": "నాకు ఇక్కడ కొత్త ఉద్యోగం వచ్చింది."
       },
       {
-       "en": "I don't know much Hindi.",
-       "native": "मुझे ज़्यादा हिंदी नहीं आती।",
-       "say": "mujhe zyaadaa hindee naheen aatee.",
-       "speak": "मुझे ज़्यादा हिंदी नहीं आती।"
+       "en": "I don't know much Marathi.",
+       "native": "నాకు మరాఠీ అంతగా రాదు.",
+       "say": "",
+       "speak": "నాకు మరాఠీ అంతగా రాదు."
       },
       {
        "en": "Please speak slowly.",
-       "native": "कृपया धीरे बोलिए।",
-       "say": "kripayaa dheere boliye.",
-       "speak": "कृपया धीरे बोलिए।"
+       "native": "దయచేసి నెమ్మదిగా మాట్లాడండి.",
+       "say": "",
+       "speak": "దయచేసి నెమ్మదిగా మాట్లాడండి."
       }
      ]
     },
     {
-     "title": "4. At the grocery shop",
+     "title": "4. కిరాణా దుకాణంలో",
      "phrases": [
       {
        "en": "Brother, I need one kilo of rice.",
-       "native": "भैया, मुझे एक किलो चावल चाहिए।",
-       "say": "bhaiyaa, mujhe ek kilo chaaval chaahiye.",
-       "speak": "भैया, मुझे एक किलो चावल चाहिए।"
+       "native": "అన్నా, నాకు ఒక కిలో బియ్యం కావాలి.",
+       "say": "",
+       "speak": "అన్నా, నాకు ఒక కిలో బియ్యం కావాలి."
       },
       {
        "en": "Do you have wheat flour?",
-       "native": "गेहूँ का आटा है क्या?",
-       "say": "gehoon kaa aaTaa hai kyaa?",
-       "speak": "गेहूँ का आटा है क्या?"
+       "native": "గోధుమ పిండి ఉందా?",
+       "say": "",
+       "speak": "గోధుమ పిండి ఉందా?"
       },
       {
        "en": "Give half a kilo of sugar.",
-       "native": "आधा किलो चीनी दीजिए।",
-       "say": "aadhaa kilo cheenee deejiye.",
-       "speak": "आधा किलो चीनी दीजिए।"
+       "native": "అర కిలో పంచదార ఇవ్వండి.",
+       "say": "",
+       "speak": "అర కిలో పంచదార ఇవ్వండి."
       },
       {
        "en": "How much is this?",
-       "native": "यह कितने का है?",
-       "say": "yah kitne kaa hai?",
-       "speak": "यह कितने का है?"
+       "native": "ఇది ఎంత అవుతుంది?",
+       "say": "",
+       "speak": "ఇది ఎంత అవుతుంది?"
       },
       {
        "en": "One litre of oil, please.",
-       "native": "एक लीटर तेल दीजिए।",
-       "say": "ek leeTar tel deejiye.",
-       "speak": "एक लीटर तेल दीजिए।"
+       "native": "ఒక లీటరు నూనె ఇవ్వండి.",
+       "say": "",
+       "speak": "ఒక లీటరు నూనె ఇవ్వండి."
       },
       {
        "en": "How much is the total?",
-       "native": "कुल कितना हुआ?",
-       "say": "kul kitnaa huaa?",
-       "speak": "कुल कितना हुआ?"
+       "native": "మొత్తం ఎంత అయింది?",
+       "say": "",
+       "speak": "మొత్తం ఎంత అయింది?"
       },
       {
        "en": "Can I pay by UPI?",
-       "native": "UPI से पैसे दे दूँ?",
-       "say": "yoo-pee-aay se paise de doon?",
-       "speak": "UPI से पैसे दे दूँ?"
+       "native": "నేను UPI ద్వారా చెల్లించవచ్చా?",
+       "say": "",
+       "speak": "నేను UPI ద్వారా చెల్లించవచ్చా?"
       },
       {
        "en": "Please give a bag.",
-       "native": "एक थैली दे दीजिए।",
-       "say": "ek thailee de deejiye.",
-       "speak": "एक थैली दे दीजिए।"
+       "native": "దయచేసి ఒక కవర్ ఇవ్వండి.",
+       "say": "",
+       "speak": "దయచేసి ఒక కవర్ ఇవ్వండి."
       }
      ]
     },
     {
-     "title": "5. At the vegetable market",
+     "title": "5. కూరగాయల మార్కెట్‌లో",
      "phrases": [
       {
        "en": "How much are the onions?",
-       "native": "प्याज़ कैसे दिए?",
-       "say": "pyaaz kaise diye?",
-       "speak": "प्याज़ कैसे दिए?"
+       "native": "ఉల్లిపాయలు ఎంత ధర?",
+       "say": "",
+       "speak": "ఉల్లిపాయలు ఎంత ధర?"
       },
       {
        "en": "That is too expensive.",
-       "native": "यह तो बहुत महँगा है।",
-       "say": "yah to bahut mahangaa hai.",
-       "speak": "यह तो बहुत महँगा है।"
+       "native": "అది చాలా ఖరీదు.",
+       "say": "",
+       "speak": "అది చాలా ఖరీదు."
       },
       {
        "en": "Reduce it a little.",
-       "native": "थोड़ा कम कीजिए।",
-       "say": "thoRaa kam keejiye.",
-       "speak": "थोड़ा कम कीजिए।"
+       "native": "కొంచెం తగ్గించండి.",
+       "say": "",
+       "speak": "కొంచెం తగ్గించండి."
       },
       {
        "en": "Give fresh ones.",
-       "native": "ताज़े वाले दीजिए।",
-       "say": "taaze vaale deejiye.",
-       "speak": "ताज़े वाले दीजिए।"
+       "native": "తాజావి ఇవ్వండి.",
+       "say": "",
+       "speak": "తాజావి ఇవ్వండి."
       },
       {
        "en": "A quarter kilo of tomatoes.",
-       "native": "पाव किलो टमाटर दीजिए।",
-       "say": "paav kilo TamaaTar deejiye.",
-       "speak": "पाव किलो टमाटर दीजिए।"
+       "native": "పావు కిలో టొమాటోలు ఇవ్వండి.",
+       "say": "",
+       "speak": "పావు కిలో టొమాటోలు ఇవ్వండి."
       },
       {
        "en": "Add some coriander.",
-       "native": "थोड़ा धनिया भी डाल दीजिए।",
-       "say": "thoRaa dhaniyaa bhee Daal deejiye.",
-       "speak": "थोड़ा धनिया भी डाल दीजिए।"
+       "native": "కొంచెం కొత్తిమీర వేయండి.",
+       "say": "",
+       "speak": "కొంచెం కొత్తిమీర వేయండి."
       }
      ]
     },
     {
-     "title": "6. At the medicine shop",
+     "title": "6. మందుల దుకాణంలో",
      "phrases": [
       {
        "en": "I need this medicine.",
-       "native": "मुझे यह दवा चाहिए।",
-       "say": "mujhe yah davaa chaahiye.",
-       "speak": "मुझे यह दवा चाहिए।"
+       "native": "నాకు ఈ మందు కావాలి.",
+       "say": "",
+       "speak": "నాకు ఈ మందు కావాలి."
       },
       {
        "en": "Here is the prescription.",
-       "native": "यह रही डॉक्टर की पर्ची।",
-       "say": "yah rahee DaakTar kee parchee.",
-       "speak": "यह रही डॉक्टर की पर्ची।"
+       "native": "ఇదిగో డాక్టర్ రాసిచ్చిన చీటీ.",
+       "say": "",
+       "speak": "ఇదిగో డాక్టర్ రాసిచ్చిన చీటీ."
       },
       {
        "en": "I have a fever.",
-       "native": "मुझे बुखार है।",
-       "say": "mujhe bukhaar hai.",
-       "speak": "मुझे बुखार है।"
+       "native": "నాకు జ్వరం వచ్చింది.",
+       "say": "",
+       "speak": "నాకు జ్వరం వచ్చింది."
       },
       {
        "en": "I have a headache.",
-       "native": "मेरे सिर में दर्द है।",
-       "say": "mere sir mein dard hai.",
-       "speak": "मेरे सिर में दर्द है।"
+       "native": "నాకు తలనొప్పిగా ఉంది.",
+       "say": "",
+       "speak": "నాకు తలనొప్పిగా ఉంది."
       },
       {
        "en": "I am allergic to this.",
-       "native": "मुझे इससे एलर्जी है।",
-       "say": "mujhe isse allergy hai.",
-       "speak": "मुझे इससे एलर्जी है।"
+       "native": "నాకు దీనికి ఎలర్జీ ఉంది.",
+       "say": "",
+       "speak": "నాకు దీనికి ఎలర్జీ ఉంది."
       },
       {
        "en": "When should I take it?",
-       "native": "यह कब लेनी है?",
-       "say": "yah kab lenee hai?",
-       "speak": "यह कब लेनी है?"
+       "native": "దీన్ని ఎప్పుడు వేసుకోవాలి?",
+       "say": "",
+       "speak": "దీన్ని ఎప్పుడు వేసుకోవాలి?"
       },
       {
        "en": "Before food or after food?",
-       "native": "खाने से पहले या खाने के बाद?",
-       "say": "khaane se pahle yaa khaane ke baad?",
-       "speak": "खाने से पहले या खाने के बाद?"
+       "native": "భోజనానికి ముందు వేసుకోవాలా లేదా తర్వాత వేసుకోవాలా?",
+       "say": "",
+       "speak": "భోజనానికి ముందు వేసుకోవాలా లేదా తర్వాత వేసుకోవాలా?"
       },
       {
        "en": "Is there a doctor nearby?",
-       "native": "पास में कोई डॉक्टर है?",
-       "say": "paas mein koee DaakTar hai?",
-       "speak": "पास में कोई डॉक्टर है?"
+       "native": "దగ్గరలో డాక్టర్ ఉన్నారా?",
+       "say": "",
+       "speak": "దగ్గరలో డాక్టర్ ఉన్నారా?"
       }
      ]
     },
     {
-     "title": "7. At the stationery shop",
+     "title": "7. స్టేషనరీ దుకాణంలో",
      "phrases": [
       {
        "en": "I need a blue pen.",
-       "native": "मुझे एक नीला पेन चाहिए।",
-       "say": "mujhe ek neelaa pen chaahiye.",
-       "speak": "मुझे एक नीला पेन चाहिए।"
+       "native": "నాకు ఒక నీలం రంగు పెన్ కావాలి.",
+       "say": "",
+       "speak": "నాకు ఒక నీలం రంగు పెన్ కావాలి."
       },
       {
        "en": "Do you have notebooks?",
-       "native": "कॉपियाँ हैं क्या?",
-       "say": "kaapiyaan hain kyaa?",
-       "speak": "कॉपियाँ हैं क्या?"
+       "native": "నోట్‌బుక్‌లు ఉన్నాయా?",
+       "say": "",
+       "speak": "నోట్‌బుక్‌లు ఉన్నాయా?"
       },
       {
        "en": "I need a file folder.",
-       "native": "मुझे एक फ़ाइल चाहिए।",
-       "say": "mujhe ek file chaahiye.",
-       "speak": "मुझे एक फ़ाइल चाहिए।"
+       "native": "నాకు ఒక ఫైల్ ఫోల్డర్ కావాలి.",
+       "say": "",
+       "speak": "నాకు ఒక ఫైల్ ఫోల్డర్ కావాలి."
       },
       {
        "en": "Can you make a photocopy?",
-       "native": "फ़ोटोकॉपी हो जाएगी?",
-       "say": "photocopy ho jaayegee?",
-       "speak": "फ़ोटोकॉपी हो जाएगी?"
+       "native": "మీరు ఫోటోకాపీ తీయగలరా?",
+       "say": "",
+       "speak": "మీరు ఫోటోకాపీ తీయగలరా?"
       },
       {
        "en": "Two copies, please.",
-       "native": "दो कॉपी कर दीजिए।",
-       "say": "do copy kar deejiye.",
-       "speak": "दो कॉपी कर दीजिए।"
+       "native": "రెండు కాపీలు ఇవ్వండి.",
+       "say": "",
+       "speak": "రెండు కాపీలు ఇవ్వండి."
       },
       {
        "en": "Do you have glue and scissors?",
-       "native": "गोंद और कैंची है क्या?",
-       "say": "gond aur kainchee hai kyaa?",
-       "speak": "गोंद और कैंची है क्या?"
+       "native": "మీ దగ్గర గ్లూ, కత్తెర ఉన్నాయా?",
+       "say": "",
+       "speak": "మీ దగ్గర గ్లూ, కత్తెర ఉన్నాయా?"
       }
      ]
     },
     {
-     "title": "8. At the sweet shop",
+     "title": "8. స్వీట్ షాపులో",
      "phrases": [
       {
        "en": "Which sweets are fresh?",
-       "native": "कौन सी मिठाई ताज़ी है?",
-       "say": "kaun see miThaaee taazee hai?",
-       "speak": "कौन सी मिठाई ताज़ी है?"
+       "native": "ఏ స్వీట్లు తాజాగా ఉన్నాయి?",
+       "say": "",
+       "speak": "ఏ స్వీట్లు తాజాగా ఉన్నాయి?"
       },
       {
        "en": "Half a kilo of pedhe.",
-       "native": "आधा किलो पेड़े दीजिए।",
-       "say": "aadhaa kilo peRe deejiye.",
-       "speak": "आधा किलो पेड़े दीजिए।"
+       "native": "అర కిలో పాయసం ఇవ్వండి.",
+       "say": "",
+       "speak": "అర కిలో పాయసం ఇవ్వండి."
       },
       {
        "en": "May I taste a little?",
-       "native": "थोड़ा चखकर देख लूँ?",
-       "say": "thoRaa chakhkar dekh loon?",
-       "speak": "थोड़ा चखकर देख लूँ?"
+       "native": "నేను కొంచెం రుచి చూడవచ్చా?",
+       "say": "",
+       "speak": "నేను కొంచెం రుచి చూడవచ్చా?"
       },
       {
        "en": "Is it very sweet?",
-       "native": "क्या यह बहुत मीठी है?",
-       "say": "kyaa yah bahut meeThee hai?",
-       "speak": "क्या यह बहुत मीठी है?"
+       "native": "ఇది చాలా తీయగా ఉంటుందా?",
+       "say": "",
+       "speak": "ఇది చాలా తీయగా ఉంటుందా?"
       },
       {
        "en": "Please pack it in a box.",
-       "native": "डिब्बे में पैक कर दीजिए।",
-       "say": "Dibbe mein pack kar deejiye.",
-       "speak": "डिब्बे में पैक कर दीजिए।"
+       "native": "దయచేసి దీన్ని ఒక బాక్స్‌లో ప్యాక్ చేయండి.",
+       "say": "",
+       "speak": "దయచేసి దీన్ని ఒక బాక్స్‌లో ప్యాక్ చేయండి."
       },
       {
        "en": "How long will it stay good?",
-       "native": "यह कितने दिन तक ठीक रहेगी?",
-       "say": "yah kitne din tak Theek rahegee?",
-       "speak": "यह कितने दिन तक ठीक रहेगी?"
+       "native": "ఇది ఎంత కాలం నిల్వ ఉంటుంది?",
+       "say": "",
+       "speak": "ఇది ఎంత కాలం నిల్వ ఉంటుంది?"
       }
      ]
     },
     {
-     "title": "9. In an auto or cab",
+     "title": "9. ఆటో లేదా క్యాబ్‌లో",
      "phrases": [
       {
        "en": "Will you come to the station?",
-       "native": "स्टेशन चलेंगे?",
-       "say": "station chalenge?",
-       "speak": "स्टेशन चलेंगे?"
+       "native": "మీరు స్టేషన్‌కు వస్తారా?",
+       "say": "",
+       "speak": "మీరు స్టేషన్‌కు వస్తారా?"
       },
       {
        "en": "Please go by the meter.",
-       "native": "मीटर से चलिए।",
-       "say": "meeTar se chaliye.",
-       "speak": "मीटर से चलिए।"
+       "native": "దయచేసి మీటర్‌ ప్రకారం వెళ్లండి.",
+       "say": "",
+       "speak": "దయచేసి మీటర్‌ ప్రకారం వెళ్లండి."
       },
       {
        "en": "Turn left.",
-       "native": "बाएँ मुड़िए।",
-       "say": "baayen muRiye.",
-       "speak": "बाएँ मुड़िए।"
+       "native": "ఎడమవైపు తిరగండి.",
+       "say": "",
+       "speak": "ఎడమవైపు తిరగండి."
       },
       {
        "en": "Turn right.",
-       "native": "दाएँ मुड़िए।",
-       "say": "daayen muRiye.",
-       "speak": "दाएँ मुड़िए।"
+       "native": "కుడివైపు తిరగండి.",
+       "say": "",
+       "speak": "కుడివైపు తిరగండి."
       },
       {
        "en": "Go straight.",
-       "native": "सीधे चलिए।",
-       "say": "seedhe chaliye.",
-       "speak": "सीधे चलिए।"
+       "native": "నేరుగా వెళ్లండి.",
+       "say": "",
+       "speak": "నేరుగా వెళ్లండి."
       },
       {
        "en": "Stop here.",
-       "native": "यहाँ रोक दीजिए।",
-       "say": "yahaan rok deejiye.",
-       "speak": "यहाँ रोक दीजिए।"
+       "native": "ఇక్కడ ఆపండి.",
+       "say": "",
+       "speak": "ఇక్కడ ఆపండి."
       },
       {
        "en": "How much is the fare?",
-       "native": "किराया कितना हुआ?",
-       "say": "kiraayaa kitnaa huaa?",
-       "speak": "किराया कितना हुआ?"
+       "native": "కిరాయి ఎంత అవుతుంది?",
+       "say": "",
+       "speak": "కిరాయి ఎంత అవుతుంది?"
       }
      ]
     },
     {
-     "title": "10. At the bus stop or railway station",
+     "title": "10. బస్ స్టాప్ లేదా రైల్వే స్టేషన్‌లో",
      "phrases": [
       {
-       "en": "Which bus goes to Connaught Place?",
-       "native": "कनॉट प्लेस के लिए कौन सी बस जाती है?",
-       "say": "Connaught Place ke liye kaun see bas jaatee hai?",
-       "speak": "कनॉट प्लेस के लिए कौन सी बस जाती है?"
+       "en": "Which bus goes to Shivajinagar?",
+       "native": "శివాజీనగర్‌కు ఏ బస్సు వెళ్తుంది?",
+       "say": "",
+       "speak": "శివాజీనగర్‌కు ఏ బస్సు వెళ్తుంది?"
       },
       {
        "en": "One ticket, please.",
-       "native": "एक टिकट दीजिए।",
-       "say": "ek TikaT deejiye.",
-       "speak": "एक टिकट दीजिए।"
+       "native": "ఒక టికెట్ ఇవ్వండి.",
+       "say": "",
+       "speak": "ఒక టికెట్ ఇవ్వండి."
       },
       {
        "en": "When will the train come?",
-       "native": "ट्रेन कब आएगी?",
-       "say": "train kab aayegee?",
-       "speak": "ट्रेन कब आएगी?"
+       "native": "రైలు ఎప్పుడు వస్తుంది?",
+       "say": "",
+       "speak": "రైలు ఎప్పుడు వస్తుంది?"
       },
       {
        "en": "Which platform?",
-       "native": "कौन सा प्लेटफ़ॉर्म?",
-       "say": "kaun saa platform?",
-       "speak": "कौन सा प्लेटफ़ॉर्म?"
+       "native": "ఏ ప్లాట్‌ఫారమ్?",
+       "say": "",
+       "speak": "ఏ ప్లాట్‌ఫారమ్?"
       },
       {
        "en": "Is this seat free?",
-       "native": "क्या यह सीट खाली है?",
-       "say": "kyaa yah seat khaalee hai?",
-       "speak": "क्या यह सीट खाली है?"
+       "native": "ఈ సీటు ఖాళీగా ఉందా?",
+       "say": "",
+       "speak": "ఈ సీటు ఖాళీగా ఉందా?"
       },
       {
        "en": "Tell me when my stop comes.",
-       "native": "मेरा स्टॉप आए तो बता दीजिए।",
-       "say": "meraa stop aaye to bataa deejiye.",
-       "speak": "मेरा स्टॉप आए तो बता दीजिए।"
+       "native": "నా స్టాప్ రాగానే చెప్పండి.",
+       "say": "",
+       "speak": "నా స్టాప్ రాగానే చెప్పండి."
       }
      ]
     },
     {
-     "title": "11. At a restaurant",
+     "title": "11. రెస్టారెంట్‌లో",
      "phrases": [
       {
        "en": "A table for two.",
-       "native": "दो लोगों के लिए टेबल चाहिए।",
-       "say": "do logon ke liye Tebal chaahiye.",
-       "speak": "दो लोगों के लिए टेबल चाहिए।"
+       "native": "ఇద్దరికి ఒక టేబుల్ కావాలి.",
+       "say": "",
+       "speak": "ఇద్దరికి ఒక టేబుల్ కావాలి."
       },
       {
        "en": "Please show the menu.",
-       "native": "मेन्यू दिखाइए।",
-       "say": "menu dikhaaiye.",
-       "speak": "मेन्यू दिखाइए।"
+       "native": "దయచేసి మెనూ చూపించండి.",
+       "say": "",
+       "speak": "దయచేసి మెనూ చూపించండి."
       },
       {
        "en": "Less spicy, please.",
-       "native": "मिर्च कम रखिए।",
-       "say": "mirch kam rakhiye.",
-       "speak": "मिर्च कम रखिए।"
+       "native": "కారం తక్కువగా వేయండి.",
+       "say": "",
+       "speak": "కారం తక్కువగా వేయండి."
       },
       {
        "en": "Some water, please.",
-       "native": "थोड़ा पानी दीजिए।",
-       "say": "thoRaa paanee deejiye.",
-       "speak": "थोड़ा पानी दीजिए।"
+       "native": "కొంచెం నీళ్లు ఇవ్వండి.",
+       "say": "",
+       "speak": "కొంచెం నీళ్లు ఇవ్వండి."
       },
       {
        "en": "The food was very good.",
-       "native": "खाना बहुत अच्छा था।",
-       "say": "khaanaa bahut achchhaa thaa.",
-       "speak": "खाना बहुत अच्छा था।"
+       "native": "భోజనం చాలా బాగుంది.",
+       "say": "",
+       "speak": "భోజనం చాలా బాగుంది."
       },
       {
        "en": "Please bring the bill.",
-       "native": "बिल ले आइए।",
-       "say": "bil le aaiye.",
-       "speak": "बिल ले आइए।"
+       "native": "దయచేసి బిల్లు తీసుకురండి.",
+       "say": "",
+       "speak": "దయచేసి బిల్లు తీసుకురండి."
       }
      ]
     },
     {
-     "title": "12. With a landlord",
+     "title": "12. ఇంటి యజమానితో",
      "phrases": [
       {
        "en": "Is there a room for rent?",
-       "native": "किराए पर कमरा मिलेगा?",
-       "say": "kiraaye par kamraa milegaa?",
-       "speak": "किराए पर कमरा मिलेगा?"
+       "native": "అద్దెకు గది ఉందా?",
+       "say": "",
+       "speak": "అద్దెకు గది ఉందా?"
       },
       {
        "en": "What is the rent?",
-       "native": "किराया कितना है?",
-       "say": "kiraayaa kitnaa hai?",
-       "speak": "किराया कितना है?"
+       "native": "అద్దె ఎంత?",
+       "say": "",
+       "speak": "అద్దె ఎంత?"
       },
       {
        "en": "How much is the deposit?",
-       "native": "डिपॉज़िट कितना है?",
-       "say": "deposit kitnaa hai?",
-       "speak": "डिपॉज़िट कितना है?"
+       "native": "డిపాజిట్ ఎంత అవుతుంది?",
+       "say": "",
+       "speak": "డిపాజిట్ ఎంత అవుతుంది?"
       },
       {
        "en": "Is water available all day?",
-       "native": "क्या पानी पूरे दिन आता है?",
-       "say": "kyaa paanee poore din aataa hai?",
-       "speak": "क्या पानी पूरे दिन आता है?"
+       "native": "రోజుంతా నీళ్లు ఉంటాయా?",
+       "say": "",
+       "speak": "రోజుంతా నీళ్లు ఉంటాయా?"
       },
       {
        "en": "The tap is leaking.",
-       "native": "नल टपक रहा है।",
-       "say": "nal Tapak rahaa hai.",
-       "speak": "नल टपक रहा है।"
+       "native": "కుళాయి లీక్ అవుతోంది.",
+       "say": "",
+       "speak": "కుళాయి లీక్ అవుతోంది."
       },
       {
        "en": "There is no electricity.",
-       "native": "बिजली चली गई है।",
-       "say": "bijlee chalee gaee hai.",
-       "speak": "बिजली चली गई है।"
+       "native": "కరెంటు లేదు.",
+       "say": "",
+       "speak": "కరెంటు లేదు."
       }
      ]
     },
     {
-     "title": "13. With neighbours",
+     "title": "13. ఇరుగుపొరుగు వారితో",
      "phrases": [
       {
        "en": "I have just moved in next door.",
-       "native": "हम अभी पड़ोस में रहने आए हैं।",
-       "say": "ham abhee paRos mein rahne aaye hain.",
-       "speak": "हम अभी पड़ोस में रहने आए हैं।"
+       "native": "నేను ఇప్పుడే పక్క ఇంటికి మారాను.",
+       "say": "",
+       "speak": "నేను ఇప్పుడే పక్క ఇంటికి మారాను."
       },
       {
        "en": "When is the garbage collected?",
-       "native": "कचरे वाला कब आता है?",
-       "say": "kachre vaalaa kab aataa hai?",
-       "speak": "कचरे वाला कब आता है?"
+       "native": "చెత్త ఎప్పుడు సేకరిస్తారు?",
+       "say": "",
+       "speak": "చెత్త ఎప్పుడు సేకరిస్తారు?"
       },
       {
        "en": "Could you help me?",
-       "native": "क्या आप थोड़ी मदद करेंगे?",
-       "say": "kyaa aap thoRee madad karenge?",
-       "speak": "क्या आप थोड़ी मदद करेंगे?"
+       "native": "మీరు నాకు సహాయం చేయగలరా?",
+       "say": "",
+       "speak": "మీరు నాకు సహాయం చేయగలరా?"
       },
       {
        "en": "Please come to our home.",
-       "native": "हमारे घर आइए।",
-       "say": "hamaare ghar aaiye.",
-       "speak": "हमारे घर आइए।"
+       "native": "దయచేసి మా ఇంటికి రండి.",
+       "say": "",
+       "speak": "దయచేసి మా ఇంటికి రండి."
       },
       {
        "en": "Thank you very much.",
-       "native": "बहुत-बहुत धन्यवाद।",
-       "say": "bahut-bahut dhanyavaad.",
-       "speak": "बहुत-बहुत धन्यवाद।"
+       "native": "చాలా ధన్యవాదాలు.",
+       "say": "",
+       "speak": "చాలా ధన్యవాదాలు."
       }
      ]
     },
     {
-     "title": "14. Asking for directions",
+     "title": "14. దారి అడగడం",
      "phrases": [
       {
        "en": "Where is the hospital?",
-       "native": "अस्पताल कहाँ है?",
-       "say": "aspataal kahaan hai?",
-       "speak": "अस्पताल कहाँ है?"
+       "native": "ఆసుపత్రి ఎక్కడ ఉంది?",
+       "say": "",
+       "speak": "ఆసుపత్రి ఎక్కడ ఉంది?"
       },
       {
        "en": "How far is it?",
-       "native": "कितनी दूर है?",
-       "say": "kitnee door hai?",
-       "speak": "कितनी दूर है?"
+       "native": "అది ఎంత దూరంలో ఉంది?",
+       "say": "",
+       "speak": "అది ఎంత దూరంలో ఉంది?"
       },
       {
        "en": "Is it nearby?",
-       "native": "क्या पास में ही है?",
-       "say": "kyaa paas mein hee hai?",
-       "speak": "क्या पास में ही है?"
+       "native": "అది దగ్గరలోనే ఉందా?",
+       "say": "",
+       "speak": "అది దగ్గరలోనే ఉందా?"
       },
       {
        "en": "I have lost my way.",
-       "native": "मैं रास्ता भूल गया हूँ। (man) / भूल गई हूँ। (woman)",
-       "say": "main raastaa bhool gayaa hoon. / bhool gaee hoon.",
-       "speak": "मैं रास्ता भूल गया हूँ।, भूल गई हूँ।"
+       "native": "నేను దారి తప్పాను.",
+       "say": "",
+       "speak": "నేను దారి తప్పాను."
       }
      ]
     },
     {
-     "title": "15. Emergencies",
+     "title": "15. అత్యవసర పరిస్థితులు",
      "phrases": [
       {
        "en": "Help!",
-       "native": "बचाओ! / मदद करो!",
-       "say": "bachaao! / madad karo!",
-       "speak": "बचाओ!, मदद करो!"
+       "native": "రక్షించండి!",
+       "say": "",
+       "speak": "రక్షించండి!"
       },
       {
        "en": "Call an ambulance.",
-       "native": "एम्बुलेंस बुलाइए।",
-       "say": "ambulance bulaaiye.",
-       "speak": "एम्बुलेंस बुलाइए।"
+       "native": "ఆంబులెన్స్‌ను పిలవండి.",
+       "say": "",
+       "speak": "ఆంబులెన్స్‌ను పిలవండి."
       },
       {
        "en": "Call the police.",
-       "native": "पुलिस को बुलाइए।",
-       "say": "police ko bulaaiye.",
-       "speak": "पुलिस को बुलाइए।"
+       "native": "పోలీసులను పిలవండి.",
+       "say": "",
+       "speak": "పోలీసులను పిలవండి."
       },
       {
        "en": "I have lost my phone.",
-       "native": "मेरा फ़ोन खो गया है।",
-       "say": "meraa phone kho gayaa hai.",
-       "speak": "मेरा फ़ोन खो गया है।"
+       "native": "నా ఫోన్ పోయింది.",
+       "say": "",
+       "speak": "నా ఫోన్ పోయింది."
       }
      ]
     },
     {
-     "title": "16. Numbers for shopping",
+     "title": "16. షాపింగ్ కోసం సంఖ్యలు",
      "phrases": [
       {
        "en": "One, two, three",
-       "native": "एक, दो, तीन",
-       "say": "ek, do, teen",
-       "speak": "एक, दो, तीन"
+       "native": "ఒకటి, రెండు, మూడు",
+       "say": "",
+       "speak": "ఒకటి, రెండు, మూడు"
       },
       {
        "en": "Four, five, six",
-       "native": "चार, पाँच, छह",
-       "say": "chaar, paanch, chhah",
-       "speak": "चार, पाँच, छह"
+       "native": "నాలుగు, ఐదు, ఆరు",
+       "say": "",
+       "speak": "నాలుగు, ఐదు, ఆరు"
       },
       {
        "en": "Seven, eight, nine",
-       "native": "सात, आठ, नौ",
-       "say": "saat, aaTh, nau",
-       "speak": "सात, आठ, नौ"
+       "native": "ఏడు, ఎనిమిది, తొమ్మిది",
+       "say": "",
+       "speak": "ఏడు, ఎనిమిది, తొమ్మిది"
       },
       {
        "en": "Ten, twenty, fifty",
-       "native": "दस, बीस, पचास",
-       "say": "das, bees, pachaas",
-       "speak": "दस, बीस, पचास"
+       "native": "పది, ఇరవై, యాభై",
+       "say": "",
+       "speak": "పది, ఇరవై, యాభై"
       },
       {
        "en": "One hundred, five hundred",
-       "native": "एक सौ, पाँच सौ",
-       "say": "ek sau, paanch sau",
-       "speak": "एक सौ, पाँच सौ"
+       "native": "వంద, ఐదు వందలు",
+       "say": "",
+       "speak": "వంద, ఐదు వందలు"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "kn-IN",
+   "label": "Kannada",
+   "title": "Everyday Kannada Conversations",
+   "note": "Machine-translated from the English guide with Sarvam-Translate. Tap Hear to listen in Kannada.",
+   "footer": "In an emergency in India, you can dial 112.",
+   "sections": [
+    {
+     "title": "1. ಶುಭಾಶಯಗಳು: ಅನೌಪಚಾರಿಕ (ಸ್ನೇಹಿತರು, ನಿಮ್ಮ ವಯಸ್ಸಿನವರು)",
+     "phrases": [
+      {
+       "en": "Hi, how are you?",
+       "native": "ಹಾಯ್, ಹೇಗಿದ್ದೀರಿ?",
+       "say": "",
+       "speak": "ಹಾಯ್, ಹೇಗಿದ್ದೀರಿ?"
+      },
+      {
+       "en": "I am fine.",
+       "native": "ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ.",
+       "say": "",
+       "speak": "ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ."
+      },
+      {
+       "en": "What's new?",
+       "native": "ಏನಾದರೂ ಹೊಸ ಸುದ್ದಿ ಇದೆಯಾ?",
+       "say": "",
+       "speak": "ಏನಾದರೂ ಹೊಸ ಸುದ್ದಿ ಇದೆಯಾ?"
+      },
+      {
+       "en": "Nothing much.",
+       "native": "ಏನೂ ಇಲ್ಲ.",
+       "say": "",
+       "speak": "ಏನೂ ಇಲ್ಲ."
+      },
+      {
+       "en": "Did you eat?",
+       "native": "ಊಟ ಮಾಡಿದೀರಾ?",
+       "say": "",
+       "speak": "ಊಟ ಮಾಡಿದೀರಾ?"
+      },
+      {
+       "en": "See you.",
+       "native": "ನಂತರ ಭೇಟಿಯಾಗೋಣ.",
+       "say": "",
+       "speak": "ನಂತರ ಭೇಟಿಯಾಗೋಣ."
+      }
+     ]
+    },
+    {
+     "title": "2. ಶುಭಾಶಯಗಳು: ಔಪಚಾರಿಕ (ಹಿರಿಯರು, ಕಚೇರಿ, ಅಪರಿಚಿತರು)",
+     "phrases": [
+      {
+       "en": "Hello.",
+       "native": "ನಮಸ್ಕಾರ.",
+       "say": "",
+       "speak": "ನಮಸ್ಕಾರ."
+      },
+      {
+       "en": "How are you?",
+       "native": "ಹೇಗಿದ್ದೀರಿ?",
+       "say": "",
+       "speak": "ಹೇಗಿದ್ದೀರಿ?"
+      },
+      {
+       "en": "I am well, thank you.",
+       "native": "ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ, ಧನ್ಯವಾದಗಳು.",
+       "say": "",
+       "speak": "ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ, ಧನ್ಯವಾದಗಳು."
+      },
+      {
+       "en": "Good morning.",
+       "native": "ಶುಭೋದಯ.",
+       "say": "",
+       "speak": "ಶುಭೋದಯ."
+      },
+      {
+       "en": "Nice to meet you.",
+       "native": "ನಿಮ್ಮನ್ನು ಭೇಟಿಯಾಗಿದ್ದು ಸಂತೋಷವಾಯಿತು.",
+       "say": "",
+       "speak": "ನಿಮ್ಮನ್ನು ಭೇಟಿಯಾಗಿದ್ದು ಸಂತೋಷವಾಯಿತು."
+      },
+      {
+       "en": "Please excuse me.",
+       "native": "ದಯವಿಟ್ಟು ಕ್ಷಮಿಸಿ.",
+       "say": "",
+       "speak": "ದಯವಿಟ್ಟು ಕ್ಷಮಿಸಿ."
+      },
+      {
+       "en": "I will take your leave.",
+       "native": "ನಾನು ಈಗ ಹೊರಡುತ್ತೇನೆ.",
+       "say": "",
+       "speak": "ನಾನು ಈಗ ಹೊರಡುತ್ತೇನೆ."
+      }
+     ]
+    },
+    {
+     "title": "3. ನಿಮ್ಮನ್ನು ಪರಿಚಯಿಸಿಕೊಳ್ಳುವುದು",
+     "phrases": [
+      {
+       "en": "What is your name?",
+       "native": "ನಿಮ್ಮ ಹೆಸರೇನು?",
+       "say": "",
+       "speak": "ನಿಮ್ಮ ಹೆಸರೇನು?"
+      },
+      {
+       "en": "My name is ___.",
+       "native": "ನನ್ನ ಹೆಸರು ___.",
+       "say": "",
+       "speak": "ನನ್ನ ಹೆಸರು ___."
+      },
+      {
+       "en": "Where are you from?",
+       "native": "ನೀವು ಎಲ್ಲಿಂದ ಬಂದಿದ್ದೀರಿ?",
+       "say": "",
+       "speak": "ನೀವು ಎಲ್ಲಿಂದ ಬಂದಿದ್ದೀರಿ?"
+      },
+      {
+       "en": "I am from ___.",
+       "native": "ನಾನು ___ ನಿಂದ ಬಂದಿದ್ದೇನೆ.",
+       "say": "",
+       "speak": "ನಾನು ___ ನಿಂದ ಬಂದಿದ್ದೇನೆ."
+      },
+      {
+       "en": "I have a new job here.",
+       "native": "ನನಗೆ ಇಲ್ಲಿ ಹೊಸ ಕೆಲಸವಿದೆ.",
+       "say": "",
+       "speak": "ನನಗೆ ಇಲ್ಲಿ ಹೊಸ ಕೆಲಸವಿದೆ."
+      },
+      {
+       "en": "I don't know much Marathi.",
+       "native": "ನನಗೆ ಹೆಚ್ಚು ಮರಾಠಿ ಬರುವುದಿಲ್ಲ.",
+       "say": "",
+       "speak": "ನನಗೆ ಹೆಚ್ಚು ಮರಾಠಿ ಬರುವುದಿಲ್ಲ."
+      },
+      {
+       "en": "Please speak slowly.",
+       "native": "ದಯವಿಟ್ಟು ನಿಧಾನವಾಗಿ ಮಾತನಾಡಿ.",
+       "say": "",
+       "speak": "ದಯವಿಟ್ಟು ನಿಧಾನವಾಗಿ ಮಾತನಾಡಿ."
+      }
+     ]
+    },
+    {
+     "title": "4. ದಿನಸಿ ಅಂಗಡಿಯಲ್ಲಿ",
+     "phrases": [
+      {
+       "en": "Brother, I need one kilo of rice.",
+       "native": "ಅಣ್ಣಾ, ನನಗೆ ಒಂದು ಕಿಲೋ ಅಕ್ಕಿ ಬೇಕು.",
+       "say": "",
+       "speak": "ಅಣ್ಣಾ, ನನಗೆ ಒಂದು ಕಿಲೋ ಅಕ್ಕಿ ಬೇಕು."
+      },
+      {
+       "en": "Do you have wheat flour?",
+       "native": "ಗೋಧಿ ಹಿಟ್ಟು ಇದೆಯಾ?",
+       "say": "",
+       "speak": "ಗೋಧಿ ಹಿಟ್ಟು ಇದೆಯಾ?"
+      },
+      {
+       "en": "Give half a kilo of sugar.",
+       "native": "ಅರ್ಧ ಕಿಲೋ ಸಕ್ಕರೆ ಕೊಡಿ.",
+       "say": "",
+       "speak": "ಅರ್ಧ ಕಿಲೋ ಸಕ್ಕರೆ ಕೊಡಿ."
+      },
+      {
+       "en": "How much is this?",
+       "native": "ಇದಕ್ಕೆ ಎಷ್ಟು ಬೆಲೆ?",
+       "say": "",
+       "speak": "ಇದಕ್ಕೆ ಎಷ್ಟು ಬೆಲೆ?"
+      },
+      {
+       "en": "One litre of oil, please.",
+       "native": "ಒಂದು ಲೀಟರ್ ಎಣ್ಣೆ ಕೊಡಿ, ದಯವಿಟ್ಟು.",
+       "say": "",
+       "speak": "ಒಂದು ಲೀಟರ್ ಎಣ್ಣೆ ಕೊಡಿ, ದಯವಿಟ್ಟು."
+      },
+      {
+       "en": "How much is the total?",
+       "native": "ಒಟ್ಟು ಎಷ್ಟು ಆಗುತ್ತದೆ?",
+       "say": "",
+       "speak": "ಒಟ್ಟು ಎಷ್ಟು ಆಗುತ್ತದೆ?"
+      },
+      {
+       "en": "Can I pay by UPI?",
+       "native": "ನಾನು ಯುಪಿಐ (UPI) ಮೂಲಕ ಪಾವತಿಸಬಹುದೇ?",
+       "say": "",
+       "speak": "ನಾನು ಯುಪಿಐ (UPI) ಮೂಲಕ ಪಾವತಿಸಬಹುದೇ?"
+      },
+      {
+       "en": "Please give a bag.",
+       "native": "ದಯವಿಟ್ಟು ಒಂದು ಚೀಲ ಕೊಡಿ.",
+       "say": "",
+       "speak": "ದಯವಿಟ್ಟು ಒಂದು ಚೀಲ ಕೊಡಿ."
+      }
+     ]
+    },
+    {
+     "title": "5. ತರಕಾರಿ ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ",
+     "phrases": [
+      {
+       "en": "How much are the onions?",
+       "native": "ಈರುಳ್ಳಿಯ ಬೆಲೆ ಎಷ್ಟು?",
+       "say": "",
+       "speak": "ಈರುಳ್ಳಿಯ ಬೆಲೆ ಎಷ್ಟು?"
+      },
+      {
+       "en": "That is too expensive.",
+       "native": "ಅದು ತುಂಬಾ ದುಬಾರಿಯಾಗಿದೆ.",
+       "say": "",
+       "speak": "ಅದು ತುಂಬಾ ದುಬಾರಿಯಾಗಿದೆ."
+      },
+      {
+       "en": "Reduce it a little.",
+       "native": "ಸ್ವಲ್ಪ ಕಡಿಮೆ ಮಾಡಿ.",
+       "say": "",
+       "speak": "ಸ್ವಲ್ಪ ಕಡಿಮೆ ಮಾಡಿ."
+      },
+      {
+       "en": "Give fresh ones.",
+       "native": "ತಾಜಾ ತರಕಾರಿ ಕೊಡಿ.",
+       "say": "",
+       "speak": "ತಾಜಾ ತರಕಾರಿ ಕೊಡಿ."
+      },
+      {
+       "en": "A quarter kilo of tomatoes.",
+       "native": "ಕಾಲು ಕಿಲೋ ಟೊಮೆಟೊ.",
+       "say": "",
+       "speak": "ಕಾಲು ಕಿಲೋ ಟೊಮೆಟೊ."
+      },
+      {
+       "en": "Add some coriander.",
+       "native": "ಸ್ವಲ್ಪ ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಸೇರಿಸಿ.",
+       "say": "",
+       "speak": "ಸ್ವಲ್ಪ ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು ಸೇರಿಸಿ."
+      }
+     ]
+    },
+    {
+     "title": "6. ಔಷಧಿ ಅಂಗಡಿಯಲ್ಲಿ",
+     "phrases": [
+      {
+       "en": "I need this medicine.",
+       "native": "ನನಗೆ ಈ ಔಷಧಿ ಬೇಕು.",
+       "say": "",
+       "speak": "ನನಗೆ ಈ ಔಷಧಿ ಬೇಕು."
+      },
+      {
+       "en": "Here is the prescription.",
+       "native": "ಇಲ್ಲಿ ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್ ಇದೆ.",
+       "say": "",
+       "speak": "ಇಲ್ಲಿ ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್ ಇದೆ."
+      },
+      {
+       "en": "I have a fever.",
+       "native": "ನನಗೆ ಜ್ವರ ಬಂದಿದೆ.",
+       "say": "",
+       "speak": "ನನಗೆ ಜ್ವರ ಬಂದಿದೆ."
+      },
+      {
+       "en": "I have a headache.",
+       "native": "ನನಗೆ ತಲೆನೋವು ಇದೆ.",
+       "say": "",
+       "speak": "ನನಗೆ ತಲೆನೋವು ಇದೆ."
+      },
+      {
+       "en": "I am allergic to this.",
+       "native": "ನನಗೆ ಇದಕ್ಕೆ ಅಲರ್ಜಿ ಇದೆ.",
+       "say": "",
+       "speak": "ನನಗೆ ಇದಕ್ಕೆ ಅಲರ್ಜಿ ಇದೆ."
+      },
+      {
+       "en": "When should I take it?",
+       "native": "ನಾನು ಇದನ್ನು ಯಾವಾಗ ತೆಗೆದುಕೊಳ್ಳಬೇಕು?",
+       "say": "",
+       "speak": "ನಾನು ಇದನ್ನು ಯಾವಾಗ ತೆಗೆದುಕೊಳ್ಳಬೇಕು?"
+      },
+      {
+       "en": "Before food or after food?",
+       "native": "ಊಟಕ್ಕೆ ಮೊದಲು ಅಥವಾ ನಂತರವೇ?",
+       "say": "",
+       "speak": "ಊಟಕ್ಕೆ ಮೊದಲು ಅಥವಾ ನಂತರವೇ?"
+      },
+      {
+       "en": "Is there a doctor nearby?",
+       "native": "ಹತ್ತಿರದಲ್ಲಿ ವೈದ್ಯರು ಇದ್ದಾರೆಯೇ?",
+       "say": "",
+       "speak": "ಹತ್ತಿರದಲ್ಲಿ ವೈದ್ಯರು ಇದ್ದಾರೆಯೇ?"
+      }
+     ]
+    },
+    {
+     "title": "7. ಸ್ಟೇಷನರಿ ಅಂಗಡಿಯಲ್ಲಿ",
+     "phrases": [
+      {
+       "en": "I need a blue pen.",
+       "native": "ನನಗೆ ಒಂದು ನೀಲಿ ಪೆನ್ ಬೇಕು.",
+       "say": "",
+       "speak": "ನನಗೆ ಒಂದು ನೀಲಿ ಪೆನ್ ಬೇಕು."
+      },
+      {
+       "en": "Do you have notebooks?",
+       "native": "ನೋಟ್‌ಬುಕ್‌ಗಳು ಇವೆಯಾ?",
+       "say": "",
+       "speak": "ನೋಟ್‌ಬುಕ್‌ಗಳು ಇವೆಯಾ?"
+      },
+      {
+       "en": "I need a file folder.",
+       "native": "ನನಗೆ ಒಂದು ಫೈಲ್ ಫೋಲ್ಡರ್ ಬೇಕು.",
+       "say": "",
+       "speak": "ನನಗೆ ಒಂದು ಫೈಲ್ ಫೋಲ್ಡರ್ ಬೇಕು."
+      },
+      {
+       "en": "Can you make a photocopy?",
+       "native": "ನೀವು ಫೋಟೊಕಾಪಿ ಮಾಡಬಹುದೇ?",
+       "say": "",
+       "speak": "ನೀವು ಫೋಟೊಕಾಪಿ ಮಾಡಬಹುದೇ?"
+      },
+      {
+       "en": "Two copies, please.",
+       "native": "ಎರಡು ಕಾಪಿಗಳು ಬೇಕು, ದಯವಿಟ್ಟು.",
+       "say": "",
+       "speak": "ಎರಡು ಕಾಪಿಗಳು ಬೇಕು, ದಯವಿಟ್ಟು."
+      },
+      {
+       "en": "Do you have glue and scissors?",
+       "native": "ನಿಮ್ಮ ಬಳಿ ಅಂಟು ಮತ್ತು ಕತ್ತರಿ ಇದೆಯಾ?",
+       "say": "",
+       "speak": "ನಿಮ್ಮ ಬಳಿ ಅಂಟು ಮತ್ತು ಕತ್ತರಿ ಇದೆಯಾ?"
+      }
+     ]
+    },
+    {
+     "title": "8. ಸಿಹಿತಿಂಡಿ ಅಂಗಡಿಯಲ್ಲಿ",
+     "phrases": [
+      {
+       "en": "Which sweets are fresh?",
+       "native": "ಯಾವ ಸಿಹಿತಿಂಡಿಗಳು ತಾಜಾವಾಗಿವೆ?",
+       "say": "",
+       "speak": "ಯಾವ ಸಿಹಿತಿಂಡಿಗಳು ತಾಜಾವಾಗಿವೆ?"
+      },
+      {
+       "en": "Half a kilo of pedhe.",
+       "native": "ಅರ್ಧ ಕಿಲೋ ಪೆಡೆ.",
+       "say": "",
+       "speak": "ಅರ್ಧ ಕಿಲೋ ಪೆಡೆ."
+      },
+      {
+       "en": "May I taste a little?",
+       "native": "ನಾನು ಸ್ವಲ್ಪ ರುಚಿ ನೋಡಬಹುದೇ?",
+       "say": "",
+       "speak": "ನಾನು ಸ್ವಲ್ಪ ರುಚಿ ನೋಡಬಹುದೇ?"
+      },
+      {
+       "en": "Is it very sweet?",
+       "native": "ಇದು ತುಂಬಾ ಸಿಹಿಯಾಗಿದೆಯಾ?",
+       "say": "",
+       "speak": "ಇದು ತುಂಬಾ ಸಿಹಿಯಾಗಿದೆಯಾ?"
+      },
+      {
+       "en": "Please pack it in a box.",
+       "native": "ದಯವಿಟ್ಟು ಇದನ್ನು ಒಂದು ಬಾಕ್ಸ್‌ನಲ್ಲಿ ಪ್ಯಾಕ್ ಮಾಡಿ.",
+       "say": "",
+       "speak": "ದಯವಿಟ್ಟು ಇದನ್ನು ಒಂದು ಬಾಕ್ಸ್‌ನಲ್ಲಿ ಪ್ಯಾಕ್ ಮಾಡಿ."
+      },
+      {
+       "en": "How long will it stay good?",
+       "native": "ಇದು ಎಷ್ಟು ದಿನ ಚೆನ್ನಾಗಿರುತ್ತದೆ?",
+       "say": "",
+       "speak": "ಇದು ಎಷ್ಟು ದಿನ ಚೆನ್ನಾಗಿರುತ್ತದೆ?"
+      }
+     ]
+    },
+    {
+     "title": "9. ಆಟೋ ಅಥವಾ ಕ್ಯಾಬ್‌ನಲ್ಲಿ",
+     "phrases": [
+      {
+       "en": "Will you come to the station?",
+       "native": "ನೀವು ನಿಲ್ದಾಣಕ್ಕೆ ಬರುತ್ತೀರಾ?",
+       "say": "",
+       "speak": "ನೀವು ನಿಲ್ದಾಣಕ್ಕೆ ಬರುತ್ತೀರಾ?"
+      },
+      {
+       "en": "Please go by the meter.",
+       "native": "ದಯವಿಟ್ಟು ಮೀಟರ್ ಪ್ರಕಾರ ಹೋಗಿ.",
+       "say": "",
+       "speak": "ದಯವಿಟ್ಟು ಮೀಟರ್ ಪ್ರಕಾರ ಹೋಗಿ."
+      },
+      {
+       "en": "Turn left.",
+       "native": "ಎಡಕ್ಕೆ ತಿರುಗಿ.",
+       "say": "",
+       "speak": "ಎಡಕ್ಕೆ ತಿರುಗಿ."
+      },
+      {
+       "en": "Turn right.",
+       "native": "ಬಲಕ್ಕೆ ತಿರುಗಿ.",
+       "say": "",
+       "speak": "ಬಲಕ್ಕೆ ತಿರುಗಿ."
+      },
+      {
+       "en": "Go straight.",
+       "native": "ನೇರವಾಗಿ ಹೋಗಿ.",
+       "say": "",
+       "speak": "ನೇರವಾಗಿ ಹೋಗಿ."
+      },
+      {
+       "en": "Stop here.",
+       "native": "ಇಲ್ಲಿ ನಿಲ್ಲಿಸಿ.",
+       "say": "",
+       "speak": "ಇಲ್ಲಿ ನಿಲ್ಲಿಸಿ."
+      },
+      {
+       "en": "How much is the fare?",
+       "native": "ಬಾಡಿಗೆ ಎಷ್ಟು?",
+       "say": "",
+       "speak": "ಬಾಡಿಗೆ ಎಷ್ಟು?"
+      }
+     ]
+    },
+    {
+     "title": "10. ಬಸ್ ನಿಲ್ದಾಣ ಅಥವಾ ರೈಲು ನಿಲ್ದಾಣದಲ್ಲಿ",
+     "phrases": [
+      {
+       "en": "Which bus goes to Shivajinagar?",
+       "native": "ಶಿವಾಜಿನಗರಕ್ಕೆ ಯಾವ ಬಸ್ ಹೋಗುತ್ತದೆ?",
+       "say": "",
+       "speak": "ಶಿವಾಜಿನಗರಕ್ಕೆ ಯಾವ ಬಸ್ ಹೋಗುತ್ತದೆ?"
+      },
+      {
+       "en": "One ticket, please.",
+       "native": "ಒಂದು ಟಿಕೆಟ್ ಕೊಡಿ, ದಯವಿಟ್ಟು.",
+       "say": "",
+       "speak": "ಒಂದು ಟಿಕೆಟ್ ಕೊಡಿ, ದಯವಿಟ್ಟು."
+      },
+      {
+       "en": "When will the train come?",
+       "native": "ರೈಲು ಯಾವಾಗ ಬರುತ್ತದೆ?",
+       "say": "",
+       "speak": "ರೈಲು ಯಾವಾಗ ಬರುತ್ತದೆ?"
+      },
+      {
+       "en": "Which platform?",
+       "native": "ಯಾವ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್?",
+       "say": "",
+       "speak": "ಯಾವ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್?"
+      },
+      {
+       "en": "Is this seat free?",
+       "native": "ಈ ಸೀಟು ಖಾಲಿ ಇದೆಯಾ?",
+       "say": "",
+       "speak": "ಈ ಸೀಟು ಖಾಲಿ ಇದೆಯಾ?"
+      },
+      {
+       "en": "Tell me when my stop comes.",
+       "native": "ನನ್ನ ನಿಲ್ದಾಣ ಬಂದಾಗ ನನಗೆ ತಿಳಿಸಿ.",
+       "say": "",
+       "speak": "ನನ್ನ ನಿಲ್ದಾಣ ಬಂದಾಗ ನನಗೆ ತಿಳಿಸಿ."
+      }
+     ]
+    },
+    {
+     "title": "11. ರೆಸ್ಟೋರೆಂಟ್‌ನಲ್ಲಿ",
+     "phrases": [
+      {
+       "en": "A table for two.",
+       "native": "ಇಬ್ಬರಿಗೆ ಒಂದು ಟೇಬಲ್.",
+       "say": "",
+       "speak": "ಇಬ್ಬರಿಗೆ ಒಂದು ಟೇಬಲ್."
+      },
+      {
+       "en": "Please show the menu.",
+       "native": "ದಯವಿಟ್ಟು ಮೆನು ತೋರಿಸಿ.",
+       "say": "",
+       "speak": "ದಯವಿಟ್ಟು ಮೆನು ತೋರಿಸಿ."
+      },
+      {
+       "en": "Less spicy, please.",
+       "native": "ಕಡಿಮೆ ಖಾರ ಇರಲಿ, ದಯವಿಟ್ಟು.",
+       "say": "",
+       "speak": "ಕಡಿಮೆ ಖಾರ ಇರಲಿ, ದಯವಿಟ್ಟು."
+      },
+      {
+       "en": "Some water, please.",
+       "native": "ಸ್ವಲ್ಪ ನೀರು ಕೊಡಿ, ದಯವಿಟ್ಟು.",
+       "say": "",
+       "speak": "ಸ್ವಲ್ಪ ನೀರು ಕೊಡಿ, ದಯವಿಟ್ಟು."
+      },
+      {
+       "en": "The food was very good.",
+       "native": "ಊಟ ತುಂಬಾ ಚೆನ್ನಾಗಿತ್ತು.",
+       "say": "",
+       "speak": "ಊಟ ತುಂಬಾ ಚೆನ್ನಾಗಿತ್ತು."
+      },
+      {
+       "en": "Please bring the bill.",
+       "native": "ದಯವಿಟ್ಟು ಬಿಲ್ ತನ್ನಿ.",
+       "say": "",
+       "speak": "ದಯವಿಟ್ಟು ಬಿಲ್ ತನ್ನಿ."
+      }
+     ]
+    },
+    {
+     "title": "12. ಮನೆ ಮಾಲೀಕರೊಂದಿಗೆ",
+     "phrases": [
+      {
+       "en": "Is there a room for rent?",
+       "native": "ಬಾಡಿಗೆಗೆ ರೂಮ್ ಇದೆಯಾ?",
+       "say": "",
+       "speak": "ಬಾಡಿಗೆಗೆ ರೂಮ್ ಇದೆಯಾ?"
+      },
+      {
+       "en": "What is the rent?",
+       "native": "ಬಾಡಿಗೆ ಎಷ್ಟು?",
+       "say": "",
+       "speak": "ಬಾಡಿಗೆ ಎಷ್ಟು?"
+      },
+      {
+       "en": "How much is the deposit?",
+       "native": "ಡೆಪಾಸಿಟ್ ಎಷ್ಟು?",
+       "say": "",
+       "speak": "ಡೆಪಾಸಿಟ್ ಎಷ್ಟು?"
+      },
+      {
+       "en": "Is water available all day?",
+       "native": "ದಿನವಿಡೀ ನೀರು ಸಿಗುತ್ತದೆಯಾ?",
+       "say": "",
+       "speak": "ದಿನವಿಡೀ ನೀರು ಸಿಗುತ್ತದೆಯಾ?"
+      },
+      {
+       "en": "The tap is leaking.",
+       "native": "ಟ್ಯಾಪ್ ಸೋರುತ್ತಿದೆ.",
+       "say": "",
+       "speak": "ಟ್ಯಾಪ್ ಸೋರುತ್ತಿದೆ."
+      },
+      {
+       "en": "There is no electricity.",
+       "native": "ಕರೆಂಟ್ ಇಲ್ಲ.",
+       "say": "",
+       "speak": "ಕರೆಂಟ್ ಇಲ್ಲ."
+      }
+     ]
+    },
+    {
+     "title": "13. ನೆರೆಹೊರೆಯವರೊಂದಿಗೆ",
+     "phrases": [
+      {
+       "en": "I have just moved in next door.",
+       "native": "ನಾನು ಈಗಷ್ಟೇ ಪಕ್ಕದ ಮನೆಗೆ ಬಂದಿದ್ದೇನೆ.",
+       "say": "",
+       "speak": "ನಾನು ಈಗಷ್ಟೇ ಪಕ್ಕದ ಮನೆಗೆ ಬಂದಿದ್ದೇನೆ."
+      },
+      {
+       "en": "When is the garbage collected?",
+       "native": "ಕಸವನ್ನು ಯಾವಾಗ ಸಂಗ್ರಹಿಸಲಾಗುತ್ತದೆ?",
+       "say": "",
+       "speak": "ಕಸವನ್ನು ಯಾವಾಗ ಸಂಗ್ರಹಿಸಲಾಗುತ್ತದೆ?"
+      },
+      {
+       "en": "Could you help me?",
+       "native": "ನೀವು ನನಗೆ ಸಹಾಯ ಮಾಡಬಹುದೇ?",
+       "say": "",
+       "speak": "ನೀವು ನನಗೆ ಸಹಾಯ ಮಾಡಬಹುದೇ?"
+      },
+      {
+       "en": "Please come to our home.",
+       "native": "ದಯವಿಟ್ಟು ನಮ್ಮ ಮನೆಗೆ ಬನ್ನಿ.",
+       "say": "",
+       "speak": "ದಯವಿಟ್ಟು ನಮ್ಮ ಮನೆಗೆ ಬನ್ನಿ."
+      },
+      {
+       "en": "Thank you very much.",
+       "native": "ತುಂಬಾ ಧನ್ಯವಾದಗಳು.",
+       "say": "",
+       "speak": "ತುಂಬಾ ಧನ್ಯವಾದಗಳು."
+      }
+     ]
+    },
+    {
+     "title": "14. ದಾರಿ ಕೇಳುವುದು",
+     "phrases": [
+      {
+       "en": "Where is the hospital?",
+       "native": "ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?",
+       "say": "",
+       "speak": "ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?"
+      },
+      {
+       "en": "How far is it?",
+       "native": "ಅದು ಎಷ್ಟು ದೂರದಲ್ಲಿದೆ?",
+       "say": "",
+       "speak": "ಅದು ಎಷ್ಟು ದೂರದಲ್ಲಿದೆ?"
+      },
+      {
+       "en": "Is it nearby?",
+       "native": "ಅದು ಹತ್ತಿರದಲ್ಲಿದೆಯಾ?",
+       "say": "",
+       "speak": "ಅದು ಹತ್ತಿರದಲ್ಲಿದೆಯಾ?"
+      },
+      {
+       "en": "I have lost my way.",
+       "native": "ನಾನು ದಾರಿ ತಪ್ಪಿದ್ದೇನೆ.",
+       "say": "",
+       "speak": "ನಾನು ದಾರಿ ತಪ್ಪಿದ್ದೇನೆ."
+      }
+     ]
+    },
+    {
+     "title": "15. ತುರ್ತು ಪರಿಸ್ಥಿತಿಗಳು",
+     "phrases": [
+      {
+       "en": "Help!",
+       "native": "ಸಹಾಯ ಮಾಡಿ!",
+       "say": "",
+       "speak": "ಸಹಾಯ ಮಾಡಿ!"
+      },
+      {
+       "en": "Call an ambulance.",
+       "native": "ಆಂಬ್ಯುಲೆನ್ಸ್ ಕರೆಯಿರಿ.",
+       "say": "",
+       "speak": "ಆಂಬ್ಯುಲೆನ್ಸ್ ಕರೆಯಿರಿ."
+      },
+      {
+       "en": "Call the police.",
+       "native": "ಪೊಲೀಸರನ್ನು ಕರೆಯಿರಿ.",
+       "say": "",
+       "speak": "ಪೊಲೀಸರನ್ನು ಕರೆಯಿರಿ."
+      },
+      {
+       "en": "I have lost my phone.",
+       "native": "ನನ್ನ ಫೋನ್ ಕಳೆದುಹೋಗಿದೆ.",
+       "say": "",
+       "speak": "ನನ್ನ ಫೋನ್ ಕಳೆದುಹೋಗಿದೆ."
+      }
+     ]
+    },
+    {
+     "title": "16. ಶಾಪಿಂಗ್‌ಗಾಗಿ ಸಂಖ್ಯೆಗಳು",
+     "phrases": [
+      {
+       "en": "One, two, three",
+       "native": "ಒಂದು, ಎರಡು, ಮೂರು",
+       "say": "",
+       "speak": "ಒಂದು, ಎರಡು, ಮೂರು"
+      },
+      {
+       "en": "Four, five, six",
+       "native": "ನಾಲ್ಕು, ಐದು, ಆರು",
+       "say": "",
+       "speak": "ನಾಲ್ಕು, ಐದು, ಆರು"
+      },
+      {
+       "en": "Seven, eight, nine",
+       "native": "ಏಳು, ಎಂಟು, ಒಂಬತ್ತು",
+       "say": "",
+       "speak": "ಏಳು, ಎಂಟು, ಒಂಬತ್ತು"
+      },
+      {
+       "en": "Ten, twenty, fifty",
+       "native": "ಹತ್ತು, ಇಪ್ಪತ್ತು, ಐವತ್ತು",
+       "say": "",
+       "speak": "ಹತ್ತು, ಇಪ್ಪತ್ತು, ಐವತ್ತು"
+      },
+      {
+       "en": "One hundred, five hundred",
+       "native": "ನೂರು, ಐನೂರು",
+       "say": "",
+       "speak": "ನೂರು, ಐನೂರು"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "ml-IN",
+   "label": "Malayalam",
+   "title": "Everyday Malayalam Conversations",
+   "note": "Machine-translated from the English guide with Sarvam-Translate. Tap Hear to listen in Malayalam.",
+   "footer": "In an emergency in India, you can dial 112.",
+   "sections": [
+    {
+     "title": "1. അഭിവാദ്യങ്ങൾ: അനൗപചാരികം (സുഹൃത്തുക്കൾ, സമപ്രായക്കാർ)",
+     "phrases": [
+      {
+       "en": "Hi, how are you?",
+       "native": "ഹായ്, സുഖമാണോ?",
+       "say": "",
+       "speak": "ഹായ്, സുഖമാണോ?"
+      },
+      {
+       "en": "I am fine.",
+       "native": "എനിക്ക് സുഖമാണ്.",
+       "say": "",
+       "speak": "എനിക്ക് സുഖമാണ്."
+      },
+      {
+       "en": "What's new?",
+       "native": "പുതിയ വിശേഷങ്ങൾ എന്തൊക്കെയുണ്ട്?",
+       "say": "",
+       "speak": "പുതിയ വിശേഷങ്ങൾ എന്തൊക്കെയുണ്ട്?"
+      },
+      {
+       "en": "Nothing much.",
+       "native": "വല്ലതുമില്ല.",
+       "say": "",
+       "speak": "വല്ലതുമില്ല."
+      },
+      {
+       "en": "Did you eat?",
+       "native": "ഭക്ഷണം കഴിച്ചോ?",
+       "say": "",
+       "speak": "ഭക്ഷണം കഴിച്ചോ?"
+      },
+      {
+       "en": "See you.",
+       "native": "കാണാം.",
+       "say": "",
+       "speak": "കാണാം."
+      }
+     ]
+    },
+    {
+     "title": "2. അഭിവാദ്യങ്ങൾ: ഔപചാരികം (മുതിർന്നവർ, ഓഫീസ്, അപരിചിതർ)",
+     "phrases": [
+      {
+       "en": "Hello.",
+       "native": "നമസ്കാരം.",
+       "say": "",
+       "speak": "നമസ്കാരം."
+      },
+      {
+       "en": "How are you?",
+       "native": "സുഖമാണോ?",
+       "say": "",
+       "speak": "സുഖമാണോ?"
+      },
+      {
+       "en": "I am well, thank you.",
+       "native": "എനിക്ക് സുഖമാണ്, നന്ദി.",
+       "say": "",
+       "speak": "എനിക്ക് സുഖമാണ്, നന്ദി."
+      },
+      {
+       "en": "Good morning.",
+       "native": "സുപ്രഭാതം.",
+       "say": "",
+       "speak": "സുപ്രഭാതം."
+      },
+      {
+       "en": "Nice to meet you.",
+       "native": "നിങ്ങളെ പരിചയപ്പെട്ടതിൽ സന്തോഷം.",
+       "say": "",
+       "speak": "നിങ്ങളെ പരിചയപ്പെട്ടതിൽ സന്തോഷം."
+      },
+      {
+       "en": "Please excuse me.",
+       "native": "ക്ഷമിക്കണം.",
+       "say": "",
+       "speak": "ക്ഷമിക്കണം."
+      },
+      {
+       "en": "I will take your leave.",
+       "native": "ഞാൻ യാത്ര ചോദിക്കുന്നു.",
+       "say": "",
+       "speak": "ഞാൻ യാത്ര ചോദിക്കുന്നു."
+      }
+     ]
+    },
+    {
+     "title": "3. സ്വയം പരിചയപ്പെടുത്തൽ",
+     "phrases": [
+      {
+       "en": "What is your name?",
+       "native": "നിങ്ങളുടെ പേരെന്താണ്?",
+       "say": "",
+       "speak": "നിങ്ങളുടെ പേരെന്താണ്?"
+      },
+      {
+       "en": "My name is ___.",
+       "native": "എന്റെ പേര് ___.",
+       "say": "",
+       "speak": "എന്റെ പേര് ___."
+      },
+      {
+       "en": "Where are you from?",
+       "native": "നിങ്ങൾ എവിടെ നിന്നാണ് വരുന്നത്?",
+       "say": "",
+       "speak": "നിങ്ങൾ എവിടെ നിന്നാണ് വരുന്നത്?"
+      },
+      {
+       "en": "I am from ___.",
+       "native": "ഞാൻ ___-ൽ നിന്നാണ്.",
+       "say": "",
+       "speak": "ഞാൻ ___-ൽ നിന്നാണ്."
+      },
+      {
+       "en": "I have a new job here.",
+       "native": "എനിക്ക് ഇവിടെ പുതിയൊരു ജോലിയിലുണ്ട്.",
+       "say": "",
+       "speak": "എനിക്ക് ഇവിടെ പുതിയൊരു ജോലിയിലുണ്ട്."
+      },
+      {
+       "en": "I don't know much Marathi.",
+       "native": "എനിക്ക് അധികം മറാത്തി അറിയില്ല.",
+       "say": "",
+       "speak": "എനിക്ക് അധികം മറാത്തി അറിയില്ല."
+      },
+      {
+       "en": "Please speak slowly.",
+       "native": "ദയവായി പതുക്കെ സംസാരിക്കുക.",
+       "say": "",
+       "speak": "ദയവായി പതുക്കെ സംസാരിക്കുക."
+      }
+     ]
+    },
+    {
+     "title": "4. പലചരക്ക് കടയിൽ",
+     "phrases": [
+      {
+       "en": "Brother, I need one kilo of rice.",
+       "native": "ചേട്ടാ, എനിക്ക് ഒരു കിലോ അരി വേണം.",
+       "say": "",
+       "speak": "ചേട്ടാ, എനിക്ക് ഒരു കിലോ അരി വേണം."
+      },
+      {
+       "en": "Do you have wheat flour?",
+       "native": "നിങ്ങൾക്ക് ഗോതമ്പ് പൊടി ഉണ്ടോ?",
+       "say": "",
+       "speak": "നിങ്ങൾക്ക് ഗോതമ്പ് പൊടി ഉണ്ടോ?"
+      },
+      {
+       "en": "Give half a kilo of sugar.",
+       "native": "അര കിലോ പഞ്ചസാര തരൂ.",
+       "say": "",
+       "speak": "അര കിലോ പഞ്ചസാര തരൂ."
+      },
+      {
+       "en": "How much is this?",
+       "native": "ഇതിന് എത്രയാണ് വില?",
+       "say": "",
+       "speak": "ഇതിന് എത്രയാണ് വില?"
+      },
+      {
+       "en": "One litre of oil, please.",
+       "native": "ഒരു ലിറ്റർ എണ്ണ തരൂ.",
+       "say": "",
+       "speak": "ഒരു ലിറ്റർ എണ്ണ തരൂ."
+      },
+      {
+       "en": "How much is the total?",
+       "native": "മൊത്തം എത്രയാകും?",
+       "say": "",
+       "speak": "മൊത്തം എത്രയാകും?"
+      },
+      {
+       "en": "Can I pay by UPI?",
+       "native": "എനിക്ക് UPI വഴി പണം നൽകാമോ?",
+       "say": "",
+       "speak": "എനിക്ക് UPI വഴി പണം നൽകാമോ?"
+      },
+      {
+       "en": "Please give a bag.",
+       "native": "ദയവായി ഒരു കവർ തരൂ.",
+       "say": "",
+       "speak": "ദയവായി ഒരു കവർ തരൂ."
+      }
+     ]
+    },
+    {
+     "title": "5. പച്ചക്കറി മാർക്കറ്റിൽ",
+     "phrases": [
+      {
+       "en": "How much are the onions?",
+       "native": "ഉള്ളിക്ക് എത്രയാണ് വില?",
+       "say": "",
+       "speak": "ഉള്ളിക്ക് എത്രയാണ് വില?"
+      },
+      {
+       "en": "That is too expensive.",
+       "native": "അത് വളരെ വില കൂടുതലാണ്.",
+       "say": "",
+       "speak": "അത് വളരെ വില കൂടുതലാണ്."
+      },
+      {
+       "en": "Reduce it a little.",
+       "native": "കുറച്ചൊന്ന് കുറയ്ക്കൂ.",
+       "say": "",
+       "speak": "കുറച്ചൊന്ന് കുറയ്ക്കൂ."
+      },
+      {
+       "en": "Give fresh ones.",
+       "native": "പുതിയത് തരൂ.",
+       "say": "",
+       "speak": "പുതിയത് തരൂ."
+      },
+      {
+       "en": "A quarter kilo of tomatoes.",
+       "native": "കാൽ കിലോ തക്കാളി.",
+       "say": "",
+       "speak": "കാൽ കിലോ തക്കാളി."
+      },
+      {
+       "en": "Add some coriander.",
+       "native": "കുറച്ച് മല്ലിയില കൂടി ചേർക്കൂ.",
+       "say": "",
+       "speak": "കുറച്ച് മല്ലിയില കൂടി ചേർക്കൂ."
+      }
+     ]
+    },
+    {
+     "title": "6. മരുന്നുകടയിൽ",
+     "phrases": [
+      {
+       "en": "I need this medicine.",
+       "native": "എനിക്ക് ഈ മരുന്ന് വേണം.",
+       "say": "",
+       "speak": "എനിക്ക് ഈ മരുന്ന് വേണം."
+      },
+      {
+       "en": "Here is the prescription.",
+       "native": "ഇതാ ഡോക്ടറുടെ കുറിപ്പടി.",
+       "say": "",
+       "speak": "ഇതാ ഡോക്ടറുടെ കുറിപ്പടി."
+      },
+      {
+       "en": "I have a fever.",
+       "native": "എനിക്ക് പനിയുണ്ട്.",
+       "say": "",
+       "speak": "എനിക്ക് പനിയുണ്ട്."
+      },
+      {
+       "en": "I have a headache.",
+       "native": "എനിക്ക് തലവേദനയുണ്ട്.",
+       "say": "",
+       "speak": "എനിക്ക് തലവേദനയുണ്ട്."
+      },
+      {
+       "en": "I am allergic to this.",
+       "native": "എനിക്ക് ഇതിനോട് അലർജിയുണ്ട്.",
+       "say": "",
+       "speak": "എനിക്ക് ഇതിനോട് അലർജിയുണ്ട്."
+      },
+      {
+       "en": "When should I take it?",
+       "native": "ഞാൻ എപ്പോഴാണ് ഇത് കഴിക്കേണ്ടത്?",
+       "say": "",
+       "speak": "ഞാൻ എപ്പോഴാണ് ഇത് കഴിക്കേണ്ടത്?"
+      },
+      {
+       "en": "Before food or after food?",
+       "native": "ഭക്ഷണത്തിന് മുമ്പോ അതോ ശേഷമോ?",
+       "say": "",
+       "speak": "ഭക്ഷണത്തിന് മുമ്പോ അതോ ശേഷമോ?"
+      },
+      {
+       "en": "Is there a doctor nearby?",
+       "native": "അടുത്തായി ഡോക്ടറുണ്ടോ?",
+       "say": "",
+       "speak": "അടുത്തായി ഡോക്ടറുണ്ടോ?"
+      }
+     ]
+    },
+    {
+     "title": "7. സ്റ്റേഷനറി കടയിൽ",
+     "phrases": [
+      {
+       "en": "I need a blue pen.",
+       "native": "എനിക്ക് ഒരു നീല പേന വേണം.",
+       "say": "",
+       "speak": "എനിക്ക് ഒരു നീല പേന വേണം."
+      },
+      {
+       "en": "Do you have notebooks?",
+       "native": "നിങ്ങൾക്ക് നോട്ട്ബുക്കുകൾ ഉണ്ടോ?",
+       "say": "",
+       "speak": "നിങ്ങൾക്ക് നോട്ട്ബുക്കുകൾ ഉണ്ടോ?"
+      },
+      {
+       "en": "I need a file folder.",
+       "native": "എനിക്ക് ഒരു ഫയൽ ഫോൾഡർ വേണം.",
+       "say": "",
+       "speak": "എനിക്ക് ഒരു ഫയൽ ഫോൾഡർ വേണം."
+      },
+      {
+       "en": "Can you make a photocopy?",
+       "native": "നിങ്ങൾക്ക് ഫോട്ടോസ്റ്റാറ്റ് എടുക്കാമോ?",
+       "say": "",
+       "speak": "നിങ്ങൾക്ക് ഫോട്ടോസ്റ്റാറ്റ് എടുക്കാമോ?"
+      },
+      {
+       "en": "Two copies, please.",
+       "native": "രണ്ട് കോപ്പി തരൂ.",
+       "say": "",
+       "speak": "രണ്ട് കോപ്പി തരൂ."
+      },
+      {
+       "en": "Do you have glue and scissors?",
+       "native": "നിങ്ങൾക്ക് പശയും കത്രികയും ഉണ്ടോ?",
+       "say": "",
+       "speak": "നിങ്ങൾക്ക് പശയും കത്രികയും ഉണ്ടോ?"
+      }
+     ]
+    },
+    {
+     "title": "8. മധുരപലഹാര കടയിൽ",
+     "phrases": [
+      {
+       "en": "Which sweets are fresh?",
+       "native": "ഏത് മധുരപലഹാരമാണ് പുതിയത്?",
+       "say": "",
+       "speak": "ഏത് മധുരപലഹാരമാണ് പുതിയത്?"
+      },
+      {
+       "en": "Half a kilo of pedhe.",
+       "native": "അര കിലോ പേഢ.",
+       "say": "",
+       "speak": "അര കിലോ പേഢ."
+      },
+      {
+       "en": "May I taste a little?",
+       "native": "എനിക്ക് കുറച്ചൊന്ന് രുചിച്ചു നോക്കാമോ?",
+       "say": "",
+       "speak": "എനിക്ക് കുറച്ചൊന്ന് രുചിച്ചു നോക്കാമോ?"
+      },
+      {
+       "en": "Is it very sweet?",
+       "native": "ഇത് വല്ലാതെ മധുരമുണ്ടോ?",
+       "say": "",
+       "speak": "ഇത് വല്ലാതെ മധുരമുണ്ടോ?"
+      },
+      {
+       "en": "Please pack it in a box.",
+       "native": "ദയവായി ഇതൊരു ബോക്സിലാക്കി തരൂ.",
+       "say": "",
+       "speak": "ദയവായി ഇതൊരു ബോക്സിലാക്കി തരൂ."
+      },
+      {
+       "en": "How long will it stay good?",
+       "native": "ഇത് എത്ര നേരം കേടുകൂടാതെയിരിക്കും?",
+       "say": "",
+       "speak": "ഇത് എത്ര നേരം കേടുകൂടാതെയിരിക്കും?"
+      }
+     ]
+    },
+    {
+     "title": "9. ഓട്ടോയിലോ കാബിലോ",
+     "phrases": [
+      {
+       "en": "Will you come to the station?",
+       "native": "നിങ്ങൾ സ്റ്റേഷനിലേക്ക് വരുമോ?",
+       "say": "",
+       "speak": "നിങ്ങൾ സ്റ്റേഷനിലേക്ക് വരുമോ?"
+      },
+      {
+       "en": "Please go by the meter.",
+       "native": "ദയവായി മീറ്റർ ഇട്ട് പോകുക.",
+       "say": "",
+       "speak": "ദയവായി മീറ്റർ ഇട്ട് പോകുക."
+      },
+      {
+       "en": "Turn left.",
+       "native": "ഇടത്തോട്ട് തിരിയുക.",
+       "say": "",
+       "speak": "ഇടത്തോട്ട് തിരിയുക."
+      },
+      {
+       "en": "Turn right.",
+       "native": "വലത്തോട്ട് തിരിയുക.",
+       "say": "",
+       "speak": "വലത്തോട്ട് തിരിയുക."
+      },
+      {
+       "en": "Go straight.",
+       "native": "നേരെ പോകുക.",
+       "say": "",
+       "speak": "നേരെ പോകുക."
+      },
+      {
+       "en": "Stop here.",
+       "native": "ഇവിടെ നിർത്തുക.",
+       "say": "",
+       "speak": "ഇവിടെ നിർത്തുക."
+      },
+      {
+       "en": "How much is the fare?",
+       "native": "കൂലി എത്രയാകും?",
+       "say": "",
+       "speak": "കൂലി എത്രയാകും?"
+      }
+     ]
+    },
+    {
+     "title": "10. ബസ് സ്റ്റോപ്പിലോ റെയിൽവേ സ്റ്റേഷനിലോ",
+     "phrases": [
+      {
+       "en": "Which bus goes to Shivajinagar?",
+       "native": "ഏത് ബസ്സാണ് ശിവാജി നഗറിലേക്ക് പോകുന്നത്?",
+       "say": "",
+       "speak": "ഏത് ബസ്സാണ് ശിവാജി നഗറിലേക്ക് പോകുന്നത്?"
+      },
+      {
+       "en": "One ticket, please.",
+       "native": "ഒരു ടിക്കറ്റ് തരൂ.",
+       "say": "",
+       "speak": "ഒരു ടിക്കറ്റ് തരൂ."
+      },
+      {
+       "en": "When will the train come?",
+       "native": "ട്രെയിൻ എപ്പോഴാണ് വരുന്നത്?",
+       "say": "",
+       "speak": "ട്രെയിൻ എപ്പോഴാണ് വരുന്നത്?"
+      },
+      {
+       "en": "Which platform?",
+       "native": "ഏത് പ്ലാറ്റ്‌ഫോമാണ്?",
+       "say": "",
+       "speak": "ഏത് പ്ലാറ്റ്‌ഫോമാണ്?"
+      },
+      {
+       "en": "Is this seat free?",
+       "native": "ഈ സീറ്റ് ഒഴിവുണ്ടോ?",
+       "say": "",
+       "speak": "ഈ സീറ്റ് ഒഴിവുണ്ടോ?"
+      },
+      {
+       "en": "Tell me when my stop comes.",
+       "native": "എന്റെ സ്റ്റോപ്പ് വരുമ്പോൾ പറയണേ.",
+       "say": "",
+       "speak": "എന്റെ സ്റ്റോപ്പ് വരുമ്പോൾ പറയണേ."
+      }
+     ]
+    },
+    {
+     "title": "11. റെസ്റ്റോറന്റിൽ",
+     "phrases": [
+      {
+       "en": "A table for two.",
+       "native": "രണ്ടുപേർക്കുള്ള ഒരു ടേബിൾ.",
+       "say": "",
+       "speak": "രണ്ടുപേർക്കുള്ള ഒരു ടേബിൾ."
+      },
+      {
+       "en": "Please show the menu.",
+       "native": "ദയവായി മെനു കാണിച്ചുതരൂ.",
+       "say": "",
+       "speak": "ദയവായി മെനു കാണിച്ചുതരൂ."
+      },
+      {
+       "en": "Less spicy, please.",
+       "native": "എരിവ് കുറവ് മതി.",
+       "say": "",
+       "speak": "എരിവ് കുറവ് മതി."
+      },
+      {
+       "en": "Some water, please.",
+       "native": "കുറച്ച് വെള്ളം തരൂ.",
+       "say": "",
+       "speak": "കുറച്ച് വെള്ളം തരൂ."
+      },
+      {
+       "en": "The food was very good.",
+       "native": "ഭക്ഷണം വളരെ നല്ലതായിരുന്നു.",
+       "say": "",
+       "speak": "ഭക്ഷണം വളരെ നല്ലതായിരുന്നു."
+      },
+      {
+       "en": "Please bring the bill.",
+       "native": "ദയവായി ബിൽ കൊണ്ടുവരൂ.",
+       "say": "",
+       "speak": "ദയവായി ബിൽ കൊണ്ടുവരൂ."
+      }
+     ]
+    },
+    {
+     "title": "12. വീട്ടുടമസ്ഥനുമായി",
+     "phrases": [
+      {
+       "en": "Is there a room for rent?",
+       "native": "വാടകയ്ക്ക് ഒരു മുറി ഒഴിവുണ്ടോ?",
+       "say": "",
+       "speak": "വാടകയ്ക്ക് ഒരു മുറി ഒഴിവുണ്ടോ?"
+      },
+      {
+       "en": "What is the rent?",
+       "native": "വാടക എത്രയാണ്?",
+       "say": "",
+       "speak": "വാടക എത്രയാണ്?"
+      },
+      {
+       "en": "How much is the deposit?",
+       "native": "സെക്യൂരിറ്റി ഡെപ്പോസിറ്റ് എത്രയാകും?",
+       "say": "",
+       "speak": "സെക്യൂരിറ്റി ഡെപ്പോസിറ്റ് എത്രയാകും?"
+      },
+      {
+       "en": "Is water available all day?",
+       "native": "വെള്ളം ദിവസം മുഴുവൻ കിട്ടുമോ?",
+       "say": "",
+       "speak": "വെള്ളം ദിവസം മുഴുവൻ കിട്ടുമോ?"
+      },
+      {
+       "en": "The tap is leaking.",
+       "native": "ടാപ്പിൽ നിന്ന് വെള്ളം ചോരുന്നുണ്ട്.",
+       "say": "",
+       "speak": "ടാപ്പിൽ നിന്ന് വെള്ളം ചോരുന്നുണ്ട്."
+      },
+      {
+       "en": "There is no electricity.",
+       "native": "വൈദ്യുതിയില്ല.",
+       "say": "",
+       "speak": "വൈദ്യുതിയില്ല."
+      }
+     ]
+    },
+    {
+     "title": "13. അയൽക്കാരുമായി",
+     "phrases": [
+      {
+       "en": "I have just moved in next door.",
+       "native": "ഞാൻ തൊട്ടടുത്ത് പുതിയതായി താമസിക്കാൻ വന്നതാണ്.",
+       "say": "",
+       "speak": "ഞാൻ തൊട്ടടുത്ത് പുതിയതായി താമസിക്കാൻ വന്നതാണ്."
+      },
+      {
+       "en": "When is the garbage collected?",
+       "native": "ചവറ് എപ്പോഴാണ് ശേഖരിക്കുന്നത്?",
+       "say": "",
+       "speak": "ചവറ് എപ്പോഴാണ് ശേഖരിക്കുന്നത്?"
+      },
+      {
+       "en": "Could you help me?",
+       "native": "നിങ്ങൾ എന്നെ സഹായിക്കാമോ?",
+       "say": "",
+       "speak": "നിങ്ങൾ എന്നെ സഹായിക്കാമോ?"
+      },
+      {
+       "en": "Please come to our home.",
+       "native": "ദയവായി ഞങ്ങളുടെ വീട്ടിലേക്ക് വരൂ.",
+       "say": "",
+       "speak": "ദയവായി ഞങ്ങളുടെ വീട്ടിലേക്ക് വരൂ."
+      },
+      {
+       "en": "Thank you very much.",
+       "native": "വളരെ നന്ദി.",
+       "say": "",
+       "speak": "വളരെ നന്ദി."
+      }
+     ]
+    },
+    {
+     "title": "14. വഴി ചോദിക്കൽ",
+     "phrases": [
+      {
+       "en": "Where is the hospital?",
+       "native": "ആശുപത്രി എവിടെയാണ്?",
+       "say": "",
+       "speak": "ആശുപത്രി എവിടെയാണ്?"
+      },
+      {
+       "en": "How far is it?",
+       "native": "അത് എത്ര ദൂരെയുണ്ട്?",
+       "say": "",
+       "speak": "അത് എത്ര ദൂരെയുണ്ട്?"
+      },
+      {
+       "en": "Is it nearby?",
+       "native": "അത് അടുത്താണോ?",
+       "say": "",
+       "speak": "അത് അടുത്താണോ?"
+      },
+      {
+       "en": "I have lost my way.",
+       "native": "എനിക്ക് വഴിതെറ്റി.",
+       "say": "",
+       "speak": "എനിക്ക് വഴിതെറ്റി."
+      }
+     ]
+    },
+    {
+     "title": "15. അത്യാഹിതങ്ങൾ",
+     "phrases": [
+      {
+       "en": "Help!",
+       "native": "സഹായിക്കൂ!",
+       "say": "",
+       "speak": "സഹായിക്കൂ!"
+      },
+      {
+       "en": "Call an ambulance.",
+       "native": "ഒരു ആംബുലൻസ് വിളിക്കൂ.",
+       "say": "",
+       "speak": "ഒരു ആംബുലൻസ് വിളിക്കൂ."
+      },
+      {
+       "en": "Call the police.",
+       "native": "പോലീസിനെ വിളിക്കൂ.",
+       "say": "",
+       "speak": "പോലീസിനെ വിളിക്കൂ."
+      },
+      {
+       "en": "I have lost my phone.",
+       "native": "എന്റെ ഫോൺ നഷ്ടപ്പെട്ടു.",
+       "say": "",
+       "speak": "എന്റെ ഫോൺ നഷ്ടപ്പെട്ടു."
+      }
+     ]
+    },
+    {
+     "title": "16. ഷോപ്പിംഗിനായുള്ള അക്കങ്ങൾ",
+     "phrases": [
+      {
+       "en": "One, two, three",
+       "native": "ഒന്ന്, രണ്ട്, മൂന്ന്",
+       "say": "",
+       "speak": "ഒന്ന്, രണ്ട്, മൂന്ന്"
+      },
+      {
+       "en": "Four, five, six",
+       "native": "നാല്, അഞ്ച്, ആറ്",
+       "say": "",
+       "speak": "നാല്, അഞ്ച്, ആറ്"
+      },
+      {
+       "en": "Seven, eight, nine",
+       "native": "ഏഴ്, എട്ട്, ഒമ്പത്",
+       "say": "",
+       "speak": "ഏഴ്, എട്ട്, ഒമ്പത്"
+      },
+      {
+       "en": "Ten, twenty, fifty",
+       "native": "പത്ത്, ഇരുപത്, അമ്പത്",
+       "say": "",
+       "speak": "പത്ത്, ഇരുപത്, അമ്പത്"
+      },
+      {
+       "en": "One hundred, five hundred",
+       "native": "നൂറ്, അഞ്ഞൂറ്",
+       "say": "",
+       "speak": "നൂറ്, അഞ്ഞൂറ്"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "bn-IN",
+   "label": "Bengali",
+   "title": "Everyday Bengali Conversations",
+   "note": "Machine-translated from the English guide with Sarvam-Translate. Tap Hear to listen in Bengali.",
+   "footer": "In an emergency in India, you can dial 112.",
+   "sections": [
+    {
+     "title": "1. শুভেচ্ছা জানানো: অনানুষ্ঠানিক (বন্ধু, সমবয়সী)",
+     "phrases": [
+      {
+       "en": "Hi, how are you?",
+       "native": "হাই, কেমন আছো?",
+       "say": "",
+       "speak": "হাই, কেমন আছো?"
+      },
+      {
+       "en": "I am fine.",
+       "native": "আমি ভালো আছি।",
+       "say": "",
+       "speak": "আমি ভালো আছি।"
+      },
+      {
+       "en": "What's new?",
+       "native": "নতুন কী খবর?",
+       "say": "",
+       "speak": "নতুন কী খবর?"
+      },
+      {
+       "en": "Nothing much.",
+       "native": "বিশেষ কিছু নেই।",
+       "say": "",
+       "speak": "বিশেষ কিছু নেই।"
+      },
+      {
+       "en": "Did you eat?",
+       "native": "খেয়েছ?",
+       "say": "",
+       "speak": "খেয়েছ?"
+      },
+      {
+       "en": "See you.",
+       "native": "পরে দেখা হবে।",
+       "say": "",
+       "speak": "পরে দেখা হবে।"
+      }
+     ]
+    },
+    {
+     "title": "2. শুভেচ্ছা জানানো: আনুষ্ঠানিক (বয়োজ্যেষ্ঠ, অফিস, অপরিচিত)",
+     "phrases": [
+      {
+       "en": "Hello.",
+       "native": "নমস্কার।",
+       "say": "",
+       "speak": "নমস্কার।"
+      },
+      {
+       "en": "How are you?",
+       "native": "আপনি কেমন আছেন?",
+       "say": "",
+       "speak": "আপনি কেমন আছেন?"
+      },
+      {
+       "en": "I am well, thank you.",
+       "native": "আমি ভালো আছি, ধন্যবাদ।",
+       "say": "",
+       "speak": "আমি ভালো আছি, ধন্যবাদ।"
+      },
+      {
+       "en": "Good morning.",
+       "native": "শুভ সকাল।",
+       "say": "",
+       "speak": "শুভ সকাল।"
+      },
+      {
+       "en": "Nice to meet you.",
+       "native": "আপনার সাথে পরিচিত হয়ে ভালো লাগল।",
+       "say": "",
+       "speak": "আপনার সাথে পরিচিত হয়ে ভালো লাগল।"
+      },
+      {
+       "en": "Please excuse me.",
+       "native": "দয়া করে আমাকে ক্ষমা করবেন।",
+       "say": "",
+       "speak": "দয়া করে আমাকে ক্ষমা করবেন।"
+      },
+      {
+       "en": "I will take your leave.",
+       "native": "আমি এখন বিদায় নিচ্ছি।",
+       "say": "",
+       "speak": "আমি এখন বিদায় নিচ্ছি।"
+      }
+     ]
+    },
+    {
+     "title": "3. নিজের পরিচয় দেওয়া",
+     "phrases": [
+      {
+       "en": "What is your name?",
+       "native": "আপনার নাম কী?",
+       "say": "",
+       "speak": "আপনার নাম কী?"
+      },
+      {
+       "en": "My name is ___.",
+       "native": "আমার নাম ___.",
+       "say": "",
+       "speak": "আমার নাম ___."
+      },
+      {
+       "en": "Where are you from?",
+       "native": "আপনি কোথা থেকে এসেছেন?",
+       "say": "",
+       "speak": "আপনি কোথা থেকে এসেছেন?"
+      },
+      {
+       "en": "I am from ___.",
+       "native": "আমি ___ থেকে এসেছি।",
+       "say": "",
+       "speak": "আমি ___ থেকে এসেছি।"
+      },
+      {
+       "en": "I have a new job here.",
+       "native": "আমি এখানে নতুন চাকরি পেয়েছি।",
+       "say": "",
+       "speak": "আমি এখানে নতুন চাকরি পেয়েছি।"
+      },
+      {
+       "en": "I don't know much Marathi.",
+       "native": "আমি খুব বেশি মারাঠি জানি না।",
+       "say": "",
+       "speak": "আমি খুব বেশি মারাঠি জানি না।"
+      },
+      {
+       "en": "Please speak slowly.",
+       "native": "দয়া করে ধীরে ধীরে কথা বলবেন।",
+       "say": "",
+       "speak": "দয়া করে ধীরে ধীরে কথা বলবেন।"
+      }
+     ]
+    },
+    {
+     "title": "4. মুদির দোকানে",
+     "phrases": [
+      {
+       "en": "Brother, I need one kilo of rice.",
+       "native": "ভাই, আমার এক কেজি চাল লাগবে।",
+       "say": "",
+       "speak": "ভাই, আমার এক কেজি চাল লাগবে।"
+      },
+      {
+       "en": "Do you have wheat flour?",
+       "native": "আপনার কাছে কি আটা আছে?",
+       "say": "",
+       "speak": "আপনার কাছে কি আটা আছে?"
+      },
+      {
+       "en": "Give half a kilo of sugar.",
+       "native": "আধা কেজি চিনি দিন।",
+       "say": "",
+       "speak": "আধা কেজি চিনি দিন।"
+      },
+      {
+       "en": "How much is this?",
+       "native": "এর দাম কত?",
+       "say": "",
+       "speak": "এর দাম কত?"
+      },
+      {
+       "en": "One litre of oil, please.",
+       "native": "এক লিটার তেল দিন।",
+       "say": "",
+       "speak": "এক লিটার তেল দিন।"
+      },
+      {
+       "en": "How much is the total?",
+       "native": "মোট কত টাকা হলো?",
+       "say": "",
+       "speak": "মোট কত টাকা হলো?"
+      },
+      {
+       "en": "Can I pay by UPI?",
+       "native": "আমি কি UPI-এর মাধ্যমে পেমেন্ট করতে পারি?",
+       "say": "",
+       "speak": "আমি কি UPI-এর মাধ্যমে পেমেন্ট করতে পারি?"
+      },
+      {
+       "en": "Please give a bag.",
+       "native": "দয়া করে একটা ব্যাগ দিন।",
+       "say": "",
+       "speak": "দয়া করে একটা ব্যাগ দিন।"
+      }
+     ]
+    },
+    {
+     "title": "5. সবজি বাজারে",
+     "phrases": [
+      {
+       "en": "How much are the onions?",
+       "native": "পেঁয়াজের দাম কত?",
+       "say": "",
+       "speak": "পেঁয়াজের দাম কত?"
+      },
+      {
+       "en": "That is too expensive.",
+       "native": "এটা বড্ড দামি।",
+       "say": "",
+       "speak": "এটা বড্ড দামি।"
+      },
+      {
+       "en": "Reduce it a little.",
+       "native": "দাম একটু কমান।",
+       "say": "",
+       "speak": "দাম একটু কমান।"
+      },
+      {
+       "en": "Give fresh ones.",
+       "native": "তাজাগুলো দিন।",
+       "say": "",
+       "speak": "তাজাগুলো দিন।"
+      },
+      {
+       "en": "A quarter kilo of tomatoes.",
+       "native": "এক চতুর্থাংশ কেজি টমেটো।",
+       "say": "",
+       "speak": "এক চতুর্থাংশ কেজি টমেটো।"
+      },
+      {
+       "en": "Add some coriander.",
+       "native": "একটু ধনেপাতা দিন।",
+       "say": "",
+       "speak": "একটু ধনেপাতা দিন।"
+      }
+     ]
+    },
+    {
+     "title": "6. ওষুধের দোকানে",
+     "phrases": [
+      {
+       "en": "I need this medicine.",
+       "native": "আমার এই ওষুধটা দরকার।",
+       "say": "",
+       "speak": "আমার এই ওষুধটা দরকার।"
+      },
+      {
+       "en": "Here is the prescription.",
+       "native": "এই হলো প্রেসক্রিপশন।",
+       "say": "",
+       "speak": "এই হলো প্রেসক্রিপশন।"
+      },
+      {
+       "en": "I have a fever.",
+       "native": "আমার জ্বর এসেছে।",
+       "say": "",
+       "speak": "আমার জ্বর এসেছে।"
+      },
+      {
+       "en": "I have a headache.",
+       "native": "আমার মাথা ব্যথা করছে।",
+       "say": "",
+       "speak": "আমার মাথা ব্যথা করছে।"
+      },
+      {
+       "en": "I am allergic to this.",
+       "native": "আমার এতে অ্যালার্জি আছে।",
+       "say": "",
+       "speak": "আমার এতে অ্যালার্জি আছে।"
+      },
+      {
+       "en": "When should I take it?",
+       "native": "আমি কখন এটি খাব?",
+       "say": "",
+       "speak": "আমি কখন এটি খাব?"
+      },
+      {
+       "en": "Before food or after food?",
+       "native": "খাবারের আগে নাকি পরে?",
+       "say": "",
+       "speak": "খাবারের আগে নাকি পরে?"
+      },
+      {
+       "en": "Is there a doctor nearby?",
+       "native": "কাছাকাছি কোনো ডাক্তার আছেন?",
+       "say": "",
+       "speak": "কাছাকাছি কোনো ডাক্তার আছেন?"
+      }
+     ]
+    },
+    {
+     "title": "7. স্টেশনারি দোকানে",
+     "phrases": [
+      {
+       "en": "I need a blue pen.",
+       "native": "আমার একটা নীল পেন লাগবে।",
+       "say": "",
+       "speak": "আমার একটা নীল পেন লাগবে।"
+      },
+      {
+       "en": "Do you have notebooks?",
+       "native": "আপনার কাছে কি খাতা আছে?",
+       "say": "",
+       "speak": "আপনার কাছে কি খাতা আছে?"
+      },
+      {
+       "en": "I need a file folder.",
+       "native": "আমার একটা ফাইল ফোল্ডার লাগবে।",
+       "say": "",
+       "speak": "আমার একটা ফাইল ফোল্ডার লাগবে।"
+      },
+      {
+       "en": "Can you make a photocopy?",
+       "native": "আপনি কি ফটোকপি করতে পারবেন?",
+       "say": "",
+       "speak": "আপনি কি ফটোকপি করতে পারবেন?"
+      },
+      {
+       "en": "Two copies, please.",
+       "native": "দুটি কপি দিন।",
+       "say": "",
+       "speak": "দুটি কপি দিন।"
+      },
+      {
+       "en": "Do you have glue and scissors?",
+       "native": "আপনার কাছে কি আঠা আর কাঁচি আছে?",
+       "say": "",
+       "speak": "আপনার কাছে কি আঠা আর কাঁচি আছে?"
+      }
+     ]
+    },
+    {
+     "title": "8. মিষ্টির দোকানে",
+     "phrases": [
+      {
+       "en": "Which sweets are fresh?",
+       "native": "কোন মিষ্টিগুলো তাজা?",
+       "say": "",
+       "speak": "কোন মিষ্টিগুলো তাজা?"
+      },
+      {
+       "en": "Half a kilo of pedhe.",
+       "native": "আধা কেজি পেঁড়া।",
+       "say": "",
+       "speak": "আধা কেজি পেঁড়া।"
+      },
+      {
+       "en": "May I taste a little?",
+       "native": "আমি কি একটু চেখে দেখতে পারি?",
+       "say": "",
+       "speak": "আমি কি একটু চেখে দেখতে পারি?"
+      },
+      {
+       "en": "Is it very sweet?",
+       "native": "এটা কি খুব মিষ্টি?",
+       "say": "",
+       "speak": "এটা কি খুব মিষ্টি?"
+      },
+      {
+       "en": "Please pack it in a box.",
+       "native": "দয়া করে এটি একটা বাক্সে প্যাক করে দিন।",
+       "say": "",
+       "speak": "দয়া করে এটি একটা বাক্সে প্যাক করে দিন।"
+      },
+      {
+       "en": "How long will it stay good?",
+       "native": "এটি কতদিন ভালো থাকবে?",
+       "say": "",
+       "speak": "এটি কতদিন ভালো থাকবে?"
+      }
+     ]
+    },
+    {
+     "title": "9. অটো বা ক্যাবে",
+     "phrases": [
+      {
+       "en": "Will you come to the station?",
+       "native": "আপনি কি স্টেশনে যাবেন?",
+       "say": "",
+       "speak": "আপনি কি স্টেশনে যাবেন?"
+      },
+      {
+       "en": "Please go by the meter.",
+       "native": "দয়া করে মিটার অনুযায়ী যাবেন।",
+       "say": "",
+       "speak": "দয়া করে মিটার অনুযায়ী যাবেন।"
+      },
+      {
+       "en": "Turn left.",
+       "native": "বাঁদিকে ঘুরুন।",
+       "say": "",
+       "speak": "বাঁদিকে ঘুরুন।"
+      },
+      {
+       "en": "Turn right.",
+       "native": "ডানদিকে ঘুরুন।",
+       "say": "",
+       "speak": "ডানদিকে ঘুরুন।"
+      },
+      {
+       "en": "Go straight.",
+       "native": "সোজা যান।",
+       "say": "",
+       "speak": "সোজা যান।"
+      },
+      {
+       "en": "Stop here.",
+       "native": "এখানে থামুন।",
+       "say": "",
+       "speak": "এখানে থামুন।"
+      },
+      {
+       "en": "How much is the fare?",
+       "native": "ভাড়া কত হলো?",
+       "say": "",
+       "speak": "ভাড়া কত হলো?"
+      }
+     ]
+    },
+    {
+     "title": "10. বাস স্টপ বা রেলওয়ে স্টেশনে",
+     "phrases": [
+      {
+       "en": "Which bus goes to Shivajinagar?",
+       "native": "শিবাজিনগরে কোন বাস যায়?",
+       "say": "",
+       "speak": "শিবাজিনগরে কোন বাস যায়?"
+      },
+      {
+       "en": "One ticket, please.",
+       "native": "একটি টিকিট দিন।",
+       "say": "",
+       "speak": "একটি টিকিট দিন।"
+      },
+      {
+       "en": "When will the train come?",
+       "native": "ট্রেন কখন আসবে?",
+       "say": "",
+       "speak": "ট্রেন কখন আসবে?"
+      },
+      {
+       "en": "Which platform?",
+       "native": "কোন প্ল্যাটফর্ম?",
+       "say": "",
+       "speak": "কোন প্ল্যাটফর্ম?"
+      },
+      {
+       "en": "Is this seat free?",
+       "native": "এই সিটটা কি খালি?",
+       "say": "",
+       "speak": "এই সিটটা কি খালি?"
+      },
+      {
+       "en": "Tell me when my stop comes.",
+       "native": "আমার স্টপ এলে আমাকে জানাবেন।",
+       "say": "",
+       "speak": "আমার স্টপ এলে আমাকে জানাবেন।"
+      }
+     ]
+    },
+    {
+     "title": "11. রেস্তোরাঁয়",
+     "phrases": [
+      {
+       "en": "A table for two.",
+       "native": "দু জনের জন্য একটি টেবিল।",
+       "say": "",
+       "speak": "দু জনের জন্য একটি টেবিল।"
+      },
+      {
+       "en": "Please show the menu.",
+       "native": "দয়া করে মেনুটা দেখান।",
+       "say": "",
+       "speak": "দয়া করে মেনুটা দেখান।"
+      },
+      {
+       "en": "Less spicy, please.",
+       "native": "মশলা একটু কম দেবেন।",
+       "say": "",
+       "speak": "মশলা একটু কম দেবেন।"
+      },
+      {
+       "en": "Some water, please.",
+       "native": "একটু জল দিন।",
+       "say": "",
+       "speak": "একটু জল দিন।"
+      },
+      {
+       "en": "The food was very good.",
+       "native": "খাবার খুব ভালো ছিল।",
+       "say": "",
+       "speak": "খাবার খুব ভালো ছিল।"
+      },
+      {
+       "en": "Please bring the bill.",
+       "native": "দয়া করে বিলটা নিয়ে আসুন।",
+       "say": "",
+       "speak": "দয়া করে বিলটা নিয়ে আসুন।"
+      }
+     ]
+    },
+    {
+     "title": "12. বাড়িওয়ালার সাথে",
+     "phrases": [
+      {
+       "en": "Is there a room for rent?",
+       "native": "ভাড়ায় কোনো ঘর আছে?",
+       "say": "",
+       "speak": "ভাড়ায় কোনো ঘর আছে?"
+      },
+      {
+       "en": "What is the rent?",
+       "native": "ভাড়া কত?",
+       "say": "",
+       "speak": "ভাড়া কত?"
+      },
+      {
+       "en": "How much is the deposit?",
+       "native": "ডিপোজিট কত দিতে হবে?",
+       "say": "",
+       "speak": "ডিপোজিট কত দিতে হবে?"
+      },
+      {
+       "en": "Is water available all day?",
+       "native": "সারাদিন জল পাওয়া যায় কি?",
+       "say": "",
+       "speak": "সারাদিন জল পাওয়া যায় কি?"
+      },
+      {
+       "en": "The tap is leaking.",
+       "native": "কলটা লিক করছে।",
+       "say": "",
+       "speak": "কলটা লিক করছে।"
+      },
+      {
+       "en": "There is no electricity.",
+       "native": "বিদ্যুৎ নেই।",
+       "say": "",
+       "speak": "বিদ্যুৎ নেই।"
+      }
+     ]
+    },
+    {
+     "title": "13. প্রতিবেশীদের সাথে",
+     "phrases": [
+      {
+       "en": "I have just moved in next door.",
+       "native": "আমি এইমাত্র পাশের বাড়িতে উঠেছি।",
+       "say": "",
+       "speak": "আমি এইমাত্র পাশের বাড়িতে উঠেছি।"
+      },
+      {
+       "en": "When is the garbage collected?",
+       "native": "আবর্জনা কবে সংগ্রহ করা হয়?",
+       "say": "",
+       "speak": "আবর্জনা কবে সংগ্রহ করা হয়?"
+      },
+      {
+       "en": "Could you help me?",
+       "native": "আপনি কি আমাকে সাহায্য করতে পারেন?",
+       "say": "",
+       "speak": "আপনি কি আমাকে সাহায্য করতে পারেন?"
+      },
+      {
+       "en": "Please come to our home.",
+       "native": "দয়া করে আমাদের বাড়িতে আসুন।",
+       "say": "",
+       "speak": "দয়া করে আমাদের বাড়িতে আসুন।"
+      },
+      {
+       "en": "Thank you very much.",
+       "native": "অনেক ধন্যবাদ।",
+       "say": "",
+       "speak": "অনেক ধন্যবাদ।"
+      }
+     ]
+    },
+    {
+     "title": "14. রাস্তা জিজ্ঞেস করা",
+     "phrases": [
+      {
+       "en": "Where is the hospital?",
+       "native": "হাসপাতাল কোথায়?",
+       "say": "",
+       "speak": "হাসপাতাল কোথায়?"
+      },
+      {
+       "en": "How far is it?",
+       "native": "এটা কত দূরে?",
+       "say": "",
+       "speak": "এটা কত দূরে?"
+      },
+      {
+       "en": "Is it nearby?",
+       "native": "এটা কি কাছাকাছি?",
+       "say": "",
+       "speak": "এটা কি কাছাকাছি?"
+      },
+      {
+       "en": "I have lost my way.",
+       "native": "আমি পথ হারিয়ে ফেলেছি।",
+       "say": "",
+       "speak": "আমি পথ হারিয়ে ফেলেছি।"
+      }
+     ]
+    },
+    {
+     "title": "15. জরুরি অবস্থা",
+     "phrases": [
+      {
+       "en": "Help!",
+       "native": "সাহায্য করুন!",
+       "say": "",
+       "speak": "সাহায্য করুন!"
+      },
+      {
+       "en": "Call an ambulance.",
+       "native": "অ্যাম্বুলেন্স ডাকুন।",
+       "say": "",
+       "speak": "অ্যাম্বুলেন্স ডাকুন।"
+      },
+      {
+       "en": "Call the police.",
+       "native": "পুলিশ ডাকুন।",
+       "say": "",
+       "speak": "পুলিশ ডাকুন।"
+      },
+      {
+       "en": "I have lost my phone.",
+       "native": "আমার ফোন হারিয়ে গেছে।",
+       "say": "",
+       "speak": "আমার ফোন হারিয়ে গেছে।"
+      }
+     ]
+    },
+    {
+     "title": "16. কেনাকাটার জন্য সংখ্যা",
+     "phrases": [
+      {
+       "en": "One, two, three",
+       "native": "এক, দুই, তিন",
+       "say": "",
+       "speak": "এক, দুই, তিন"
+      },
+      {
+       "en": "Four, five, six",
+       "native": "চার, পাঁচ, ছয়",
+       "say": "",
+       "speak": "চার, পাঁচ, ছয়"
+      },
+      {
+       "en": "Seven, eight, nine",
+       "native": "সাত, আট, নয়",
+       "say": "",
+       "speak": "সাত, আট, নয়"
+      },
+      {
+       "en": "Ten, twenty, fifty",
+       "native": "দশ, বিশ, পঞ্চাশ",
+       "say": "",
+       "speak": "দশ, বিশ, পঞ্চাশ"
+      },
+      {
+       "en": "One hundred, five hundred",
+       "native": "একশো, পাঁচশো",
+       "say": "",
+       "speak": "একশো, পাঁচশো"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "gu-IN",
+   "label": "Gujarati",
+   "title": "Everyday Gujarati Conversations",
+   "note": "Machine-translated from the English guide with Sarvam-Translate. Tap Hear to listen in Gujarati.",
+   "footer": "In an emergency in India, you can dial 112.",
+   "sections": [
+    {
+     "title": "1. અભિવાદન: અનૌપચારિક (મિત્રો, તમારી ઉંમરના લોકો)",
+     "phrases": [
+      {
+       "en": "Hi, how are you?",
+       "native": "હાય, કેમ છો?",
+       "say": "",
+       "speak": "હાય, કેમ છો?"
+      },
+      {
+       "en": "I am fine.",
+       "native": "હું મજામાં છું.",
+       "say": "",
+       "speak": "હું મજામાં છું."
+      },
+      {
+       "en": "What's new?",
+       "native": "શું નવું છે?",
+       "say": "",
+       "speak": "શું નવું છે?"
+      },
+      {
+       "en": "Nothing much.",
+       "native": "કંઈ ખાસ નહીં.",
+       "say": "",
+       "speak": "કંઈ ખાસ નહીં."
+      },
+      {
+       "en": "Did you eat?",
+       "native": "તમે જમ્યા?",
+       "say": "",
+       "speak": "તમે જમ્યા?"
+      },
+      {
+       "en": "See you.",
+       "native": "ફરી મળીશું.",
+       "say": "",
+       "speak": "ફરી મળીશું."
+      }
+     ]
+    },
+    {
+     "title": "2. અભિવાદન: ઔપચારિક (વડીલો, ઓફિસ, અજાણ્યા લોકો)",
+     "phrases": [
+      {
+       "en": "Hello.",
+       "native": "નમસ્તે.",
+       "say": "",
+       "speak": "નમસ્તે."
+      },
+      {
+       "en": "How are you?",
+       "native": "તમે કેમ છો?",
+       "say": "",
+       "speak": "તમે કેમ છો?"
+      },
+      {
+       "en": "I am well, thank you.",
+       "native": "હું મજામાં છું, આભાર.",
+       "say": "",
+       "speak": "હું મજામાં છું, આભાર."
+      },
+      {
+       "en": "Good morning.",
+       "native": "સુપ્રભાત.",
+       "say": "",
+       "speak": "સુપ્રભાત."
+      },
+      {
+       "en": "Nice to meet you.",
+       "native": "તમને મળીને આનંદ થયો.",
+       "say": "",
+       "speak": "તમને મળીને આનંદ થયો."
+      },
+      {
+       "en": "Please excuse me.",
+       "native": "કૃપા કરીને મને માફ કરશો.",
+       "say": "",
+       "speak": "કૃપા કરીને મને માફ કરશો."
+      },
+      {
+       "en": "I will take your leave.",
+       "native": "હું હવે રજા લઉં છું.",
+       "say": "",
+       "speak": "હું હવે રજા લઉં છું."
+      }
+     ]
+    },
+    {
+     "title": "3. તમારો પરિચય આપવો",
+     "phrases": [
+      {
+       "en": "What is your name?",
+       "native": "તમારું નામ શું છે?",
+       "say": "",
+       "speak": "તમારું નામ શું છે?"
+      },
+      {
+       "en": "My name is ___.",
+       "native": "મારું નામ ___ છે.",
+       "say": "",
+       "speak": "મારું નામ ___ છે."
+      },
+      {
+       "en": "Where are you from?",
+       "native": "તમે ક્યાંથી છો?",
+       "say": "",
+       "speak": "તમે ક્યાંથી છો?"
+      },
+      {
+       "en": "I am from ___.",
+       "native": "હું ___ થી છું.",
+       "say": "",
+       "speak": "હું ___ થી છું."
+      },
+      {
+       "en": "I have a new job here.",
+       "native": "અહીં મારી નવી નોકરી છે.",
+       "say": "",
+       "speak": "અહીં મારી નવી નોકરી છે."
+      },
+      {
+       "en": "I don't know much Marathi.",
+       "native": "હું બહુ મરાઠી જાણતો નથી.",
+       "say": "",
+       "speak": "હું બહુ મરાઠી જાણતો નથી."
+      },
+      {
+       "en": "Please speak slowly.",
+       "native": "કૃપા કરીને ધીમેથી વાત કરો.",
+       "say": "",
+       "speak": "કૃપા કરીને ધીમેથી વાત કરો."
+      }
+     ]
+    },
+    {
+     "title": "4. કરિયાણાની દુકાનમાં",
+     "phrases": [
+      {
+       "en": "Brother, I need one kilo of rice.",
+       "native": "ભાઈ, મારે એક કિલો ચોખા જોઈએ છે.",
+       "say": "",
+       "speak": "ભાઈ, મારે એક કિલો ચોખા જોઈએ છે."
+      },
+      {
+       "en": "Do you have wheat flour?",
+       "native": "શું તમારી પાસે ઘઉંનો લોટ છે?",
+       "say": "",
+       "speak": "શું તમારી પાસે ઘઉંનો લોટ છે?"
+      },
+      {
+       "en": "Give half a kilo of sugar.",
+       "native": "અડધો કિલો ખાંડ આપો.",
+       "say": "",
+       "speak": "અડધો કિલો ખાંડ આપો."
+      },
+      {
+       "en": "How much is this?",
+       "native": "આ કેટલાના છે?",
+       "say": "",
+       "speak": "આ કેટલાના છે?"
+      },
+      {
+       "en": "One litre of oil, please.",
+       "native": "એક લિટર તેલ આપો, પ્લીઝ.",
+       "say": "",
+       "speak": "એક લિટર તેલ આપો, પ્લીઝ."
+      },
+      {
+       "en": "How much is the total?",
+       "native": "કુલ કેટલા થાય છે?",
+       "say": "",
+       "speak": "કુલ કેટલા થાય છે?"
+      },
+      {
+       "en": "Can I pay by UPI?",
+       "native": "શું હું UPI દ્વારા ચૂકવણી કરી શકું?",
+       "say": "",
+       "speak": "શું હું UPI દ્વારા ચૂકવણી કરી શકું?"
+      },
+      {
+       "en": "Please give a bag.",
+       "native": "કૃપા કરીને એક થેલી આપો.",
+       "say": "",
+       "speak": "કૃપા કરીને એક થેલી આપો."
+      }
+     ]
+    },
+    {
+     "title": "5. શાકભાજી બજારમાં",
+     "phrases": [
+      {
+       "en": "How much are the onions?",
+       "native": "ડુંગળી કેટલાના છે?",
+       "say": "",
+       "speak": "ડુંગળી કેટલાના છે?"
+      },
+      {
+       "en": "That is too expensive.",
+       "native": "તે બહુ મોંઘા છે.",
+       "say": "",
+       "speak": "તે બહુ મોંઘા છે."
+      },
+      {
+       "en": "Reduce it a little.",
+       "native": "થોડા ઓછા કરો.",
+       "say": "",
+       "speak": "થોડા ઓછા કરો."
+      },
+      {
+       "en": "Give fresh ones.",
+       "native": "તાજા આપો.",
+       "say": "",
+       "speak": "તાજા આપો."
+      },
+      {
+       "en": "A quarter kilo of tomatoes.",
+       "native": "પોણો કિલો ટામેટાં.",
+       "say": "",
+       "speak": "પોણો કિલો ટામેટાં."
+      },
+      {
+       "en": "Add some coriander.",
+       "native": "થોડી કોથમીર ઉમેરો.",
+       "say": "",
+       "speak": "થોડી કોથમીર ઉમેરો."
+      }
+     ]
+    },
+    {
+     "title": "6. દવાની દુકાનમાં",
+     "phrases": [
+      {
+       "en": "I need this medicine.",
+       "native": "મારે આ દવા જોઈએ છે.",
+       "say": "",
+       "speak": "મારે આ દવા જોઈએ છે."
+      },
+      {
+       "en": "Here is the prescription.",
+       "native": "આ રહી પ્રિસ્ક્રિપ્શન.",
+       "say": "",
+       "speak": "આ રહી પ્રિસ્ક્રિપ્શન."
+      },
+      {
+       "en": "I have a fever.",
+       "native": "મને તાવ છે.",
+       "say": "",
+       "speak": "મને તાવ છે."
+      },
+      {
+       "en": "I have a headache.",
+       "native": "મારું માથું દુખે છે.",
+       "say": "",
+       "speak": "મારું માથું દુખે છે."
+      },
+      {
+       "en": "I am allergic to this.",
+       "native": "મને આની એલર્જી છે.",
+       "say": "",
+       "speak": "મને આની એલર્જી છે."
+      },
+      {
+       "en": "When should I take it?",
+       "native": "મારે તે ક્યારે લેવી જોઈએ?",
+       "say": "",
+       "speak": "મારે તે ક્યારે લેવી જોઈએ?"
+      },
+      {
+       "en": "Before food or after food?",
+       "native": "જમતા પહેલા કે જમતા પછી?",
+       "say": "",
+       "speak": "જમતા પહેલા કે જમતા પછી?"
+      },
+      {
+       "en": "Is there a doctor nearby?",
+       "native": "શું નજીકમાં કોઈ ડૉક્ટર છે?",
+       "say": "",
+       "speak": "શું નજીકમાં કોઈ ડૉક્ટર છે?"
+      }
+     ]
+    },
+    {
+     "title": "7. સ્ટેશનરીની દુકાનમાં",
+     "phrases": [
+      {
+       "en": "I need a blue pen.",
+       "native": "મારે એક વાદળી પેન જોઈએ છે.",
+       "say": "",
+       "speak": "મારે એક વાદળી પેન જોઈએ છે."
+      },
+      {
+       "en": "Do you have notebooks?",
+       "native": "શું તમારી પાસે નોટબુક છે?",
+       "say": "",
+       "speak": "શું તમારી પાસે નોટબુક છે?"
+      },
+      {
+       "en": "I need a file folder.",
+       "native": "મારે એક ફાઇલ ફોલ્ડર જોઈએ છે.",
+       "say": "",
+       "speak": "મારે એક ફાઇલ ફોલ્ડર જોઈએ છે."
+      },
+      {
+       "en": "Can you make a photocopy?",
+       "native": "શું તમે ફોટોકોપી કરી શકો છો?",
+       "say": "",
+       "speak": "શું તમે ફોટોકોપી કરી શકો છો?"
+      },
+      {
+       "en": "Two copies, please.",
+       "native": "બે કોપી આપો, પ્લીઝ.",
+       "say": "",
+       "speak": "બે કોપી આપો, પ્લીઝ."
+      },
+      {
+       "en": "Do you have glue and scissors?",
+       "native": "શું તમારી પાસે ગુંદર અને કાતર છે?",
+       "say": "",
+       "speak": "શું તમારી પાસે ગુંદર અને કાતર છે?"
+      }
+     ]
+    },
+    {
+     "title": "8. મીઠાઈની દુકાનમાં",
+     "phrases": [
+      {
+       "en": "Which sweets are fresh?",
+       "native": "કઈ મીઠાઈ તાજી છે?",
+       "say": "",
+       "speak": "કઈ મીઠાઈ તાજી છે?"
+      },
+      {
+       "en": "Half a kilo of pedhe.",
+       "native": "અડધો કિલો પેંડા.",
+       "say": "",
+       "speak": "અડધો કિલો પેંડા."
+      },
+      {
+       "en": "May I taste a little?",
+       "native": "શું હું થોડી ચાખી શકું?",
+       "say": "",
+       "speak": "શું હું થોડી ચાખી શકું?"
+      },
+      {
+       "en": "Is it very sweet?",
+       "native": "શું તે બહુ મીઠી છે?",
+       "say": "",
+       "speak": "શું તે બહુ મીઠી છે?"
+      },
+      {
+       "en": "Please pack it in a box.",
+       "native": "કૃપા કરીને તેને બોક્સમાં પેક કરો.",
+       "say": "",
+       "speak": "કૃપા કરીને તેને બોક્સમાં પેક કરો."
+      },
+      {
+       "en": "How long will it stay good?",
+       "native": "તે કેટલા સમય સુધી સારી રહેશે?",
+       "say": "",
+       "speak": "તે કેટલા સમય સુધી સારી રહેશે?"
+      }
+     ]
+    },
+    {
+     "title": "9. ઓટો અથવા કેબમાં",
+     "phrases": [
+      {
+       "en": "Will you come to the station?",
+       "native": "શું તમે સ્ટેશન આવશો?",
+       "say": "",
+       "speak": "શું તમે સ્ટેશન આવશો?"
+      },
+      {
+       "en": "Please go by the meter.",
+       "native": "કૃપા કરીને મીટર પર જાઓ.",
+       "say": "",
+       "speak": "કૃપા કરીને મીટર પર જાઓ."
+      },
+      {
+       "en": "Turn left.",
+       "native": "ડાબે વળો.",
+       "say": "",
+       "speak": "ડાબે વળો."
+      },
+      {
+       "en": "Turn right.",
+       "native": "જમણે વળો.",
+       "say": "",
+       "speak": "જમણે વળો."
+      },
+      {
+       "en": "Go straight.",
+       "native": "સીધા જાઓ.",
+       "say": "",
+       "speak": "સીધા જાઓ."
+      },
+      {
+       "en": "Stop here.",
+       "native": "અહીં ઊભા રહો.",
+       "say": "",
+       "speak": "અહીં ઊભા રહો."
+      },
+      {
+       "en": "How much is the fare?",
+       "native": "ભાડું કેટલું થશે?",
+       "say": "",
+       "speak": "ભાડું કેટલું થશે?"
+      }
+     ]
+    },
+    {
+     "title": "10. બસ સ્ટોપ અથવા રેલવે સ્ટેશન પર",
+     "phrases": [
+      {
+       "en": "Which bus goes to Shivajinagar?",
+       "native": "શિવાજીનગર જતી કઈ બસ છે?",
+       "say": "",
+       "speak": "શિવાજીનગર જતી કઈ બસ છે?"
+      },
+      {
+       "en": "One ticket, please.",
+       "native": "એક ટિકિટ આપો, પ્લીઝ.",
+       "say": "",
+       "speak": "એક ટિકિટ આપો, પ્લીઝ."
+      },
+      {
+       "en": "When will the train come?",
+       "native": "ટ્રેન ક્યારે આવશે?",
+       "say": "",
+       "speak": "ટ્રેન ક્યારે આવશે?"
+      },
+      {
+       "en": "Which platform?",
+       "native": "કયા પ્લેટફોર્મ પર?",
+       "say": "",
+       "speak": "કયા પ્લેટફોર્મ પર?"
+      },
+      {
+       "en": "Is this seat free?",
+       "native": "શું આ સીટ ખાલી છે?",
+       "say": "",
+       "speak": "શું આ સીટ ખાલી છે?"
+      },
+      {
+       "en": "Tell me when my stop comes.",
+       "native": "જ્યારે મારો સ્ટોપ આવે ત્યારે મને જણાવજો.",
+       "say": "",
+       "speak": "જ્યારે મારો સ્ટોપ આવે ત્યારે મને જણાવજો."
+      }
+     ]
+    },
+    {
+     "title": "11. રેસ્ટોરન્ટમાં",
+     "phrases": [
+      {
+       "en": "A table for two.",
+       "native": "બે લોકો માટે એક ટેબલ.",
+       "say": "",
+       "speak": "બે લોકો માટે એક ટેબલ."
+      },
+      {
+       "en": "Please show the menu.",
+       "native": "કૃપા કરીને મેનુ બતાવો.",
+       "say": "",
+       "speak": "કૃપા કરીને મેનુ બતાવો."
+      },
+      {
+       "en": "Less spicy, please.",
+       "native": "ઓછી તીખાશવાળી આપો, પ્લીઝ.",
+       "say": "",
+       "speak": "ઓછી તીખાશવાળી આપો, પ્લીઝ."
+      },
+      {
+       "en": "Some water, please.",
+       "native": "થોડું પાણી આપો, પ્લીઝ.",
+       "say": "",
+       "speak": "થોડું પાણી આપો, પ્લીઝ."
+      },
+      {
+       "en": "The food was very good.",
+       "native": "જમવાનું ખૂબ સરસ હતું.",
+       "say": "",
+       "speak": "જમવાનું ખૂબ સરસ હતું."
+      },
+      {
+       "en": "Please bring the bill.",
+       "native": "કૃપા કરીને બિલ લાવો.",
+       "say": "",
+       "speak": "કૃપા કરીને બિલ લાવો."
+      }
+     ]
+    },
+    {
+     "title": "12. મકાનમાલિક સાથે",
+     "phrases": [
+      {
+       "en": "Is there a room for rent?",
+       "native": "ભાડે રૂમ ખાલી છે?",
+       "say": "",
+       "speak": "ભાડે રૂમ ખાલી છે?"
+      },
+      {
+       "en": "What is the rent?",
+       "native": "ભાડું કેટલું છે?",
+       "say": "",
+       "speak": "ભાડું કેટલું છે?"
+      },
+      {
+       "en": "How much is the deposit?",
+       "native": "ડિપોઝિટ કેટલા છે?",
+       "say": "",
+       "speak": "ડિપોઝિટ કેટલા છે?"
+      },
+      {
+       "en": "Is water available all day?",
+       "native": "શું આખો દિવસ પાણી મળે છે?",
+       "say": "",
+       "speak": "શું આખો દિવસ પાણી મળે છે?"
+      },
+      {
+       "en": "The tap is leaking.",
+       "native": "નળમાંથી પાણી ટપકે છે.",
+       "say": "",
+       "speak": "નળમાંથી પાણી ટપકે છે."
+      },
+      {
+       "en": "There is no electricity.",
+       "native": "વીજળી નથી.",
+       "say": "",
+       "speak": "વીજળી નથી."
+      }
+     ]
+    },
+    {
+     "title": "13. પડોશીઓ સાથે",
+     "phrases": [
+      {
+       "en": "I have just moved in next door.",
+       "native": "હું હમણાં જ બાજુમાં રહેવા આવ્યો છું.",
+       "say": "",
+       "speak": "હું હમણાં જ બાજુમાં રહેવા આવ્યો છું."
+      },
+      {
+       "en": "When is the garbage collected?",
+       "native": "કચરો ક્યારે ઉપાડવામાં આવે છે?",
+       "say": "",
+       "speak": "કચરો ક્યારે ઉપાડવામાં આવે છે?"
+      },
+      {
+       "en": "Could you help me?",
+       "native": "શું તમે મને મદદ કરી શકો છો?",
+       "say": "",
+       "speak": "શું તમે મને મદદ કરી શકો છો?"
+      },
+      {
+       "en": "Please come to our home.",
+       "native": "કૃપા કરીને અમારા ઘરે આવો.",
+       "say": "",
+       "speak": "કૃપા કરીને અમારા ઘરે આવો."
+      },
+      {
+       "en": "Thank you very much.",
+       "native": "તમારો ખૂબ ખૂબ આભાર.",
+       "say": "",
+       "speak": "તમારો ખૂબ ખૂબ આભાર."
+      }
+     ]
+    },
+    {
+     "title": "14. રસ્તો પૂછવો",
+     "phrases": [
+      {
+       "en": "Where is the hospital?",
+       "native": "હોસ્પિટલ ક્યાં છે?",
+       "say": "",
+       "speak": "હોસ્પિટલ ક્યાં છે?"
+      },
+      {
+       "en": "How far is it?",
+       "native": "તે કેટલું દૂર છે?",
+       "say": "",
+       "speak": "તે કેટલું દૂર છે?"
+      },
+      {
+       "en": "Is it nearby?",
+       "native": "શું તે નજીકમાં છે?",
+       "say": "",
+       "speak": "શું તે નજીકમાં છે?"
+      },
+      {
+       "en": "I have lost my way.",
+       "native": "હું રસ્તો ભૂલી ગયો છું.",
+       "say": "",
+       "speak": "હું રસ્તો ભૂલી ગયો છું."
+      }
+     ]
+    },
+    {
+     "title": "15. કટોકટી",
+     "phrases": [
+      {
+       "en": "Help!",
+       "native": "મદદ કરો!",
+       "say": "",
+       "speak": "મદદ કરો!"
+      },
+      {
+       "en": "Call an ambulance.",
+       "native": "એમ્બ્યુલન્સ બોલાવો.",
+       "say": "",
+       "speak": "એમ્બ્યુલન્સ બોલાવો."
+      },
+      {
+       "en": "Call the police.",
+       "native": "પોલીસને બોલાવો.",
+       "say": "",
+       "speak": "પોલીસને બોલાવો."
+      },
+      {
+       "en": "I have lost my phone.",
+       "native": "મારો ફોન ખોવાઈ ગયો છે.",
+       "say": "",
+       "speak": "મારો ફોન ખોવાઈ ગયો છે."
+      }
+     ]
+    },
+    {
+     "title": "16. ખરીદી માટે સંખ્યાઓ",
+     "phrases": [
+      {
+       "en": "One, two, three",
+       "native": "એક, બે, ત્રણ",
+       "say": "",
+       "speak": "એક, બે, ત્રણ"
+      },
+      {
+       "en": "Four, five, six",
+       "native": "ચાર, પાંચ, છ",
+       "say": "",
+       "speak": "ચાર, પાંચ, છ"
+      },
+      {
+       "en": "Seven, eight, nine",
+       "native": "સાત, આઠ, નવ",
+       "say": "",
+       "speak": "સાત, આઠ, નવ"
+      },
+      {
+       "en": "Ten, twenty, fifty",
+       "native": "દસ, વીસ, પચાસ",
+       "say": "",
+       "speak": "દસ, વીસ, પચાસ"
+      },
+      {
+       "en": "One hundred, five hundred",
+       "native": "એક સો, પાંચ સો",
+       "say": "",
+       "speak": "એક સો, પાંચ સો"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "pa-IN",
+   "label": "Punjabi",
+   "title": "Everyday Punjabi Conversations",
+   "note": "Machine-translated from the English guide with Sarvam-Translate. Tap Hear to listen in Punjabi.",
+   "footer": "In an emergency in India, you can dial 112.",
+   "sections": [
+    {
+     "title": "1. ਸਲਾਮ-ਮੁਲਾਕਾਮ: ਗੈਰ-ਰਸਮੀ (ਦੋਸਤ, ਆਪਣੀ ਉਮਰ ਦੇ ਲੋਕ)",
+     "phrases": [
+      {
+       "en": "Hi, how are you?",
+       "native": "ਹੈਲੋ, ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+       "say": "",
+       "speak": "ਹੈਲੋ, ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?"
+      },
+      {
+       "en": "I am fine.",
+       "native": "ਮੈਂ ਠੀਕ ਹਾਂ।",
+       "say": "",
+       "speak": "ਮੈਂ ਠੀਕ ਹਾਂ।"
+      },
+      {
+       "en": "What's new?",
+       "native": "ਕੀ ਨਵਾਂ ਹੈ?",
+       "say": "",
+       "speak": "ਕੀ ਨਵਾਂ ਹੈ?"
+      },
+      {
+       "en": "Nothing much.",
+       "native": "ਕੁਝ ਖਾਸ ਨਹੀਂ।",
+       "say": "",
+       "speak": "ਕੁਝ ਖਾਸ ਨਹੀਂ।"
+      },
+      {
+       "en": "Did you eat?",
+       "native": "ਕੀ ਤੁਸੀਂ ਖਾ ਲਿਆ?",
+       "say": "",
+       "speak": "ਕੀ ਤੁਸੀਂ ਖਾ ਲਿਆ?"
+      },
+      {
+       "en": "See you.",
+       "native": "ਫਿਰ ਮਿਲਦੇ ਹਾਂ।",
+       "say": "",
+       "speak": "ਫਿਰ ਮਿਲਦੇ ਹਾਂ।"
+      }
+     ]
+    },
+    {
+     "title": "2. ਸਲਾਮ-ਮੁਲਾਕਾਮ: ਰਸਮੀ (ਵੱਡੇ-ਵਡੇਰੇ, ਦਫ਼ਤਰ, ਅਜਨਬੀ)",
+     "phrases": [
+      {
+       "en": "Hello.",
+       "native": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ।",
+       "say": "",
+       "speak": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ।"
+      },
+      {
+       "en": "How are you?",
+       "native": "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+       "say": "",
+       "speak": "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?"
+      },
+      {
+       "en": "I am well, thank you.",
+       "native": "ਮੈਂ ਠੀਕ ਹਾਂ, ਧੰਨਵਾਦ।",
+       "say": "",
+       "speak": "ਮੈਂ ਠੀਕ ਹਾਂ, ਧੰਨਵਾਦ।"
+      },
+      {
+       "en": "Good morning.",
+       "native": "ਸੁप्रभात।",
+       "say": "",
+       "speak": "ਸੁप्रभात।"
+      },
+      {
+       "en": "Nice to meet you.",
+       "native": "ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਚੰਗਾ ਲੱਗਿਆ।",
+       "say": "",
+       "speak": "ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਚੰਗਾ ਲੱਗਿਆ।"
+      },
+      {
+       "en": "Please excuse me.",
+       "native": "ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਮੁਆਫ਼ ਕਰਿਓ।",
+       "say": "",
+       "speak": "ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਮੁਆਫ਼ ਕਰਿਓ।"
+      },
+      {
+       "en": "I will take your leave.",
+       "native": "ਮੈਂ ਹੁਣ ਚੱਲਦਾ ਹਾਂ।",
+       "say": "",
+       "speak": "ਮੈਂ ਹੁਣ ਚੱਲਦਾ ਹਾਂ।"
+      }
+     ]
+    },
+    {
+     "title": "3. ਆਪਣੀ ਜਾਣ-ਪਛਾਣ ਕਰਵਾਉਣਾ",
+     "phrases": [
+      {
+       "en": "What is your name?",
+       "native": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+       "say": "",
+       "speak": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?"
+      },
+      {
+       "en": "My name is ___.",
+       "native": "ਮੇਰਾ ਨਾਮ ___ ਹੈ।",
+       "say": "",
+       "speak": "ਮੇਰਾ ਨਾਮ ___ ਹੈ।"
+      },
+      {
+       "en": "Where are you from?",
+       "native": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਦੇ ਹੋ?",
+       "say": "",
+       "speak": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਦੇ ਹੋ?"
+      },
+      {
+       "en": "I am from ___.",
+       "native": "ਮੈਂ ___ ਤੋਂ ਹਾਂ।",
+       "say": "",
+       "speak": "ਮੈਂ ___ ਤੋਂ ਹਾਂ।"
+      },
+      {
+       "en": "I have a new job here.",
+       "native": "ਮੇਰੀ ਇੱਥੇ ਨਵੀਂ ਨੌਕਰੀ ਹੈ।",
+       "say": "",
+       "speak": "ਮੇਰੀ ਇੱਥੇ ਨਵੀਂ ਨੌਕਰੀ ਹੈ।"
+      },
+      {
+       "en": "I don't know much Marathi.",
+       "native": "ਮੈਨੂੰ ਜ਼ਿਆਦਾ ਮਰਾਠੀ ਨਹੀਂ ਆਉਂਦੀ।",
+       "say": "",
+       "speak": "ਮੈਨੂੰ ਜ਼ਿਆਦਾ ਮਰਾਠੀ ਨਹੀਂ ਆਉਂਦੀ।"
+      },
+      {
+       "en": "Please speak slowly.",
+       "native": "ਕਿਰਪਾ ਕਰਕੇ ਹੌਲੀ ਬੋਲੋ।",
+       "say": "",
+       "speak": "ਕਿਰਪਾ ਕਰਕੇ ਹੌਲੀ ਬੋਲੋ।"
+      }
+     ]
+    },
+    {
+     "title": "4. ਕਰਿਆਨੇ ਦੀ ਦੁਕਾਨ 'ਤੇ",
+     "phrases": [
+      {
+       "en": "Brother, I need one kilo of rice.",
+       "native": "ਭਰਾਵਾ, ਮੈਨੂੰ ਇੱਕ ਕਿਲੋ ਚੌਲ ਚਾਹੀਦੇ ਹਨ।",
+       "say": "",
+       "speak": "ਭਰਾਵਾ, ਮੈਨੂੰ ਇੱਕ ਕਿਲੋ ਚੌਲ ਚਾਹੀਦੇ ਹਨ।"
+      },
+      {
+       "en": "Do you have wheat flour?",
+       "native": "ਕੀ ਤੁਹਾਡੇ ਕੋਲ ਕਣਕ ਦਾ ਆਟਾ ਹੈ?",
+       "say": "",
+       "speak": "ਕੀ ਤੁਹਾਡੇ ਕੋਲ ਕਣਕ ਦਾ ਆਟਾ ਹੈ?"
+      },
+      {
+       "en": "Give half a kilo of sugar.",
+       "native": "ਅੱਧਾ ਕਿਲੋ ਖੰਡ ਦੇ ਦਿਓ।",
+       "say": "",
+       "speak": "ਅੱਧਾ ਕਿਲੋ ਖੰਡ ਦੇ ਦਿਓ।"
+      },
+      {
+       "en": "How much is this?",
+       "native": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?",
+       "say": "",
+       "speak": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?"
+      },
+      {
+       "en": "One litre of oil, please.",
+       "native": "ਇੱਕ ਲੀਟਰ ਤੇਲ ਦਿਓ, ਕਿਰਪਾ ਕਰਕੇ।",
+       "say": "",
+       "speak": "ਇੱਕ ਲੀਟਰ ਤੇਲ ਦਿਓ, ਕਿਰਪਾ ਕਰਕੇ।"
+      },
+      {
+       "en": "How much is the total?",
+       "native": "ਕੁੱਲ ਕਿੰਨੇ ਪੈਸੇ ਹੋਏ?",
+       "say": "",
+       "speak": "ਕੁੱਲ ਕਿੰਨੇ ਪੈਸੇ ਹੋਏ?"
+      },
+      {
+       "en": "Can I pay by UPI?",
+       "native": "ਕੀ ਮੈਂ UPI ਰਾਹੀਂ ਭੁਗਤਾਨ ਕਰ ਸਕਦਾ ਹਾਂ?",
+       "say": "",
+       "speak": "ਕੀ ਮੈਂ UPI ਰਾਹੀਂ ਭੁਗਤਾਨ ਕਰ ਸਕਦਾ ਹਾਂ?"
+      },
+      {
+       "en": "Please give a bag.",
+       "native": "ਕਿਰਪਾ ਕਰਕੇ ਇੱਕ ਥੈਲਾ ਦੇ ਦਿਓ।",
+       "say": "",
+       "speak": "ਕਿਰਪਾ ਕਰਕੇ ਇੱਕ ਥੈਲਾ ਦੇ ਦਿਓ।"
+      }
+     ]
+    },
+    {
+     "title": "5. ਸਬਜ਼ੀ ਮੰਡੀ ਵਿੱਚ",
+     "phrases": [
+      {
+       "en": "How much are the onions?",
+       "native": "ਪਿਆਜ਼ ਕਿੰਨੇ ਦਾ ਹੈ?",
+       "say": "",
+       "speak": "ਪਿਆਜ਼ ਕਿੰਨੇ ਦਾ ਹੈ?"
+      },
+      {
+       "en": "That is too expensive.",
+       "native": "ਇਹ ਬਹੁਤ ਮਹਿੰਗਾ ਹੈ।",
+       "say": "",
+       "speak": "ਇਹ ਬਹੁਤ ਮਹਿੰਗਾ ਹੈ।"
+      },
+      {
+       "en": "Reduce it a little.",
+       "native": "ਇਸਨੂੰ ਥੋੜ੍ਹਾ ਘੱਟ ਕਰੋ।",
+       "say": "",
+       "speak": "ਇਸਨੂੰ ਥੋੜ੍ਹਾ ਘੱਟ ਕਰੋ।"
+      },
+      {
+       "en": "Give fresh ones.",
+       "native": "ਤਾਜ਼ੀਆਂ ਸਬਜ਼ੀਆਂ ਦਿਓ।",
+       "say": "",
+       "speak": "ਤਾਜ਼ੀਆਂ ਸਬਜ਼ੀਆਂ ਦਿਓ।"
+      },
+      {
+       "en": "A quarter kilo of tomatoes.",
+       "native": "ਪੌਣਾ ਕਿਲੋ ਟਮਾਟਰ।",
+       "say": "",
+       "speak": "ਪੌਣਾ ਕਿਲੋ ਟਮਾਟਰ।"
+      },
+      {
+       "en": "Add some coriander.",
+       "native": "ਥੋੜ੍ਹੀ ਧਨੀਆ ਪਾ ਦਿਓ।",
+       "say": "",
+       "speak": "ਥੋੜ੍ਹੀ ਧਨੀਆ ਪਾ ਦਿਓ।"
+      }
+     ]
+    },
+    {
+     "title": "6. ਦਵਾਈਆਂ ਦੀ ਦੁਕਾਨ 'ਤੇ",
+     "phrases": [
+      {
+       "en": "I need this medicine.",
+       "native": "ਮੈਨੂੰ ਇਹ ਦਵਾਈ ਚਾਹੀਦੀ ਹੈ।",
+       "say": "",
+       "speak": "ਮੈਨੂੰ ਇਹ ਦਵਾਈ ਚਾਹੀਦੀ ਹੈ।"
+      },
+      {
+       "en": "Here is the prescription.",
+       "native": "ਇਹ ਪਰਚੀ ਹੈ।",
+       "say": "",
+       "speak": "ਇਹ ਪਰਚੀ ਹੈ।"
+      },
+      {
+       "en": "I have a fever.",
+       "native": "ਮੈਨੂੰ ਬੁਖਾਰ ਹੈ।",
+       "say": "",
+       "speak": "ਮੈਨੂੰ ਬੁਖਾਰ ਹੈ।"
+      },
+      {
+       "en": "I have a headache.",
+       "native": "ਮੇਰਾ ਸਿਰ ਦੁਖ ਰਿਹਾ ਹੈ।",
+       "say": "",
+       "speak": "ਮੇਰਾ ਸਿਰ ਦੁਖ ਰਿਹਾ ਹੈ।"
+      },
+      {
+       "en": "I am allergic to this.",
+       "native": "ਮੈਨੂੰ ਇਸ ਤੋਂ ਐਲਰਜੀ ਹੈ।",
+       "say": "",
+       "speak": "ਮੈਨੂੰ ਇਸ ਤੋਂ ਐਲਰਜੀ ਹੈ।"
+      },
+      {
+       "en": "When should I take it?",
+       "native": "ਮੈਨੂੰ ਇਹ ਕਦੋਂ ਲੈਣੀ ਚਾਹੀਦੀ ਹੈ?",
+       "say": "",
+       "speak": "ਮੈਨੂੰ ਇਹ ਕਦੋਂ ਲੈਣੀ ਚਾਹੀਦੀ ਹੈ?"
+      },
+      {
+       "en": "Before food or after food?",
+       "native": "ਖਾਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂ ਬਾਅਦ ਵਿੱਚ?",
+       "say": "",
+       "speak": "ਖਾਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂ ਬਾਅਦ ਵਿੱਚ?"
+      },
+      {
+       "en": "Is there a doctor nearby?",
+       "native": "ਕੀ ਨੇੜੇ ਕੋਈ ਡਾਕਟਰ ਹੈ?",
+       "say": "",
+       "speak": "ਕੀ ਨੇੜੇ ਕੋਈ ਡਾਕਟਰ ਹੈ?"
+      }
+     ]
+    },
+    {
+     "title": "7. ਸਟੇਸ਼ਨਰੀ ਦੀ ਦੁਕਾਨ 'ਤੇ",
+     "phrases": [
+      {
+       "en": "I need a blue pen.",
+       "native": "ਮੈਨੂੰ ਇੱਕ ਨੀਲੀ ਪੈੱਨ ਚਾਹੀਦੀ ਹੈ।",
+       "say": "",
+       "speak": "ਮੈਨੂੰ ਇੱਕ ਨੀਲੀ ਪੈੱਨ ਚਾਹੀਦੀ ਹੈ।"
+      },
+      {
+       "en": "Do you have notebooks?",
+       "native": "ਕੀ ਤੁਹਾਡੇ ਕੋਲ ਕਾਪੀਆਂ ਹਨ?",
+       "say": "",
+       "speak": "ਕੀ ਤੁਹਾਡੇ ਕੋਲ ਕਾਪੀਆਂ ਹਨ?"
+      },
+      {
+       "en": "I need a file folder.",
+       "native": "ਮੈਨੂੰ ਇੱਕ ਫਾਈਲ ਫੋਲਡਰ ਚਾਹੀਦਾ ਹੈ।",
+       "say": "",
+       "speak": "ਮੈਨੂੰ ਇੱਕ ਫਾਈਲ ਫੋਲਡਰ ਚਾਹੀਦਾ ਹੈ।"
+      },
+      {
+       "en": "Can you make a photocopy?",
+       "native": "ਕੀ ਤੁਸੀਂ ਫੋਟੋਕਾਪੀ ਕਰ ਸਕਦੇ ਹੋ?",
+       "say": "",
+       "speak": "ਕੀ ਤੁਸੀਂ ਫੋਟੋਕਾਪੀ ਕਰ ਸਕਦੇ ਹੋ?"
+      },
+      {
+       "en": "Two copies, please.",
+       "native": "ਦੋ ਕਾਪੀਆਂ ਦਿਓ, ਕਿਰਪਾ ਕਰਕੇ।",
+       "say": "",
+       "speak": "ਦੋ ਕਾਪੀਆਂ ਦਿਓ, ਕਿਰਪਾ ਕਰਕੇ।"
+      },
+      {
+       "en": "Do you have glue and scissors?",
+       "native": "ਕੀ ਤੁਹਾਡੇ ਕੋਲ ਗੂੰਦ ਅਤੇ ਕੈਂਚੀ ਹੈ?",
+       "say": "",
+       "speak": "ਕੀ ਤੁਹਾਡੇ ਕੋਲ ਗੂੰਦ ਅਤੇ ਕੈਂਚੀ ਹੈ?"
+      }
+     ]
+    },
+    {
+     "title": "8. ਮਿਠਾਈ ਦੀ ਦੁਕਾਨ 'ਤੇ",
+     "phrases": [
+      {
+       "en": "Which sweets are fresh?",
+       "native": "ਕਿਹੜੀਆਂ ਮਿਠਾਈਆਂ ਤਾਜ਼ੀਆਂ ਹਨ?",
+       "say": "",
+       "speak": "ਕਿਹੜੀਆਂ ਮਿਠਾਈਆਂ ਤਾਜ਼ੀਆਂ ਹਨ?"
+      },
+      {
+       "en": "Half a kilo of pedhe.",
+       "native": "ਅੱਧਾ ਕਿਲੋ ਪੇਢੇ।",
+       "say": "",
+       "speak": "ਅੱਧਾ ਕਿਲੋ ਪੇਢੇ।"
+      },
+      {
+       "en": "May I taste a little?",
+       "native": "ਕੀ ਮੈਂ ਥੋੜ੍ਹਾ ਜਿਹਾ ਚੱਖ ਸਕਦਾ ਹਾਂ?",
+       "say": "",
+       "speak": "ਕੀ ਮੈਂ ਥੋੜ੍ਹਾ ਜਿਹਾ ਚੱਖ ਸਕਦਾ ਹਾਂ?"
+      },
+      {
+       "en": "Is it very sweet?",
+       "native": "ਕੀ ਇਹ ਬਹੁਤ ਮਿੱਠੀ ਹੈ?",
+       "say": "",
+       "speak": "ਕੀ ਇਹ ਬਹੁਤ ਮਿੱਠੀ ਹੈ?"
+      },
+      {
+       "en": "Please pack it in a box.",
+       "native": "ਕਿਰਪਾ ਕਰਕੇ ਇਸਨੂੰ ਇੱਕ ਡੱਬੇ ਵਿੱਚ ਪੈਕ ਕਰ ਦਿਓ।",
+       "say": "",
+       "speak": "ਕਿਰਪਾ ਕਰਕੇ ਇਸਨੂੰ ਇੱਕ ਡੱਬੇ ਵਿੱਚ ਪੈਕ ਕਰ ਦਿਓ।"
+      },
+      {
+       "en": "How long will it stay good?",
+       "native": "ਇਹ ਕਿੰਨੇ ਸਮੇਂ ਤੱਕ ਠੀਕ ਰਹੇਗੀ?",
+       "say": "",
+       "speak": "ਇਹ ਕਿੰਨੇ ਸਮੇਂ ਤੱਕ ਠੀਕ ਰਹੇਗੀ?"
+      }
+     ]
+    },
+    {
+     "title": "9. ਆਟੋ ਜਾਂ ਕੈਬ ਵਿੱਚ",
+     "phrases": [
+      {
+       "en": "Will you come to the station?",
+       "native": "ਕੀ ਤੁਸੀਂ ਸਟੇਸ਼ਨ ਆਓਗੇ?",
+       "say": "",
+       "speak": "ਕੀ ਤੁਸੀਂ ਸਟੇਸ਼ਨ ਆਓਗੇ?"
+      },
+      {
+       "en": "Please go by the meter.",
+       "native": "ਕਿਰਪਾ ਕਰਕੇ ਮੀਟਰ 'ਤੇ ਚਲਾਓ।",
+       "say": "",
+       "speak": "ਕਿਰਪਾ ਕਰਕੇ ਮੀਟਰ 'ਤੇ ਚਲਾਓ।"
+      },
+      {
+       "en": "Turn left.",
+       "native": "ਖੱਬੇ ਮੁੜੋ।",
+       "say": "",
+       "speak": "ਖੱਬੇ ਮੁੜੋ।"
+      },
+      {
+       "en": "Turn right.",
+       "native": "ਸੱਜੇ ਮੁੜੋ।",
+       "say": "",
+       "speak": "ਸੱਜੇ ਮੁੜੋ।"
+      },
+      {
+       "en": "Go straight.",
+       "native": "ਸਿੱਧਾ ਜਾਓ।",
+       "say": "",
+       "speak": "ਸਿੱਧਾ ਜਾਓ।"
+      },
+      {
+       "en": "Stop here.",
+       "native": "ਇੱਥੇ ਰੁਕੋ।",
+       "say": "",
+       "speak": "ਇੱਥੇ ਰੁਕੋ।"
+      },
+      {
+       "en": "How much is the fare?",
+       "native": "ਕਿਰਾਇਆ ਕਿੰਨਾ ਹੋਇਆ?",
+       "say": "",
+       "speak": "ਕਿਰਾਇਆ ਕਿੰਨਾ ਹੋਇਆ?"
+      }
+     ]
+    },
+    {
+     "title": "10. ਬੱਸ ਸਟਾਪ ਜਾਂ ਰੇਲਵੇ ਸਟੇਸ਼ਨ 'ਤੇ",
+     "phrases": [
+      {
+       "en": "Which bus goes to Shivajinagar?",
+       "native": "ਸ਼ਿਵਾਜੀਨਗਰ ਕਿਹੜੀ ਬੱਸ ਜਾਂਦੀ ਹੈ?",
+       "say": "",
+       "speak": "ਸ਼ਿਵਾਜੀਨਗਰ ਕਿਹੜੀ ਬੱਸ ਜਾਂਦੀ ਹੈ?"
+      },
+      {
+       "en": "One ticket, please.",
+       "native": "ਇੱਕ ਟਿਕਟ ਦਿਓ, ਕਿਰਪਾ ਕਰਕੇ।",
+       "say": "",
+       "speak": "ਇੱਕ ਟਿਕਟ ਦਿਓ, ਕਿਰਪਾ ਕਰਕੇ।"
+      },
+      {
+       "en": "When will the train come?",
+       "native": "ਟ੍ਰੇਨ ਕਦੋਂ ਆਵੇਗੀ?",
+       "say": "",
+       "speak": "ਟ੍ਰੇਨ ਕਦੋਂ ਆਵੇਗੀ?"
+      },
+      {
+       "en": "Which platform?",
+       "native": "ਕਿਹੜਾ ਪਲੇਟਫਾਰਮ?",
+       "say": "",
+       "speak": "ਕਿਹੜਾ ਪਲੇਟਫਾਰਮ?"
+      },
+      {
+       "en": "Is this seat free?",
+       "native": "ਕੀ ਇਹ ਸੀਟ ਖਾਲੀ ਹੈ?",
+       "say": "",
+       "speak": "ਕੀ ਇਹ ਸੀਟ ਖਾਲੀ ਹੈ?"
+      },
+      {
+       "en": "Tell me when my stop comes.",
+       "native": "ਜਦੋਂ ਮੇਰਾ ਸਟਾਪ ਆਵੇ ਤਾਂ ਮੈਨੂੰ ਦੱਸ ਦੇਣਾ।",
+       "say": "",
+       "speak": "ਜਦੋਂ ਮੇਰਾ ਸਟਾਪ ਆਵੇ ਤਾਂ ਮੈਨੂੰ ਦੱਸ ਦੇਣਾ।"
+      }
+     ]
+    },
+    {
+     "title": "11. ਰੈਸਟੋਰੈਂਟ ਵਿੱਚ",
+     "phrases": [
+      {
+       "en": "A table for two.",
+       "native": "ਦੋ ਲੋਕਾਂ ਲਈ ਇੱਕ ਮੇਜ਼।",
+       "say": "",
+       "speak": "ਦੋ ਲੋਕਾਂ ਲਈ ਇੱਕ ਮੇਜ਼।"
+      },
+      {
+       "en": "Please show the menu.",
+       "native": "ਕਿਰਪਾ ਕਰਕੇ ਮੀਨੂ ਦਿਖਾਓ।",
+       "say": "",
+       "speak": "ਕਿਰਪਾ ਕਰਕੇ ਮੀਨੂ ਦਿਖਾਓ।"
+      },
+      {
+       "en": "Less spicy, please.",
+       "native": "ਮਿਰਚ ਘੱਟ ਪਾਉਣਾ, ਕਿਰਪਾ ਕਰਕੇ।",
+       "say": "",
+       "speak": "ਮਿਰਚ ਘੱਟ ਪਾਉਣਾ, ਕਿਰਪਾ ਕਰਕੇ।"
+      },
+      {
+       "en": "Some water, please.",
+       "native": "ਥੋੜ੍ਹਾ ਪਾਣੀ ਦਿਓ, ਕਿਰਪਾ ਕਰਕੇ।",
+       "say": "",
+       "speak": "ਥੋੜ੍ਹਾ ਪਾਣੀ ਦਿਓ, ਕਿਰਪਾ ਕਰਕੇ।"
+      },
+      {
+       "en": "The food was very good.",
+       "native": "ਖਾਣਾ ਬਹੁਤ ਵਧੀਆ ਸੀ।",
+       "say": "",
+       "speak": "ਖਾਣਾ ਬਹੁਤ ਵਧੀਆ ਸੀ।"
+      },
+      {
+       "en": "Please bring the bill.",
+       "native": "ਕਿਰਪਾ ਕਰਕੇ ਬਿੱਲ ਲੈ ਆਓ।",
+       "say": "",
+       "speak": "ਕਿਰਪਾ ਕਰਕੇ ਬਿੱਲ ਲੈ ਆਓ।"
+      }
+     ]
+    },
+    {
+     "title": "12. ਮਕਾਨ ਮਾਲਕ ਨਾਲ",
+     "phrases": [
+      {
+       "en": "Is there a room for rent?",
+       "native": "ਕੀ ਕਿਰਾਏ 'ਤੇ ਕਮਰਾ ਮਿਲ ਸਕਦਾ ਹੈ?",
+       "say": "",
+       "speak": "ਕੀ ਕਿਰਾਏ 'ਤੇ ਕਮਰਾ ਮਿਲ ਸਕਦਾ ਹੈ?"
+      },
+      {
+       "en": "What is the rent?",
+       "native": "ਕਿਰਾਇਆ ਕਿੰਨਾ ਹੈ?",
+       "say": "",
+       "speak": "ਕਿਰਾਇਆ ਕਿੰਨਾ ਹੈ?"
+      },
+      {
+       "en": "How much is the deposit?",
+       "native": "ਡਿਪਾਜ਼ਿਟ ਕਿੰਨਾ ਹੈ?",
+       "say": "",
+       "speak": "ਡਿਪਾਜ਼ਿਟ ਕਿੰਨਾ ਹੈ?"
+      },
+      {
+       "en": "Is water available all day?",
+       "native": "ਕੀ ਸਾਰਾ ਦਿਨ ਪਾਣੀ ਆਉਂਦਾ ਹੈ?",
+       "say": "",
+       "speak": "ਕੀ ਸਾਰਾ ਦਿਨ ਪਾਣੀ ਆਉਂਦਾ ਹੈ?"
+      },
+      {
+       "en": "The tap is leaking.",
+       "native": "ਟੂਟੀ ਟਪਕ ਰਹੀ ਹੈ।",
+       "say": "",
+       "speak": "ਟੂਟੀ ਟਪਕ ਰਹੀ ਹੈ।"
+      },
+      {
+       "en": "There is no electricity.",
+       "native": "ਬਿਜਲੀ ਨਹੀਂ ਹੈ।",
+       "say": "",
+       "speak": "ਬਿਜਲੀ ਨਹੀਂ ਹੈ।"
+      }
+     ]
+    },
+    {
+     "title": "13. ਗੁਆਂਢੀਆਂ ਨਾਲ",
+     "phrases": [
+      {
+       "en": "I have just moved in next door.",
+       "native": "ਮੈਂ ਹੁਣੇ ਗੁਆਂਢ ਵਿੱਚ ਆਇਆ ਹਾਂ।",
+       "say": "",
+       "speak": "ਮੈਂ ਹੁਣੇ ਗੁਆਂਢ ਵਿੱਚ ਆਇਆ ਹਾਂ।"
+      },
+      {
+       "en": "When is the garbage collected?",
+       "native": "ਕੂੜਾ ਕਦੋਂ ਚੁੱਕਿਆ ਜਾਂਦਾ ਹੈ?",
+       "say": "",
+       "speak": "ਕੂੜਾ ਕਦੋਂ ਚੁੱਕਿਆ ਜਾਂਦਾ ਹੈ?"
+      },
+      {
+       "en": "Could you help me?",
+       "native": "ਕੀ ਤੁਸੀਂ ਮੇਰੀ ਮਦਦ ਕਰ ਸਕਦੇ ਹੋ?",
+       "say": "",
+       "speak": "ਕੀ ਤੁਸੀਂ ਮੇਰੀ ਮਦਦ ਕਰ ਸਕਦੇ ਹੋ?"
+      },
+      {
+       "en": "Please come to our home.",
+       "native": "ਕਿਰਪਾ ਕਰਕੇ ਸਾਡੇ ਘਰ ਆਓ।",
+       "say": "",
+       "speak": "ਕਿਰਪਾ ਕਰਕੇ ਸਾਡੇ ਘਰ ਆਓ।"
+      },
+      {
+       "en": "Thank you very much.",
+       "native": "ਤੁਹਾਡਾ ਬਹੁਤ ਧੰਨਵਾਦ।",
+       "say": "",
+       "speak": "ਤੁਹਾਡਾ ਬਹੁਤ ਧੰਨਵਾਦ।"
+      }
+     ]
+    },
+    {
+     "title": "14. ਰਸਤਾ ਪੁੱਛਣਾ",
+     "phrases": [
+      {
+       "en": "Where is the hospital?",
+       "native": "ਹਸਪਤਾਲ ਕਿੱਥੇ ਹੈ?",
+       "say": "",
+       "speak": "ਹਸਪਤਾਲ ਕਿੱਥੇ ਹੈ?"
+      },
+      {
+       "en": "How far is it?",
+       "native": "ਇਹ ਕਿੰਨੀ ਦੂਰ ਹੈ?",
+       "say": "",
+       "speak": "ਇਹ ਕਿੰਨੀ ਦੂਰ ਹੈ?"
+      },
+      {
+       "en": "Is it nearby?",
+       "native": "ਕੀ ਇਹ ਨੇੜੇ ਹੈ?",
+       "say": "",
+       "speak": "ਕੀ ਇਹ ਨੇੜੇ ਹੈ?"
+      },
+      {
+       "en": "I have lost my way.",
+       "native": "ਮੈਂ ਰਸਤਾ ਭੁੱਲ ਗਿਆ ਹਾਂ।",
+       "say": "",
+       "speak": "ਮੈਂ ਰਸਤਾ ਭੁੱਲ ਗਿਆ ਹਾਂ।"
+      }
+     ]
+    },
+    {
+     "title": "15. ਐਮਰਜੈਂਸੀ",
+     "phrases": [
+      {
+       "en": "Help!",
+       "native": "ਮਦਦ ਕਰੋ!",
+       "say": "",
+       "speak": "ਮਦਦ ਕਰੋ!"
+      },
+      {
+       "en": "Call an ambulance.",
+       "native": "ਐਂਬੂਲੈਂਸ ਬੁਲਾਓ।",
+       "say": "",
+       "speak": "ਐਂਬੂਲੈਂਸ ਬੁਲਾਓ।"
+      },
+      {
+       "en": "Call the police.",
+       "native": "ਪੁਲਿਸ ਨੂੰ ਬੁਲਾਓ।",
+       "say": "",
+       "speak": "ਪੁਲਿਸ ਨੂੰ ਬੁਲਾਓ।"
+      },
+      {
+       "en": "I have lost my phone.",
+       "native": "ਮੇਰਾ ਫ਼ੋਨ ਗੁਆਚ ਗਿਆ ਹੈ।",
+       "say": "",
+       "speak": "ਮੇਰਾ ਫ਼ੋਨ ਗੁਆਚ ਗਿਆ ਹੈ।"
+      }
+     ]
+    },
+    {
+     "title": "16. ਖਰੀਦਦਾਰੀ ਲਈ ਨੰਬਰ",
+     "phrases": [
+      {
+       "en": "One, two, three",
+       "native": "ਇੱਕ, ਦੋ, ਤਿੰਨ",
+       "say": "",
+       "speak": "ਇੱਕ, ਦੋ, ਤਿੰਨ"
+      },
+      {
+       "en": "Four, five, six",
+       "native": "ਚਾਰ, ਪੰਜ, ਛੇ",
+       "say": "",
+       "speak": "ਚਾਰ, ਪੰਜ, ਛੇ"
+      },
+      {
+       "en": "Seven, eight, nine",
+       "native": "ਸੱਤ, ਅੱਠ, ਨੌਂ",
+       "say": "",
+       "speak": "ਸੱਤ, ਅੱਠ, ਨੌਂ"
+      },
+      {
+       "en": "Ten, twenty, fifty",
+       "native": "ਦਸ, ਵੀਹ, ਪੰਜਾਹ",
+       "say": "",
+       "speak": "ਦਸ, ਵੀਹ, ਪੰਜਾਹ"
+      },
+      {
+       "en": "One hundred, five hundred",
+       "native": "ਸੌ, ਪੰਜ ਸੌ",
+       "say": "",
+       "speak": "ਸੌ, ਪੰਜ ਸੌ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "od-IN",
+   "label": "Odia",
+   "title": "Everyday Odia Conversations",
+   "note": "Machine-translated from the English guide with Sarvam-Translate. Tap Hear to listen in Odia.",
+   "footer": "In an emergency in India, you can dial 112.",
+   "sections": [
+    {
+     "title": "1. ନମସ୍କାର: ଅନୌପଚାରିକ (ସାଙ୍ଗ, ସମବୟସ୍କ ଲୋକ)",
+     "phrases": [
+      {
+       "en": "Hi, how are you?",
+       "native": "ହାଏ, ତୁମେ କେମିତି ଅଛ?",
+       "say": "",
+       "speak": "ହାଏ, ତୁମେ କେମିତି ଅଛ?"
+      },
+      {
+       "en": "I am fine.",
+       "native": "ମୁଁ ଭଲ ଅଛି।",
+       "say": "",
+       "speak": "ମୁଁ ଭଲ ଅଛି।"
+      },
+      {
+       "en": "What's new?",
+       "native": "ନୂଆ କ'ଣ ଚାଲିଛି?",
+       "say": "",
+       "speak": "ନୂଆ କ'ଣ ଚାଲିଛି?"
+      },
+      {
+       "en": "Nothing much.",
+       "native": "କିଛି ଖାସ୍ ନୁହେଁ।",
+       "say": "",
+       "speak": "କିଛି ଖାସ୍ ନୁହେଁ।"
+      },
+      {
+       "en": "Did you eat?",
+       "native": "ତୁମେ ଖାଇଲ କି?",
+       "say": "",
+       "speak": "ତୁମେ ଖାଇଲ କି?"
+      },
+      {
+       "en": "See you.",
+       "native": "ପରେ ଦେଖାହେବ।",
+       "say": "",
+       "speak": "ପରେ ଦେଖାହେବ।"
+      }
+     ]
+    },
+    {
+     "title": "2. ନମସ୍କାର: ଔପଚାରିକ (ବଡ଼ମାନେ, ଅଫିସ୍, ଅଚିହ୍ନା ଲୋକ)",
+     "phrases": [
+      {
+       "en": "Hello.",
+       "native": "ନମସ୍କାର।",
+       "say": "",
+       "speak": "ନମସ୍କାର।"
+      },
+      {
+       "en": "How are you?",
+       "native": "ଆପଣ କେମିତି ଅଛନ୍ତି?",
+       "say": "",
+       "speak": "ଆପଣ କେମିତି ଅଛନ୍ତି?"
+      },
+      {
+       "en": "I am well, thank you.",
+       "native": "ମୁଁ ଭଲ ଅଛି, ଧନ୍ୟବାଦ।",
+       "say": "",
+       "speak": "ମୁଁ ଭଲ ଅଛି, ଧନ୍ୟବାଦ।"
+      },
+      {
+       "en": "Good morning.",
+       "native": "ଶୁଭ ସକାଳ।",
+       "say": "",
+       "speak": "ଶୁଭ ସକାଳ।"
+      },
+      {
+       "en": "Nice to meet you.",
+       "native": "ଆପଣଙ୍କୁ ଭେଟି ବହୁତ ଖୁସି ଲାଗିଲା।",
+       "say": "",
+       "speak": "ଆପଣଙ୍କୁ ଭେଟି ବହୁତ ଖୁସି ଲାଗିଲା।"
+      },
+      {
+       "en": "Please excuse me.",
+       "native": "ଦୟାକରି ମୋତେ କ୍ଷମା କରିବେ।",
+       "say": "",
+       "speak": "ଦୟାକରି ମୋତେ କ୍ଷମା କରିବେ।"
+      },
+      {
+       "en": "I will take your leave.",
+       "native": "ମୁଁ ଏବେ ବିଦାୟ ନେଉଛି।",
+       "say": "",
+       "speak": "ମୁଁ ଏବେ ବିଦାୟ ନେଉଛି।"
+      }
+     ]
+    },
+    {
+     "title": "3. ନିଜର ପରିଚୟ ଦେବା",
+     "phrases": [
+      {
+       "en": "What is your name?",
+       "native": "ଆପଣଙ୍କ ନାମ କ'ଣ?",
+       "say": "",
+       "speak": "ଆପଣଙ୍କ ନାମ କ'ଣ?"
+      },
+      {
+       "en": "My name is ___.",
+       "native": "ମୋ ନାମ ___।",
+       "say": "",
+       "speak": "ମୋ ନାମ ___।"
+      },
+      {
+       "en": "Where are you from?",
+       "native": "ଆପଣ କେଉଁଠାରୁ ଆସିଛନ୍ତି?",
+       "say": "",
+       "speak": "ଆପଣ କେଉଁଠାରୁ ଆସିଛନ୍ତି?"
+      },
+      {
+       "en": "I am from ___.",
+       "native": "ମୁଁ ___ ରୁ ଆସିଛି।",
+       "say": "",
+       "speak": "ମୁଁ ___ ରୁ ଆସିଛି।"
+      },
+      {
+       "en": "I have a new job here.",
+       "native": "ମୁଁ ଏଠାରେ ଗୋଟିଏ ନୂଆ ଚାକିରି ପାଇଛି।",
+       "say": "",
+       "speak": "ମୁଁ ଏଠାରେ ଗୋଟିଏ ନୂଆ ଚାକିରି ପାଇଛି।"
+      },
+      {
+       "en": "I don't know much Marathi.",
+       "native": "ମୁଁ ବେଶୀ ମରାଠୀ ଜାଣିନାହିଁ।",
+       "say": "",
+       "speak": "ମୁଁ ବେଶୀ ମରାଠୀ ଜାଣିନାହିଁ।"
+      },
+      {
+       "en": "Please speak slowly.",
+       "native": "ଦୟାକରି ଧୀରେ ଧୀରେ କୁହନ୍ତୁ।",
+       "say": "",
+       "speak": "ଦୟାକରି ଧୀରେ ଧୀରେ କୁହନ୍ତୁ।"
+      }
+     ]
+    },
+    {
+     "title": "4. ତେଜରାତି ଦୋକାନରେ",
+     "phrases": [
+      {
+       "en": "Brother, I need one kilo of rice.",
+       "native": "ଭାଇ, ମୋତେ ଏକ କିଲୋ ଚାଉଳ ଦରକାର।",
+       "say": "",
+       "speak": "ଭାଇ, ମୋତେ ଏକ କିଲୋ ଚାଉଳ ଦରକାର।"
+      },
+      {
+       "en": "Do you have wheat flour?",
+       "native": "ଆପଣଙ୍କ ପାଖରେ ଗହମ ଅଟା ଅଛି କି?",
+       "say": "",
+       "speak": "ଆପଣଙ୍କ ପାଖରେ ଗହମ ଅଟା ଅଛି କି?"
+      },
+      {
+       "en": "Give half a kilo of sugar.",
+       "native": "ଅଧା କିଲୋ ଚିନି ଦିଅନ୍ତୁ।",
+       "say": "",
+       "speak": "ଅଧା କିଲୋ ଚିନି ଦିଅନ୍ତୁ।"
+      },
+      {
+       "en": "How much is this?",
+       "native": "ଏହାର ଦାମ୍ କେତେ?",
+       "say": "",
+       "speak": "ଏହାର ଦାମ୍ କେତେ?"
+      },
+      {
+       "en": "One litre of oil, please.",
+       "native": "ଦୟାକରି ଏକ ଲିଟର ତେଲ ଦିଅନ୍ତୁ।",
+       "say": "",
+       "speak": "ଦୟାକରି ଏକ ଲିଟର ତେଲ ଦିଅନ୍ତୁ।"
+      },
+      {
+       "en": "How much is the total?",
+       "native": "ମୋଟ କେତେ ଟଙ୍କା ହେବ?",
+       "say": "",
+       "speak": "ମୋଟ କେତେ ଟଙ୍କା ହେବ?"
+      },
+      {
+       "en": "Can I pay by UPI?",
+       "native": "ମୁଁ କ'ଣ UPI ଦ୍ୱାରା ପେମେଣ୍ଟ କରିପାରିବି କି?",
+       "say": "",
+       "speak": "ମୁଁ କ'ଣ UPI ଦ୍ୱାରା ପେମେଣ୍ଟ କରିପାରିବି କି?"
+      },
+      {
+       "en": "Please give a bag.",
+       "native": "ଦୟାକରି ଗୋଟିଏ ବ୍ୟାଗ୍ ଦିଅନ୍ତୁ।",
+       "say": "",
+       "speak": "ଦୟାକରି ଗୋଟିଏ ବ୍ୟାଗ୍ ଦିଅନ୍ତୁ।"
+      }
+     ]
+    },
+    {
+     "title": "5. ପନିପରିବା ବଜାରରେ",
+     "phrases": [
+      {
+       "en": "How much are the onions?",
+       "native": "ପିଆଜର ଦାମ୍ କେତେ?",
+       "say": "",
+       "speak": "ପିଆଜର ଦାମ୍ କେତେ?"
+      },
+      {
+       "en": "That is too expensive.",
+       "native": "ଏହା ବହୁତ ମହଙ୍ଗା।",
+       "say": "",
+       "speak": "ଏହା ବହୁତ ମହଙ୍ଗା।"
+      },
+      {
+       "en": "Reduce it a little.",
+       "native": "ଟିକେ ଦାମ୍ କମାନ୍ତୁ।",
+       "say": "",
+       "speak": "ଟିକେ ଦାମ୍ କମାନ୍ତୁ।"
+      },
+      {
+       "en": "Give fresh ones.",
+       "native": "ତାଜା ପନିପରିବା ଦିଅନ୍ତୁ।",
+       "say": "",
+       "speak": "ତାଜା ପନିପରିବା ଦିଅନ୍ତୁ।"
+      },
+      {
+       "en": "A quarter kilo of tomatoes.",
+       "native": "ଚତୁର୍ଥାଂଶ କିଲୋ ଟମାଟୋ।",
+       "say": "",
+       "speak": "ଚତୁର୍ଥାଂଶ କିଲୋ ଟମାଟୋ।"
+      },
+      {
+       "en": "Add some coriander.",
+       "native": "କିଛି ଧନିଆ ପତ୍ର ଦିଅନ୍ତୁ।",
+       "say": "",
+       "speak": "କିଛି ଧନିଆ ପତ୍ର ଦିଅନ୍ତୁ।"
+      }
+     ]
+    },
+    {
+     "title": "6. ଔଷଧ ଦୋକାନରେ",
+     "phrases": [
+      {
+       "en": "I need this medicine.",
+       "native": "ମୋତେ ଏହି ଔଷଧ ଦରକାର।",
+       "say": "",
+       "speak": "ମୋତେ ଏହି ଔଷଧ ଦରକାର।"
+      },
+      {
+       "en": "Here is the prescription.",
+       "native": "ଏଠାରେ ପ୍ରେସକ୍ରିପସନ୍ ଅଛି।",
+       "say": "",
+       "speak": "ଏଠାରେ ପ୍ରେସକ୍ରିପସନ୍ ଅଛି।"
+      },
+      {
+       "en": "I have a fever.",
+       "native": "ମୋତେ ଜ୍ୱର ହେଉଛି।",
+       "say": "",
+       "speak": "ମୋତେ ଜ୍ୱର ହେଉଛି।"
+      },
+      {
+       "en": "I have a headache.",
+       "native": "ମୋ ମୁଣ୍ଡ ବିନ୍ଧୁଛି।",
+       "say": "",
+       "speak": "ମୋ ମୁଣ୍ଡ ବିନ୍ଧୁଛି।"
+      },
+      {
+       "en": "I am allergic to this.",
+       "native": "ମୋତେ ଏଥିରେ ଆଲର୍ଜି ଅଛି।",
+       "say": "",
+       "speak": "ମୋତେ ଏଥିରେ ଆଲର୍ଜି ଅଛି।"
+      },
+      {
+       "en": "When should I take it?",
+       "native": "ମୁଁ ଏହାକୁ କେବେ ଖାଇବି?",
+       "say": "",
+       "speak": "ମୁଁ ଏହାକୁ କେବେ ଖାଇବି?"
+      },
+      {
+       "en": "Before food or after food?",
+       "native": "ଖାଦ୍ୟ ଖାଇବା ପୂର୍ବରୁ ନା ପରେ?",
+       "say": "",
+       "speak": "ଖାଦ୍ୟ ଖାଇବା ପୂର୍ବରୁ ନା ପରେ?"
+      },
+      {
+       "en": "Is there a doctor nearby?",
+       "native": "ପାଖରେ କୌଣସି ଡାକ୍ତର ଅଛନ୍ତି କି?",
+       "say": "",
+       "speak": "ପାଖରେ କୌଣସି ଡାକ୍ତର ଅଛନ୍ତି କି?"
+      }
+     ]
+    },
+    {
+     "title": "7. ଷ୍ଟେସନାରୀ ଦୋକାନରେ",
+     "phrases": [
+      {
+       "en": "I need a blue pen.",
+       "native": "ମୋତେ ଗୋଟିଏ ନୀଳ ପେନ୍ ଦରକାର।",
+       "say": "",
+       "speak": "ମୋତେ ଗୋଟିଏ ନୀଳ ପେନ୍ ଦରକାର।"
+      },
+      {
+       "en": "Do you have notebooks?",
+       "native": "ଆପଣଙ୍କ ପାଖରେ ଖାତା ଅଛି କି?",
+       "say": "",
+       "speak": "ଆପଣଙ୍କ ପାଖରେ ଖାତା ଅଛି କି?"
+      },
+      {
+       "en": "I need a file folder.",
+       "native": "ମୋତେ ଗୋଟିଏ ଫାଇଲ୍ ଫୋଲ୍ଡର୍ ଦରକାର।",
+       "say": "",
+       "speak": "ମୋତେ ଗୋଟିଏ ଫାଇଲ୍ ଫୋଲ୍ଡର୍ ଦରକାର।"
+      },
+      {
+       "en": "Can you make a photocopy?",
+       "native": "ଆପଣ କ'ଣ ଫଟୋକପି କରିପାରିବେ କି?",
+       "say": "",
+       "speak": "ଆପଣ କ'ଣ ଫଟୋକପି କରିପାରିବେ କି?"
+      },
+      {
+       "en": "Two copies, please.",
+       "native": "ଦୁଇଟି କପି ଦିଅନ୍ତୁ, ଦୟାକରି।",
+       "say": "",
+       "speak": "ଦୁଇଟି କପି ଦିଅନ୍ତୁ, ଦୟାକରି।"
+      },
+      {
+       "en": "Do you have glue and scissors?",
+       "native": "ଆପଣଙ୍କ ପାଖରେ ଅଠା ଏବଂ କଇଞ୍ଚି ଅଛି କି?",
+       "say": "",
+       "speak": "ଆପଣଙ୍କ ପାଖରେ ଅଠା ଏବଂ କଇଞ୍ଚି ଅଛି କି?"
+      }
+     ]
+    },
+    {
+     "title": "8. ମିଠା ଦୋକାନରେ",
+     "phrases": [
+      {
+       "en": "Which sweets are fresh?",
+       "native": "କେଉଁ ମିଠା ତାଜା ଅଛି?",
+       "say": "",
+       "speak": "କେଉଁ ମିଠା ତାଜା ଅଛି?"
+      },
+      {
+       "en": "Half a kilo of pedhe.",
+       "native": "ଅଧା କିଲୋ ପେଢ଼ା।",
+       "say": "",
+       "speak": "ଅଧା କିଲୋ ପେଢ଼ା।"
+      },
+      {
+       "en": "May I taste a little?",
+       "native": "ମୁଁ ଟିକେ ଚାଖି ପାରିବି କି?",
+       "say": "",
+       "speak": "ମୁଁ ଟିକେ ଚାଖି ପାରିବି କି?"
+      },
+      {
+       "en": "Is it very sweet?",
+       "native": "ଏହା ବହୁତ ମିଠା କି?",
+       "say": "",
+       "speak": "ଏହା ବହୁତ ମିଠା କି?"
+      },
+      {
+       "en": "Please pack it in a box.",
+       "native": "ଦୟାକରି ଏହାକୁ ଗୋଟିଏ ବାକ୍ସରେ ପ୍ୟାକ୍ କରନ୍ତୁ।",
+       "say": "",
+       "speak": "ଦୟାକରି ଏହାକୁ ଗୋଟିଏ ବାକ୍ସରେ ପ୍ୟାକ୍ କରନ୍ତୁ।"
+      },
+      {
+       "en": "How long will it stay good?",
+       "native": "ଏହା କେତେ ଦିନ ପର୍ଯ୍ୟନ୍ତ ଭଲ ରହିବ?",
+       "say": "",
+       "speak": "ଏହା କେତେ ଦିନ ପର୍ଯ୍ୟନ୍ତ ଭଲ ରହିବ?"
+      }
+     ]
+    },
+    {
+     "title": "9. ଅଟୋ କିମ୍ବା କ୍ୟାବରେ",
+     "phrases": [
+      {
+       "en": "Will you come to the station?",
+       "native": "ଆପଣ ଷ୍ଟେସନକୁ ଆସିବେ କି?",
+       "say": "",
+       "speak": "ଆପଣ ଷ୍ଟେସନକୁ ଆସିବେ କି?"
+      },
+      {
+       "en": "Please go by the meter.",
+       "native": "ଦୟାକରି ମିଟରରେ ଯାଆନ୍ତୁ।",
+       "say": "",
+       "speak": "ଦୟାକରି ମିଟରରେ ଯାଆନ୍ତୁ।"
+      },
+      {
+       "en": "Turn left.",
+       "native": "ବାମକୁ ବୁଲନ୍ତୁ।",
+       "say": "",
+       "speak": "ବାମକୁ ବୁଲନ୍ତୁ।"
+      },
+      {
+       "en": "Turn right.",
+       "native": "ଡାହାଣକୁ ବୁଲନ୍ତୁ।",
+       "say": "",
+       "speak": "ଡାହାଣକୁ ବୁଲନ୍ତୁ।"
+      },
+      {
+       "en": "Go straight.",
+       "native": "ସିଧା ଯାଆନ୍ତୁ।",
+       "say": "",
+       "speak": "ସିଧା ଯାଆନ୍ତୁ।"
+      },
+      {
+       "en": "Stop here.",
+       "native": "ଏଠାରେ ଅଟକାନ୍ତୁ।",
+       "say": "",
+       "speak": "ଏଠାରେ ଅଟକାନ୍ତୁ।"
+      },
+      {
+       "en": "How much is the fare?",
+       "native": "ଭଡ଼ା କେତେ ହେବ?",
+       "say": "",
+       "speak": "ଭଡ଼ା କେତେ ହେବ?"
+      }
+     ]
+    },
+    {
+     "title": "10. ବସ୍ ଷ୍ଟପ୍ କିମ୍ବା ରେଳ ଷ୍ଟେସନରେ",
+     "phrases": [
+      {
+       "en": "Which bus goes to Shivajinagar?",
+       "native": "ଶିବାଜୀ ନଗରକୁ କେଉଁ ବସ୍ ଯାଏ?",
+       "say": "",
+       "speak": "ଶିବାଜୀ ନଗରକୁ କେଉଁ ବସ୍ ଯାଏ?"
+      },
+      {
+       "en": "One ticket, please.",
+       "native": "ଗୋଟିଏ ଟିକେଟ୍ ଦିଅନ୍ତୁ, ଦୟାକରି।",
+       "say": "",
+       "speak": "ଗୋଟିଏ ଟିକେଟ୍ ଦିଅନ୍ତୁ, ଦୟାକରି।"
+      },
+      {
+       "en": "When will the train come?",
+       "native": "ଟ୍ରେନ୍ କେବେ ଆସିବ?",
+       "say": "",
+       "speak": "ଟ୍ରେନ୍ କେବେ ଆସିବ?"
+      },
+      {
+       "en": "Which platform?",
+       "native": "କେଉଁ ପ୍ଲାଟଫର୍ମ?",
+       "say": "",
+       "speak": "କେଉଁ ପ୍ଲାଟଫର୍ମ?"
+      },
+      {
+       "en": "Is this seat free?",
+       "native": "ଏହି ସିଟ୍ ଖାଲି ଅଛି କି?",
+       "say": "",
+       "speak": "ଏହି ସିଟ୍ ଖାଲି ଅଛି କି?"
+      },
+      {
+       "en": "Tell me when my stop comes.",
+       "native": "ମୋ ଷ୍ଟପ୍ ଆସିଲେ ମୋତେ କୁହନ୍ତୁ।",
+       "say": "",
+       "speak": "ମୋ ଷ୍ଟପ୍ ଆସିଲେ ମୋତେ କୁହନ୍ତୁ।"
+      }
+     ]
+    },
+    {
+     "title": "11. ରେଷ୍ଟୁରାଣ୍ଟରେ",
+     "phrases": [
+      {
+       "en": "A table for two.",
+       "native": "ଦୁଇ ଜଣଙ୍କ ପାଇଁ ଗୋଟିଏ ଟେବୁଲ୍।",
+       "say": "",
+       "speak": "ଦୁଇ ଜଣଙ୍କ ପାଇଁ ଗୋଟିଏ ଟେବୁଲ୍।"
+      },
+      {
+       "en": "Please show the menu.",
+       "native": "ଦୟାକରି ମେନୁ ଦେଖାନ୍ତୁ।",
+       "say": "",
+       "speak": "ଦୟାକରି ମେନୁ ଦେଖାନ୍ତୁ।"
+      },
+      {
+       "en": "Less spicy, please.",
+       "native": "ଦୟାକରି କମ୍ ରାଗ ଦିଅନ୍ତୁ।",
+       "say": "",
+       "speak": "ଦୟାକରି କମ୍ ରାଗ ଦିଅନ୍ତୁ।"
+      },
+      {
+       "en": "Some water, please.",
+       "native": "ଟିକେ ପାଣି ଦିଅନ୍ତୁ, ଦୟାକରି।",
+       "say": "",
+       "speak": "ଟିକେ ପାଣି ଦିଅନ୍ତୁ, ଦୟାକରି।"
+      },
+      {
+       "en": "The food was very good.",
+       "native": "ଖାଦ୍ୟ ବହୁତ ଭଲ ଥିଲା।",
+       "say": "",
+       "speak": "ଖାଦ୍ୟ ବହୁତ ଭଲ ଥିଲା।"
+      },
+      {
+       "en": "Please bring the bill.",
+       "native": "ଦୟାକରି ବିଲ୍ ଆଣନ୍ତୁ।",
+       "say": "",
+       "speak": "ଦୟାକରି ବିଲ୍ ଆଣନ୍ତୁ।"
+      }
+     ]
+    },
+    {
+     "title": "12. ଘରମାଲିକଙ୍କ ସହ",
+     "phrases": [
+      {
+       "en": "Is there a room for rent?",
+       "native": "ଭଡ଼ାରେ କୌଣସି ରୁମ୍ ଅଛି କି?",
+       "say": "",
+       "speak": "ଭଡ଼ାରେ କୌଣସି ରୁମ୍ ଅଛି କି?"
+      },
+      {
+       "en": "What is the rent?",
+       "native": "ଭଡ଼ା କେତେ?",
+       "say": "",
+       "speak": "ଭଡ଼ା କେତେ?"
+      },
+      {
+       "en": "How much is the deposit?",
+       "native": "ସିକ୍ୟୁରିଟି ଡିପୋଜିଟ୍ କେତେ ହେବ?",
+       "say": "",
+       "speak": "ସିକ୍ୟୁରିଟି ଡିପୋଜିଟ୍ କେତେ ହେବ?"
+      },
+      {
+       "en": "Is water available all day?",
+       "native": "ସାରା ଦିନ ପାଣି ଉପଲବ୍ଧ ଅଛି କି?",
+       "say": "",
+       "speak": "ସାରା ଦିନ ପାଣି ଉପଲବ୍ଧ ଅଛି କି?"
+      },
+      {
+       "en": "The tap is leaking.",
+       "native": "ଟ୍ୟାପ୍ ଲିକ୍ ହେଉଛି।",
+       "say": "",
+       "speak": "ଟ୍ୟାପ୍ ଲିକ୍ ହେଉଛି।"
+      },
+      {
+       "en": "There is no electricity.",
+       "native": "ବିଜୁଳି ନାହିଁ।",
+       "say": "",
+       "speak": "ବିଜୁଳି ନାହିଁ।"
+      }
+     ]
+    },
+    {
+     "title": "13. ପଡ଼ୋଶୀଙ୍କ ସହ",
+     "phrases": [
+      {
+       "en": "I have just moved in next door.",
+       "native": "ମୁଁ ଏବେ ପାଖ ଘରକୁ ଆସିଛିଣି।",
+       "say": "",
+       "speak": "ମୁଁ ଏବେ ପାଖ ଘରକୁ ଆସିଛିଣି।"
+      },
+      {
+       "en": "When is the garbage collected?",
+       "native": "ଅଳିଆ କେବେ ସଂଗ୍ରହ କରାଯାଏ?",
+       "say": "",
+       "speak": "ଅଳିଆ କେବେ ସଂଗ୍ରହ କରାଯାଏ?"
+      },
+      {
+       "en": "Could you help me?",
+       "native": "ଆପଣ କ'ଣ ମୋତେ ସାହାଯ୍ୟ କରିପାରିବେ କି?",
+       "say": "",
+       "speak": "ଆପଣ କ'ଣ ମୋତେ ସାହାଯ୍ୟ କରିପାରିବେ କି?"
+      },
+      {
+       "en": "Please come to our home.",
+       "native": "ଦୟାକରି ଆମ ଘରକୁ ଆସନ୍ତୁ।",
+       "say": "",
+       "speak": "ଦୟାକରି ଆମ ଘରକୁ ଆସନ୍ତୁ।"
+      },
+      {
+       "en": "Thank you very much.",
+       "native": "ବହୁତ ଧନ୍ୟବାଦ।",
+       "say": "",
+       "speak": "ବହୁତ ଧନ୍ୟବାଦ।"
+      }
+     ]
+    },
+    {
+     "title": "14. ରାସ୍ତା ପଚାରିବା",
+     "phrases": [
+      {
+       "en": "Where is the hospital?",
+       "native": "ଡାକ୍ତରଖାନା କେଉଁଠି ଅଛି?",
+       "say": "",
+       "speak": "ଡାକ୍ତରଖାନା କେଉଁଠି ଅଛି?"
+      },
+      {
+       "en": "How far is it?",
+       "native": "ଏହା କେତେ ଦୂର?",
+       "say": "",
+       "speak": "ଏହା କେତେ ଦୂର?"
+      },
+      {
+       "en": "Is it nearby?",
+       "native": "ଏହା ପାଖରେ ଅଛି କି?",
+       "say": "",
+       "speak": "ଏହା ପାଖରେ ଅଛି କି?"
+      },
+      {
+       "en": "I have lost my way.",
+       "native": "ମୁଁ ରାସ୍ତା ଭୁଲିଯାଇଛି।",
+       "say": "",
+       "speak": "ମୁଁ ରାସ୍ତା ଭୁଲିଯାଇଛି।"
+      }
+     ]
+    },
+    {
+     "title": "15. ଜରୁରୀକାଳୀନ ପରିସ୍ଥିତି",
+     "phrases": [
+      {
+       "en": "Help!",
+       "native": "ସାହାଯ୍ୟ କରନ୍ତୁ!",
+       "say": "",
+       "speak": "ସାହାଯ୍ୟ କରନ୍ତୁ!"
+      },
+      {
+       "en": "Call an ambulance.",
+       "native": "ଆମ୍ବୁଲାନ୍ସ ଡାକନ୍ତୁ।",
+       "say": "",
+       "speak": "ଆମ୍ବୁଲାନ୍ସ ଡାକନ୍ତୁ।"
+      },
+      {
+       "en": "Call the police.",
+       "native": "ପୋଲିସ୍ ଡାକନ୍ତୁ।",
+       "say": "",
+       "speak": "ପୋଲିସ୍ ଡାକନ୍ତୁ।"
+      },
+      {
+       "en": "I have lost my phone.",
+       "native": "ମୋ ଫୋନ୍ ହଜିଯାଇଛି।",
+       "say": "",
+       "speak": "ମୋ ଫୋନ୍ ହଜିଯାଇଛି।"
+      }
+     ]
+    },
+    {
+     "title": "16. ସପିଂ ପାଇଁ ସଂଖ୍ୟା",
+     "phrases": [
+      {
+       "en": "One, two, three",
+       "native": "ଏକ, ଦୁଇ, ତିନି",
+       "say": "",
+       "speak": "ଏକ, ଦୁଇ, ତିନି"
+      },
+      {
+       "en": "Four, five, six",
+       "native": "ଚାରି, ପାଞ୍ଚ, ଛଅ",
+       "say": "",
+       "speak": "ଚାରି, ପାଞ୍ଚ, ଛଅ"
+      },
+      {
+       "en": "Seven, eight, nine",
+       "native": "ସାତ, ଆଠ, ନଅ",
+       "say": "",
+       "speak": "ସାତ, ଆଠ, ନଅ"
+      },
+      {
+       "en": "Ten, twenty, fifty",
+       "native": "ଦଶ, କୋଡ଼ିଏ, ପଚାଶ",
+       "say": "",
+       "speak": "ଦଶ, କୋଡ଼ିଏ, ପଚାଶ"
+      },
+      {
+       "en": "One hundred, five hundred",
+       "native": "ଏକ ଶହ, ପାଞ୍ଚ ଶହ",
+       "say": "",
+       "speak": "ଏକ ଶହ, ପାଞ୍ଚ ଶହ"
       }
      ]
     }

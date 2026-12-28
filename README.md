@@ -74,4 +74,21 @@ scripts/smoke.mjs       key check from the terminal
 - Classes near me (demo dataset, sentiment per review)
 - Sarvam Vision: parse a course PDF into lesson text
 
+## What's on the site
+
+| Page | What it does |
+| --- | --- |
+| `/` | Home — one sentence in, a skill, a fact, and "while you're there" local skills (Sarvam 105B) |
+| `/games` | Five interactive games: Listen and pick, Complete the sentence, Match the pairs, Build the sentence, Final challenge |
+| `/guidebook` | The Traveller's guidebook — everyday phrases in 10 languages, each with Hear (Bulbul) |
+| `/tour` | Audio tour — an eight-stop narrated tour for your first week in a new city (Mayura + Bulbul) |
+| `/profession` | Work terms — common words for 8 professions, translated on demand (Mayura) + Hear (Bulbul) |
+| `/daily` | Daily life — words for 7 everyday situations, translated on demand (Mayura) + Hear (Bulbul) |
+| `/dashboard` | Your game scores and what to revise next (Sarvam Prism) |
+
+Languages on the guidebook, games, audio tour and terms pages: Marathi, Hindi, Tamil, Telugu, Kannada, Malayalam, Bengali, Gujarati, Punjabi, Odia.
+
+New API routes: `/api/terms` (translate a list of terms) and `/api/tour` (translate + narrate one tour stop).
+
+
 Live: https://kushalata.vercel.app 

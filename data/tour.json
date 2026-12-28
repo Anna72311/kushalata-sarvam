@@ -1,0 +1,46 @@
+{
+  "title": "Your first week in a new city",
+  "intro": "An audio tour in eight short stops. Pick a language, press play, and listen on your way.",
+  "stops": [
+    {
+      "title": "1. At the station",
+      "text": "You have just got off the train or the bus. Take a breath. Your first job in a new city is to find the way to the place you will stay. Ask one person for the direction, repeat the name of the area back to them, and thank them.",
+      "phrase": "Which way is the bus stand?"
+    },
+    {
+      "title": "2. The auto stand",
+      "text": "At the auto stand, say your destination clearly and ask for the meter. Confirm the fare before you sit in, and keep small notes ready for the first day.",
+      "phrase": "Please go by the meter."
+    },
+    {
+      "title": "3. The tea stall",
+      "text": "The tea stall is the cheapest language class in the city. Sit for ten minutes, listen to the words around you, and order in the local language. Nobody minds a mistake here.",
+      "phrase": "One cup of tea, please."
+    },
+    {
+      "title": "4. The grocery shop",
+      "text": "At the grocery shop, say the quantity and the item in the local language. Start with the four words you will use every week: one kilo, half a kilo, how much, and thank you.",
+      "phrase": "One kilo of rice, please."
+    },
+    {
+      "title": "5. The vegetable market",
+      "text": "The market is loud and fast. Listen for the price, repeat it back, and ask for a little less. The shopkeeper will often smile and give you a lower price.",
+      "phrase": "How much are the onions?"
+    },
+    {
+      "title": "6. The bank or post office",
+      "text": "At the bank, keep your form, your ID and your phone ready. Say what you want in one short sentence, then listen for the word that means 'sign here'.",
+      "phrase": "I want to open an account."
+    },
+    {
+      "title": "7. The doctor or chemist",
+      "text": "If you feel unwell, say your symptom first: fever, headache, cough. Then ask how many times a day to take the medicine, and whether before or after food.",
+      "phrase": "I have a fever."
+    },
+    {
+      "title": "8. Meeting a neighbour",
+      "text": "A neighbour is your first friend in a new place. Say that you have just moved in, ask for one small favour, and say thank you. Tomorrow they will say hello first.",
+      "phrase": "I have just moved in next door."
+    }
+  ]
+}

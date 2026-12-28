@@ -497,3 +497,26 @@ button:disabled {
   text-decoration: none;
   font-weight: 600;
 }
+
+.option.selected {
+  background: #e8f0f9;
+  border-color: #2f5d8a;
+}
+
+.word-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.chip {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #fff;
+  font-weight: 600;
+}
+
+.chip:disabled {
+  opacity: 0.45;
+}

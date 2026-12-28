@@ -1,15 +1,18 @@
 "use client";
 
+import Nav from "@/components/Nav";
 import { useEffect, useRef, useState } from "react";
 import guidebook from "@/data/guidebook.json";
 import { addScore } from "@/lib/scores";
 
 const LANGS = guidebook.languages.map((l) => ({ code: l.code, label: l.label }));
 
-type GameId = "listen" | "complete" | "conversation";
+type GameId = "listen" | "complete" | "match" | "scramble" | "conversation";
 const GAMES: { id: GameId; label: string; models: string }[] = [
   { id: "listen", label: "Listen and pick", models: "Bulbul + Mayura" },
   { id: "complete", label: "Complete the sentence", models: "105B + Saaras + Bulbul" },
+  { id: "match", label: "Match the pairs", models: "Guidebook phrases" },
+  { id: "scramble", label: "Build the sentence", models: "Guidebook phrases" },
   { id: "conversation", label: "Final challenge", models: "105B Conversations + Saaras + Bulbul" },
 ];
 
@@ -27,23 +30,12 @@ export default function GamesPage() {
 
   useEffect(() => {
     const g = new URLSearchParams(window.location.search).get("game");
-    if (g === "listen" || g === "complete" || g === "conversation") setGame(g);
+    if (g === "listen" || g === "complete" || g === "match" || g === "scramble" || g === "conversation") setGame(g);
   }, []);
 
   return (
     <>
-      <header className="topbar">
-        <div className="brand">कुशलता · Kuśalatā</div>
-        <nav className="navlinks">
-          <a href="/">Home</a>
-          <a href="/dashboard">Dashboard</a>
-          <a href="/games" className="active">Interactive Games</a>
-          <a href="/guidebook">The Traveller&apos;s guidebook</a>
-        </nav>
-        <div className="nav-right">
-          <div className="avatar">A</div>
-        </div>
-      </header>
+      <Nav active="/games" />
 
       <main className="wrap">
         <section className="home-col">
@@ -72,6 +64,8 @@ export default function GamesPage() {
 
           {game === "listen" && <ListenGame language={language} />}
           {game === "complete" && <CompleteGame language={language} />}
+          {game === "match" && <MatchGame language={language} />}
+          {game === "scramble" && <ScrambleGame language={language} />}
           {game === "conversation" && <ConversationGame language={language} />}
         </section>
       </main>
@@ -463,6 +457,234 @@ function ConversationGame({ language }: { language: string }) {
       )}
 
       <audio ref={audioRef} style={{ display: "none" }} />
+    </div>
+  );
+}
+
+
+/* ---------------- 4. Match the pairs ---------------- */
+
+type Phrase = { en: string; native: string; say: string; speak: string };
+
+function phrasesFor(code: string): Phrase[] {
+  const lang = guidebook.languages.find((l) => l.code === code);
+  if (!lang) return [];
+  return lang.sections.flatMap((s) => s.phrases) as Phrase[];
+}
+
+function pickRandom<T>(arr: T[], n: number): T[] {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a.slice(0, n);
+}
+
+function MatchGame({ language }: { language: string }) {
+  const [left, setLeft] = useState<Phrase[]>([]);
+  const [right, setRight] = useState<Phrase[]>([]);
+  const [selected, setSelected] = useState<string | null>(null);
+  const [matched, setMatched] = useState<string[]>([]);
+  const [wrong, setWrong] = useState<string | null>(null);
+  const [status, setStatus] = useState("");
+
+  function start() {
+    const all = phrasesFor(language);
+    if (all.length < 4) {
+      setStatus("Not enough phrases for this language yet.");
+      return;
+    }
+    const chosen = pickRandom(all, 4);
+    setLeft(pickRandom(chosen, 4));
+    setRight(pickRandom(chosen, 4));
+    setSelected(null);
+    setMatched([]);
+    setWrong(null);
+    setStatus("");
+  }
+
+  useEffect(() => {
+    start();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [language]);
+
+  function tapLeft(en: string) {
+    if (matched.includes(en)) return;
+    setSelected(en);
+    setWrong(null);
+  }
+
+  function tapRight(en: string) {
+    if (matched.includes(en) || !selected) return;
+    if (en === selected) {
+      const next = [...matched, en];
+      setMatched(next);
+      setSelected(null);
+      if (next.length === 4) addScore({ activity: "match", correct: 1, total: 1, at: Date.now() });
+    } else {
+      setWrong(en);
+      setTimeout(() => setWrong(null), 700);
+    }
+  }
+
+  return (
+    <div className="game-card">
+      <div className="tag">MATCH THE PAIRS</div>
+      <p className="muted">
+        Tap a phrase on the left, then its meaning on the right. Match all four.
+      </p>
+
+      {status && <div className="status">{status}</div>}
+
+      {left.length > 0 && (
+        <>
+          <div className="options">
+            {left.map((p) => (
+              <button
+                key={"l-" + p.en}
+                className={
+                  "option" +
+                  (matched.includes(p.en) ? " correct" : selected === p.en ? " selected" : "")
+                }
+                onClick={() => tapLeft(p.en)}
+                disabled={matched.includes(p.en)}
+              >
+                {p.native || p.en}
+              </button>
+            ))}
+          </div>
+
+          <div className="options">
+            {right.map((p) => (
+              <button
+                key={"r-" + p.en}
+                className={
+                  "option" +
+                  (matched.includes(p.en) ? " correct" : wrong === p.en ? " wrong" : "")
+                }
+                onClick={() => tapRight(p.en)}
+                disabled={matched.includes(p.en)}
+              >
+                {p.en}
+              </button>
+            ))}
+          </div>
+
+          {matched.length === 4 && (
+            <div className="lesson-box">
+              <p>All four matched!</p>
+              <button className="primary" onClick={start}>
+                Play again
+              </button>
+            </div>
+          )}
+        </>
+      )}
+    </div>
+  );
+}
+
+/* ---------------- 5. Build the sentence ---------------- */
+
+function ScrambleGame({ language }: { language: string }) {
+  const [phrase, setPhrase] = useState<Phrase | null>(null);
+  const [pool, setPool] = useState<string[]>([]);
+  const [picked, setPicked] = useState<number[]>([]);
+  const [checked, setChecked] = useState<boolean | null>(null);
+  const [status, setStatus] = useState("");
+
+  function start() {
+    const all = phrasesFor(language).filter((p) => {
+      const n = p.native.trim().split(/\s+/).length;
+      return n >= 3 && n <= 9;
+    });
+    if (!all.length) {
+      setStatus("No sentence available for this language yet.");
+      return;
+    }
+    const p = all[Math.floor(Math.random() * all.length)];
+    const words = p.native.trim().split(/\s+/);
+    setPhrase(p);
+    setPool(pickRandom(words, words.length));
+    setPicked([]);
+    setChecked(null);
+    setStatus("");
+  }
+
+  useEffect(() => {
+    start();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [language]);
+
+  function tapWord(i: number) {
+    if (checked !== null || picked.includes(i)) return;
+    setPicked((prev) => [...prev, i]);
+  }
+
+  function undo() {
+    if (checked !== null) return;
+    setPicked((prev) => prev.slice(0, -1));
+  }
+
+  function check() {
+    if (!phrase) return;
+    const attempt = picked.map((i) => pool[i]).join(" ");
+    const ok = normalize(attempt) === normalize(phrase.native);
+    setChecked(ok);
+    addScore({ activity: "scramble", correct: ok ? 1 : 0, total: 1, at: Date.now() });
+  }
+
+  return (
+    <div className="game-card">
+      <div className="tag">BUILD THE SENTENCE</div>
+      <p className="muted">Tap the words in the right order to say this in the language you are learning.</p>
+
+      {status && <div className="status">{status}</div>}
+
+      {phrase && (
+        <>
+          <p className="phrase-en">{phrase.en}</p>
+
+          <div className="word-chips">
+            {picked.map((i, pos) => (
+              <button key={"p-" + i} className="chip" onClick={undo}>
+                {pool[i]}
+                {pos === picked.length - 1 ? " ×" : ""}
+              </button>
+            ))}
+            {picked.length === 0 && <span className="muted">Tap the words below…</span>}
+          </div>
+
+          <div className="word-chips">
+            {pool.map((w, i) => (
+              <button
+                key={"w-" + i}
+                className="chip"
+                onClick={() => tapWord(i)}
+                disabled={picked.includes(i) || checked !== null}
+              >
+                {w}
+              </button>
+            ))}
+          </div>
+
+          {checked === null && (
+            <button className="primary" onClick={check} disabled={picked.length === 0}>
+              Check
+            </button>
+          )}
+
+          {checked !== null && (
+            <div className="lesson-box">
+              <p>{checked ? "Correct!" : "Not quite."} The sentence is <b>{phrase.native}</b>.</p>
+              <button className="primary" onClick={start}>
+                Next sentence →
+              </button>
+            </div>
+          )}
+        </>
+      )}
     </div>
   );
 }

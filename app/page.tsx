@@ -1,5 +1,6 @@
 "use client";
 
+import Nav from "@/components/Nav";
 import { useRef, useState } from "react";
 
 type WhileSkill = { skill: string; why: string; fact?: string };
@@ -83,18 +84,7 @@ export default function Home() {
 
   return (
     <>
-      <header className="topbar">
-        <div className="brand">कुशलता · Kuśalatā</div>
-        <nav className="navlinks">
-          <a href="/" className="active">Home</a>
-          <a href="/dashboard">Dashboard</a>
-          <a href="/games">Interactive Games</a>
-          <a href="/guidebook">The Traveller&apos;s guidebook</a>
-        </nav>
-        <div className="nav-right">
-          <div className="avatar">A</div>
-        </div>
-      </header>
+      <Nav active="/" />
 
       <main className="wrap">
         <section className="home-col">

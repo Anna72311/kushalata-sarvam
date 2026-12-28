@@ -1,5 +1,6 @@
 "use client";
 
+import Nav from "@/components/Nav";
 import { useRef, useState } from "react";
 import guidebook from "@/data/guidebook.json";
 
@@ -55,18 +56,7 @@ export default function GuidebookPage() {
 
   return (
     <>
-      <header className="topbar">
-        <div className="brand">कुशलता · Kuśalatā</div>
-        <nav className="navlinks">
-          <a href="/">Home</a>
-          <a href="/dashboard">Dashboard</a>
-          <a href="/games">Interactive Games</a>
-          <a href="/guidebook" className="active">The Traveller&apos;s guidebook</a>
-        </nav>
-        <div className="nav-right">
-          <div className="avatar">A</div>
-        </div>
-      </header>
+      <Nav active="/guidebook" />
 
       <main className="wrap">
         <section className="home-col">
@@ -101,7 +91,7 @@ export default function GuidebookPage() {
                       <div className="phrase-text">
                         <div className="phrase-en">{p.en}</div>
                         <div className="phrase-native">{p.native}</div>
-                        <div className="muted">{p.say}</div>
+                        {p.say && <div className="muted">{p.say}</div>}
                       </div>
                       <button
                         className="hear-btn"
