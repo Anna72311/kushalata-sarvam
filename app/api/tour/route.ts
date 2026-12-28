@@ -11,24 +11,16 @@ export async function POST(req: Request) {
     const s = tour.stops[Number(stop)];
     if (!s) return NextResponse.json({ error: "unknown stop" }, { status: 400 });
 
-    // Mayura — narration and key phrase in the learner's language
-    const [text, phrase] = await Promise.all([
-      translate(s.text, "en-IN", language, "mayura:v1"),
-      translate(s.phrase, "en-IN", language, "mayura:v1"),
-    ]);
+    // Mayura — the narration in the learner's language
+    const text = (await translate(s.text, "en-IN", language, "mayura:v1")) || s.text;
 
-    // Bulbul — narrate the stop and the phrase
-    const [audio, phraseAudio] = await Promise.all([
-      textToSpeech(text || s.text, language),
-      textToSpeech(phrase || s.phrase, language),
-    ]);
+    // Bulbul — narrate the stop
+    const audio = await textToSpeech(text, language);
 
     return NextResponse.json({
       title: s.title,
-      text: text || s.text,
-      phrase: phrase || s.phrase,
+      text,
       audio,
-      phraseAudio,
       total: tour.stops.length,
     });
   } catch (err) {

@@ -78,17 +78,13 @@ scripts/smoke.mjs       key check from the terminal
 
 | Page | What it does |
 | --- | --- |
-| `/` | Home — one sentence in, a skill, a fact, and "while you're there" local skills (Sarvam 105B) |
+| `/` | Home — one sentence in, a skill, a fact, "while you're there" local skills, and a **Download guidebook (.docx)** button (Sarvam 105B) |
 | `/games` | Five interactive games: Listen and pick, Complete the sentence, Match the pairs, Build the sentence, Final challenge |
-| `/guidebook` | The Traveller's guidebook — everyday phrases in 10 languages, each with Hear (Bulbul) |
-| `/tour` | Audio tour — an eight-stop narrated tour for your first week in a new city (Mayura + Bulbul) |
-| `/profession` | Work terms — common words for 8 professions, translated on demand (Mayura) + Hear (Bulbul) |
-| `/daily` | Daily life — words for 7 everyday situations, translated on demand (Mayura) + Hear (Bulbul) |
+| `/trends` | Skills 2026 — tell us your field, get the top skills of 2026 and three recent discoveries in it (Sarvam 105B) |
+| `/chant` | Chant — type a sentence you want to remember and get a short chant you can play (Sarvam 105B + Bulbul) |
+| `/tour` | Audio tour — an eight-stop narrated guide to using the site, in 10 languages (Mayura + Bulbul) |
 | `/dashboard` | Your game scores and what to revise next (Sarvam Prism) |
 
-Languages on the guidebook, games, audio tour and terms pages: Marathi, Hindi, Tamil, Telugu, Kannada, Malayalam, Bengali, Gujarati, Punjabi, Odia.
-
-New API routes: `/api/terms` (translate a list of terms) and `/api/tour` (translate + narrate one tour stop).
-
+API routes: `/api/skill` (105B recommendation), `/api/guidebook` (105B pocket guidebook as a Word document), `/api/game/*`, `/api/tour` (translate + narrate a stop), `/api/say`, `/api/listen`, `/api/classify`, `/api/dictate`, `/api/document`, `/api/dashboard/next`.
 
 Live: https://kushalata.vercel.app 

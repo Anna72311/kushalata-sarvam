@@ -1,46 +1,38 @@
 {
-  "title": "Your first week in a new city",
-  "intro": "An audio tour in eight short stops. Pick a language, press play, and listen on your way.",
+  "title": "How to use Kuśalatā",
+  "intro": "A short audio tour of the website for new visitors. Pick a language, press play, and follow the eight stops.",
   "stops": [
     {
-      "title": "1. At the station",
-      "text": "You have just got off the train or the bus. Take a breath. Your first job in a new city is to find the way to the place you will stay. Ask one person for the direction, repeat the name of the area back to them, and thank them.",
-      "phrase": "Which way is the bus stand?"
+      "title": "1. Start on the home page",
+      "text": "Open Kuśalatā and look at the box that asks what is changing in 2026. Type one sentence about a real change in your life: a move to a new city, a new job, a trip, or a new neighbour. Then press Show me."
     },
     {
-      "title": "2. The auto stand",
-      "text": "At the auto stand, say your destination clearly and ask for the meter. Confirm the fare before you sit in, and keep small notes ready for the first day.",
-      "phrase": "Please go by the meter."
+      "title": "2. Or just speak it",
+      "text": "If typing is hard, press Speak it and say the sentence out loud. Kuśalatā listens with Sarvam Saaras and writes your words into the box. Press Stop when you are done."
     },
     {
-      "title": "3. The tea stall",
-      "text": "The tea stall is the cheapest language class in the city. Sit for ten minutes, listen to the words around you, and order in the local language. Nobody minds a mistake here.",
-      "phrase": "One cup of tea, please."
+      "title": "3. Read your skill card",
+      "text": "Kuśalatā uses Sarvam 105B to pick one skill for your situation, tells you why it fits, and adds a short fact about the place or the field. Below it you will find local skills worth picking up while you are there."
     },
     {
-      "title": "4. The grocery shop",
-      "text": "At the grocery shop, say the quantity and the item in the local language. Start with the four words you will use every week: one kilo, half a kilo, how much, and thank you.",
-      "phrase": "One kilo of rice, please."
+      "title": "4. Download your guidebook",
+      "text": "Press Download guidebook to get a pocket guidebook for your skill as a Word document. Read it offline, print it, or share it with a friend."
     },
     {
-      "title": "5. The vegetable market",
-      "text": "The market is loud and fast. Listen for the price, repeat it back, and ask for a little less. The shopkeeper will often smile and give you a lower price.",
-      "phrase": "How much are the onions?"
+      "title": "5. Play the games",
+      "text": "Open Interactive Games in the menu bar. Pick a language, then choose a game: Listen and pick, Complete the sentence, Match the pairs, Build the sentence, or the Final challenge, a two-minute conversation."
     },
     {
-      "title": "6. The bank or post office",
-      "text": "At the bank, keep your form, your ID and your phone ready. Say what you want in one short sentence, then listen for the word that means 'sign here'.",
-      "phrase": "I want to open an account."
+      "title": "6. Speak your answers",
+      "text": "In the speaking games, press the microphone button, say the phrase out loud, and press it again to check. Kuśalatā listens with Sarvam Saaras and tells you if you were right."
     },
     {
-      "title": "7. The doctor or chemist",
-      "text": "If you feel unwell, say your symptom first: fever, headache, cough. Then ask how many times a day to take the medicine, and whether before or after food.",
-      "phrase": "I have a fever."
+      "title": "7. Check your dashboard",
+      "text": "Open Dashboard to see your score in each game. Sarvam Prism reads your past scores and tells you which game to practise next."
     },
     {
-      "title": "8. Meeting a neighbour",
-      "text": "A neighbour is your first friend in a new place. Say that you have just moved in, ask for one small favour, and say thank you. Tomorrow they will say hello first.",
-      "phrase": "I have just moved in next door."
+      "title": "8. Switch language any time",
+      "text": "The games and this tour have language tabs at the top. Choose any of the ten languages to hear and practise in it. That is the whole tour. Go back to the home page and type one sentence."
     }
   ]
 }

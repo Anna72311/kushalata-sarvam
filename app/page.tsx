@@ -8,7 +8,6 @@ type Plan = {
   skill: string;
   why: string;
   fact: string;
-  days?: { title: string; summary: string }[];
   while?: WhileSkill | WhileSkill[];
 };
 
@@ -18,6 +17,7 @@ export default function Home() {
   const [situation, setSituation] = useState("I'm moving to Pune in March for a new job");
   const [plan, setPlan] = useState<Plan | null>(null);
   const [status, setStatus] = useState("");
+  const [docStatus, setDocStatus] = useState("");
   const [recording, setRecording] = useState(false);
   const recorderRef = useRef<MediaRecorder | null>(null);
   const chunksRef = useRef<Blob[]>([]);
@@ -42,6 +42,31 @@ export default function Home() {
       setStatus("");
     } catch (err) {
       setStatus("Something went wrong: " + (err instanceof Error ? err.message : "unknown error"));
+    }
+  }
+
+  async function downloadGuidebook() {
+    if (!plan) return;
+    setDocStatus("Making your guidebook…");
+    try {
+      const res = await fetch("/api/guidebook", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ skill: plan.skill, situation }),
+      });
+      if (!res.ok) throw new Error(await res.text());
+      const blob = await res.blob();
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `kushalata-guidebook-${plan.skill.replace(/[^a-z0-9]+/gi, "-").toLowerCase()}.docx`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+      setDocStatus("");
+    } catch (err) {
+      setDocStatus("Could not make the guidebook: " + (err instanceof Error ? err.message : "unknown error"));
     }
   }
 
@@ -115,12 +140,6 @@ export default function Home() {
               <div className="skill-card">
                 <h2>◎ {plan.skill}</h2>
                 <p><b>Why:</b> {plan.why}</p>
-                <div className="progress-row">
-                  <div className="bar">
-                    <div style={{ width: `${100 / Math.max(plan.days?.length || 5, 1)}%` }} />
-                  </div>
-                  <span className="muted">Day 1 of {plan.days?.length || 5}</span>
-                </div>
               </div>
 
               <div className="fact-card">
@@ -140,6 +159,20 @@ export default function Home() {
                   ))}
                 </>
               )}
+
+              <div className="divider"><span>TAKE IT WITH YOU</span></div>
+
+              <div className="skill-card">
+                <h2>Your guidebook for {plan.skill}</h2>
+                <p>
+                  Get a pocket guidebook for your skill as a Word document — read it offline, print it,
+                  or share it.
+                </p>
+                <button className="primary" onClick={downloadGuidebook} disabled={docStatus === "Making your guidebook…"}>
+                  {docStatus === "Making your guidebook…" ? "Making your guidebook…" : "Download guidebook (.docx)"}
+                </button>
+                {docStatus && docStatus !== "Making your guidebook…" && <p className="muted">{docStatus}</p>}
+              </div>
             </>
           )}
         </section>

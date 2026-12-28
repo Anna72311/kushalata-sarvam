@@ -8,9 +8,7 @@ import tour from "@/data/tour.json";
 type StopData = {
   title: string;
   text: string;
-  phrase: string;
   audio: string;
-  phraseAudio: string;
   total: number;
 };
 
@@ -71,6 +69,12 @@ export default function TourPage() {
       <Nav active="/tour" />
       <main className="wrap">
         <section className="home-col">
+          <img
+            className="illustration"
+            src="/listening-illustration.png"
+            alt="A learner with headphones listening to the audio tour"
+          />
+
           <h1>Audio tour</h1>
           <p className="sub">
             {tour.title}. {tour.intro}
@@ -110,13 +114,6 @@ export default function TourPage() {
                 <span>▶ Play the narration</span>
               </button>
 
-              <div className="skill-card while-card" style={{ marginTop: 14 }}>
-                <div className="tag">SAY THIS HERE</div>
-                <p className="phrase-native">{data.phrase}</p>
-                <button className="hear-btn" onClick={() => play(data.phraseAudio)}>
-                  Hear the phrase
-                </button>
-              </div>
             </div>
           )}
 

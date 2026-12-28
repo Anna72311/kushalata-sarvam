@@ -1,11 +1,10 @@
 const LINKS = [
   { href: "/", label: "Home" },
+  { href: "/trends", label: "Skills 2026" },
   { href: "/dashboard", label: "Dashboard" },
   { href: "/games", label: "Interactive Games" },
-  { href: "/guidebook", label: "The Traveller’s guidebook" },
+  { href: "/chant", label: "Chant" },
   { href: "/tour", label: "Audio tour" },
-  { href: "/profession", label: "Work terms" },
-  { href: "/daily", label: "Daily life" },
 ];
 
 export default function Nav({ active }: { active: string }) {
