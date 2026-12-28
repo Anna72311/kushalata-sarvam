@@ -1,6 +1,8 @@
 "use client";
 
 import Nav from "@/components/Nav";
+import Loading from "@/components/Loading";
+import { BarChart, DonutChart } from "@/components/Charts";
 import { useEffect, useState } from "react";
 import { getScores, type ScoreEntry } from "@/lib/scores";
 
@@ -10,6 +12,22 @@ const LABELS: Record<string, string> = {
   match: "Match the pairs",
   scramble: "Build the sentence",
   conversation: "Final challenge",
+};
+
+const SHORT: Record<string, string> = {
+  listen: "Listen",
+  complete: "Complete",
+  match: "Match",
+  scramble: "Build",
+  conversation: "Challenge",
+};
+
+const COLORS: Record<string, string> = {
+  listen: "#2f5d8a",
+  complete: "#e07a5f",
+  match: "#3d9970",
+  scramble: "#b08968",
+  conversation: "#8e7dbe",
 };
 
 type PrismAnswer = {
@@ -82,9 +100,32 @@ export default function DashboardPage() {
                 ))}
               </div>
 
+              <div className="divider"><span>YOUR PROGRESS</span></div>
+
+              <div className="chart-grid">
+                <div className="chart-card">
+                  <div className="tag">ACCURACY BY GAME</div>
+                  <BarChart
+                    data={summary.map((s) => ({ label: SHORT[s.activity], value: s.pct }))}
+                  />
+                </div>
+                <div className="chart-card">
+                  <div className="tag">QUESTIONS TRIED BY GAME</div>
+                  <DonutChart
+                    data={summary
+                      .filter((s) => s.total > 0)
+                      .map((s) => ({
+                        label: LABELS[s.activity],
+                        value: s.total,
+                        color: COLORS[s.activity],
+                      }))}
+                  />
+                </div>
+              </div>
+
               <div className="divider"><span>WHAT TO REVISE NEXT</span></div>
 
-              {status && <div className="status">{status}</div>}
+              {status === "Asking Sarvam Prism…" ? <Loading text="Asking Sarvam Prism…" /> : status && <div className="status">{status}</div>}
 
               {answer && (
                 <div className="skill-card while-card">

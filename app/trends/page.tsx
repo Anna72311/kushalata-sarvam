@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Nav from "@/components/Nav";
+import Loading from "@/components/Loading";
 
 type Skill = { skill: string; why: string };
 type Discovery = { title: string; detail: string };
@@ -48,6 +49,12 @@ export default function TrendsPage() {
 
       <main className="wrap">
         <section className="home-col">
+          <img
+            className="illustration"
+            src="/skills-illustration.jpg"
+            alt="A wooden figure climbing steps towards a block marked SKILLS"
+          />
+
           <h1>Skills in 2026</h1>
           <p className="sub">
             Tell us your field — we&apos;ll show the skills in demand in 2026 and three things discovered
@@ -81,7 +88,7 @@ export default function TrendsPage() {
             ))}
           </div>
 
-          {status && status !== "Looking up 2026…" && <div className="status">{status}</div>}
+          {status === "Looking up 2026…" ? <Loading text="Looking up 2026…" /> : status && <div className="status">{status}</div>}
 
           {data && (
             <>

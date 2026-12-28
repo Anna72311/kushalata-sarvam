@@ -81,9 +81,10 @@ scripts/smoke.mjs       key check from the terminal
 | `/` | Home — one sentence in, a skill, a fact, "while you're there" local skills, and a **Download guidebook (.docx)** button (Sarvam 105B) |
 | `/games` | Five interactive games: Listen and pick, Complete the sentence, Match the pairs, Build the sentence, Final challenge |
 | `/trends` | Skills 2026 — tell us your field, get the top skills of 2026 and three recent discoveries in it (Sarvam 105B) |
+| `/plan` | Learning plan — give a skill and your schedule, get a five-step roadmap and a calendar filled with study days (Sarvam 105B) |
 | `/chant` | Chant — type a sentence you want to remember and get a short chant you can play (Sarvam 105B + Bulbul) |
-| `/tour` | Audio tour — an eight-stop narrated guide to using the site, in 10 languages (Mayura + Bulbul) |
-| `/dashboard` | Your game scores and what to revise next (Sarvam Prism) |
+| `/tour` | Audio tour — an eight-stop narrated guide to using the site, in English and 10 Indian languages (Mayura + Bulbul) |
+| `/dashboard` | Your game scores with an accuracy bar chart and a donut chart of questions tried, plus what to revise next (Sarvam Prism) |
 
 API routes: `/api/skill` (105B recommendation), `/api/guidebook` (105B pocket guidebook as a Word document), `/api/game/*`, `/api/tour` (translate + narrate a stop), `/api/say`, `/api/listen`, `/api/classify`, `/api/dictate`, `/api/document`, `/api/dashboard/next`.
 

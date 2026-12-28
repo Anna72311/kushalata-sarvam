@@ -1,6 +1,7 @@
 "use client";
 
 import Nav from "@/components/Nav";
+import Loading from "@/components/Loading";
 import { useRef, useState } from "react";
 
 type WhileSkill = { skill: string; why: string; fact?: string };
@@ -12,6 +13,12 @@ type Plan = {
 };
 
 const LANGUAGE = "mr-IN";
+
+const EXAMPLES = [
+  "I'm moving to Pune for a new job",
+  "I'm travelling to Paris next month",
+  "I'm starting my first job in Bengaluru",
+];
 
 export default function Home() {
   const [situation, setSituation] = useState("I'm moving to Pune in March for a new job");
@@ -28,17 +35,26 @@ export default function Home() {
       ? plan.while
       : [plan.while];
 
-  async function getSkill() {
+  async function getSkill(text?: string) {
+    const ask = (text ?? situation).trim();
+    if (!ask) return;
+    if (text) setSituation(text);
     setStatus("Thinking…");
     setPlan(null);
     try {
       const res = await fetch("/api/skill", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ situation, language: LANGUAGE }),
+        body: JSON.stringify({ situation: ask, language: LANGUAGE }),
       });
       if (!res.ok) throw new Error(await res.text());
-      setPlan(await res.json());
+      const data = await res.json();
+      setPlan(data);
+      try {
+        localStorage.setItem("kushalata_skill", data.skill ?? "");
+      } catch {
+        // storage blocked — ignore
+      }
       setStatus("");
     } catch (err) {
       setStatus("Something went wrong: " + (err instanceof Error ? err.message : "unknown error"));
@@ -113,8 +129,18 @@ export default function Home() {
 
       <main className="wrap">
         <section className="home-col">
-          <h1>What&apos;s changing in 2026?</h1>
-          <p className="sub">A move, a new job, a trip. One sentence is enough.</p>
+          <div className="hero">
+            <div className="hero-kicker">कुशलता · Kuśalatā — Learn a New Skill</div>
+            <h1 className="hero-title">
+              Tell us what&apos;s changing.
+              <br />
+              <span>Learn the skill for it.</span>
+            </h1>
+            <p className="sub">
+              A move, a new job, a trip. One sentence is enough — Kuśalatā picks the skill, writes your
+              guidebook and fills your practice plan.
+            </p>
+          </div>
 
           <div className="prompt-row">
             <input
@@ -126,12 +152,44 @@ export default function Home() {
             <button onClick={() => (recording ? stopRec() : startRec())}>
               {recording ? "Stop" : "Speak it"}
             </button>
-            <button className="primary" onClick={getSkill} disabled={status === "Thinking…"}>
+            <button className="primary" onClick={() => getSkill()} disabled={status === "Thinking…"}>
               Show me →
             </button>
           </div>
 
-          <div className="status">{status}</div>
+          <div className="chip-row">
+            {EXAMPLES.map((e) => (
+              <button key={e} className="chip" onClick={() => getSkill(e)} disabled={status === "Thinking…"}>
+                {e}
+              </button>
+            ))}
+          </div>
+
+          {status === "Thinking…" ? <Loading text="Finding your skill…" /> : <div className="status">{status}</div>}
+
+          <ol className="steps-strip">
+            <li>
+              <span className="steps-num">1</span>
+              <div>
+                <b>Say it</b>
+                <span>One sentence about what&apos;s changing.</span>
+              </div>
+            </li>
+            <li>
+              <span className="steps-num">2</span>
+              <div>
+                <b>Get your skill</b>
+                <span>Kuśalatā picks one skill and why it fits.</span>
+              </div>
+            </li>
+            <li>
+              <span className="steps-num">3</span>
+              <div>
+                <b>Practise</b>
+                <span>Guidebook, games, plan and chants.</span>
+              </div>
+            </li>
+          </ol>
 
           {plan && (
             <>
@@ -172,6 +230,9 @@ export default function Home() {
                   {docStatus === "Making your guidebook…" ? "Making your guidebook…" : "Download guidebook (.docx)"}
                 </button>
                 {docStatus && docStatus !== "Making your guidebook…" && <p className="muted">{docStatus}</p>}
+                <a className="button-link" href="/plan" style={{ marginLeft: 10 }}>
+                  Make a learning plan →
+                </a>
               </div>
             </>
           )}

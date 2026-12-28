@@ -1,6 +1,7 @@
 "use client";
 
 import Nav from "@/components/Nav";
+import Loading from "@/components/Loading";
 import { useEffect, useRef, useState } from "react";
 import guidebook from "@/data/guidebook.json";
 import { addScore } from "@/lib/scores";
@@ -8,12 +9,12 @@ import { addScore } from "@/lib/scores";
 const LANGS = guidebook.languages.map((l) => ({ code: l.code, label: l.label }));
 
 type GameId = "listen" | "complete" | "match" | "scramble" | "conversation";
-const GAMES: { id: GameId; label: string; models: string }[] = [
-  { id: "listen", label: "Listen and pick", models: "Bulbul + Mayura" },
-  { id: "complete", label: "Complete the sentence", models: "105B + Saaras + Bulbul" },
-  { id: "match", label: "Match the pairs", models: "Guidebook phrases" },
-  { id: "scramble", label: "Build the sentence", models: "Guidebook phrases" },
-  { id: "conversation", label: "Final challenge", models: "105B Conversations + Saaras + Bulbul" },
+const GAMES: { id: GameId; label: string; desc: string; models: string }[] = [
+  { id: "listen", label: "Listen and pick", desc: "Hear a phrase, choose its meaning", models: "Bulbul + Mayura" },
+  { id: "complete", label: "Complete the sentence", desc: "Speak the missing word", models: "105B + Saaras + Bulbul" },
+  { id: "match", label: "Match the pairs", desc: "Join a phrase to its meaning", models: "Guidebook phrases" },
+  { id: "scramble", label: "Build the sentence", desc: "Tap the words in the right order", models: "Guidebook phrases" },
+  { id: "conversation", label: "Final challenge", desc: "A two-minute conversation", models: "105B Conversations + Saaras + Bulbul" },
 ];
 
 function normalize(s: string) {
@@ -39,6 +40,12 @@ export default function GamesPage() {
 
       <main className="wrap">
         <section className="home-col">
+          <img
+            className="illustration"
+            src="/listening-illustration.png"
+            alt="A learner with headphones listening to phrases"
+          />
+
           <h1>Interactive Games</h1>
           <p className="sub">Practise your phrases — listen, speak and hold a conversation.</p>
 
@@ -54,10 +61,15 @@ export default function GamesPage() {
             ))}
           </div>
 
-          <div className="lang-tabs">
+          <div className="game-picker">
             {GAMES.map((g) => (
-              <button key={g.id} className={g.id === game ? "active" : ""} onClick={() => setGame(g.id)}>
-                {g.label}
+              <button
+                key={g.id}
+                className={"game-pick" + (g.id === game ? " active" : "")}
+                onClick={() => setGame(g.id)}
+              >
+                <span className="game-pick-title">{g.label}</span>
+                <span className="game-pick-desc">{g.desc}</span>
               </button>
             ))}
           </div>
@@ -135,7 +147,7 @@ function ListenGame({ language }: { language: string }) {
       <div className="tag">LISTEN AND PICK</div>
       <p className="muted">Hear a phrase, then choose what it means.</p>
 
-      {status && <div className="status">{status}</div>}
+      {status === "Loading a phrase…" || status === "Writing a sentence…" ? <Loading text={status} /> : status && <div className="status">{status}</div>}
 
       {q && (
         <>
@@ -278,7 +290,7 @@ function CompleteGame({ language }: { language: string }) {
       <div className="tag">COMPLETE THE SENTENCE</div>
       <p className="muted">Hear the sentence, then speak the missing word.</p>
 
-      {status && <div className="status">{status}</div>}
+      {status === "Loading a phrase…" || status === "Writing a sentence…" ? <Loading text={status} /> : status && <div className="status">{status}</div>}
 
       {q && (
         <>
@@ -421,7 +433,7 @@ function ConversationGame({ language }: { language: string }) {
       <div className="tag">FINAL CHALLENGE · TWO-MINUTE CONVERSATION</div>
       <p className="muted">Hold a two-minute conversation in the language you are learning.</p>
 
-      {status && <div className="status">{status}</div>}
+      {status === "Loading a phrase…" || status === "Writing a sentence…" ? <Loading text={status} /> : status && <div className="status">{status}</div>}
 
       {!running && turns.length === 0 && (
         <button className="primary wide" onClick={start}>
@@ -535,7 +547,7 @@ function MatchGame({ language }: { language: string }) {
         Tap a phrase on the left, then its meaning on the right. Match all four.
       </p>
 
-      {status && <div className="status">{status}</div>}
+      {status === "Loading a phrase…" || status === "Writing a sentence…" ? <Loading text={status} /> : status && <div className="status">{status}</div>}
 
       {left.length > 0 && (
         <>
@@ -640,7 +652,7 @@ function ScrambleGame({ language }: { language: string }) {
       <div className="tag">BUILD THE SENTENCE</div>
       <p className="muted">Tap the words in the right order to say this in the language you are learning.</p>
 
-      {status && <div className="status">{status}</div>}
+      {status === "Loading a phrase…" || status === "Writing a sentence…" ? <Loading text={status} /> : status && <div className="status">{status}</div>}
 
       {phrase && (
         <>

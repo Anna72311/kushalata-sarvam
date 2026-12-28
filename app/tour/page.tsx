@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Nav from "@/components/Nav";
+import Loading from "@/components/Loading";
 import guidebook from "@/data/guidebook.json";
 import tour from "@/data/tour.json";
 
@@ -12,7 +13,10 @@ type StopData = {
   total: number;
 };
 
-const LANGS = guidebook.languages.map((l) => ({ code: l.code, label: l.label }));
+const LANGS = [
+  { code: "en-IN", label: "English" },
+  ...guidebook.languages.map((l) => ({ code: l.code, label: l.label })),
+];
 const TOTAL = tour.stops.length;
 
 export default function TourPage() {
@@ -70,9 +74,9 @@ export default function TourPage() {
       <main className="wrap">
         <section className="home-col">
           <img
-            className="illustration"
-            src="/listening-illustration.png"
-            alt="A learner with headphones listening to the audio tour"
+            className="illustration banner"
+            src="/audio-guide-banner.jpg"
+            alt="Welcome to our audio guide — listen and explore"
           />
 
           <h1>Audio tour</h1>
@@ -101,7 +105,7 @@ export default function TourPage() {
             </span>
           </div>
 
-          {status && <div className="status">{status}</div>}
+          {status === "Preparing this stop…" ? <Loading text="Preparing this stop…" /> : status && <div className="status">{status}</div>}
 
           {data && (
             <div className="game-card">

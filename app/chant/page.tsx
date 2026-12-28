@@ -2,6 +2,7 @@
 
 import { useRef, useState } from "react";
 import Nav from "@/components/Nav";
+import Loading from "@/components/Loading";
 import guidebook from "@/data/guidebook.json";
 
 type Chant = { title: string; lines: string[]; audio: string };
@@ -87,7 +88,7 @@ export default function ChantPage() {
             </button>
           </div>
 
-          {status && status !== "Writing your chant…" && <div className="status">{status}</div>}
+          {status === "Writing your chant…" ? <Loading text="Writing your chant…" /> : status && <div className="status">{status}</div>}
 
           {chant && (
             <div className="game-card" style={{ marginTop: 18 }}>

@@ -11,8 +11,11 @@ export async function POST(req: Request) {
     const s = tour.stops[Number(stop)];
     if (!s) return NextResponse.json({ error: "unknown stop" }, { status: 400 });
 
-    // Mayura — the narration in the learner's language
-    const text = (await translate(s.text, "en-IN", language, "mayura:v1")) || s.text;
+    // Mayura — the narration in the learner's language (English needs no translation)
+    const text =
+      language === "en-IN"
+        ? s.text
+        : (await translate(s.text, "en-IN", language, "mayura:v1")) || s.text;
 
     // Bulbul — narrate the stop
     const audio = await textToSpeech(text, language);

@@ -1,6 +1,11 @@
+"use client";
+
+import { useState } from "react";
+
 const LINKS = [
   { href: "/", label: "Home" },
   { href: "/trends", label: "Skills 2026" },
+  { href: "/plan", label: "Learning plan" },
   { href: "/dashboard", label: "Dashboard" },
   { href: "/games", label: "Interactive Games" },
   { href: "/chant", label: "Chant" },
@@ -8,16 +13,34 @@ const LINKS = [
 ];
 
 export default function Nav({ active }: { active: string }) {
+  const [open, setOpen] = useState(false);
+
   return (
     <header className="topbar">
       <div className="brand">कुशलता · Kuśalatā</div>
-      <nav className="navlinks">
+
+      <button
+        className="nav-toggle"
+        aria-label="Toggle menu"
+        aria-expanded={open}
+        onClick={() => setOpen((o) => !o)}
+      >
+        {open ? "✕" : "☰"}
+      </button>
+
+      <nav className={"navlinks" + (open ? " open" : "")}>
         {LINKS.map((l) => (
-          <a key={l.href} href={l.href} className={l.href === active ? "active" : ""}>
+          <a
+            key={l.href}
+            href={l.href}
+            className={l.href === active ? "active" : ""}
+            onClick={() => setOpen(false)}
+          >
             {l.label}
           </a>
         ))}
       </nav>
+
       <div className="nav-right">
         <div className="avatar">A</div>
       </div>
