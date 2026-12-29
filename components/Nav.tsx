@@ -18,7 +18,10 @@ export default function Nav({ active }: { active: string }) {
 
   return (
     <header className="topbar">
-      <div className="brand">कुशलता · Kuśalatā</div>
+      <div className="brand">
+        <img src="/logo.svg" alt="" width={34} height={34} />
+        कुशलता · Kuśalatā
+      </div>
 
       <button
         className="nav-toggle"

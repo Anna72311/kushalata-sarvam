@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="An open guidebook with a bookmark and a floating page card">
+  <defs>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.2" fill="#ddd5c1"/>
+    </pattern>
+  </defs>
+  <rect width="320" height="240" rx="20" fill="#faf7ef"/>
+  <rect width="320" height="240" rx="20" fill="url(#dots)"/>
+  
+  <g stroke="#1a1a1a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M42 158 Q101 138 160 162 L160 204 Q101 180 42 200 Z" fill="#fffdf6"/>
+    <path d="M278 158 Q219 138 160 162 L160 204 Q219 180 278 200 Z" fill="#fffdf6"/>
+    <path d="M160 162 V204" fill="none"/>
+  </g>
+  <g stroke="#b9c7d8" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M66 172 Q104 160 140 174"/>
+    <path d="M66 186 Q104 174 140 188"/>
+    <path d="M180 174 Q216 160 254 172"/>
+    <path d="M180 188 Q216 174 254 186"/>
+  </g>
+  <g stroke="#1a1a1a" stroke-width="3.5" stroke-linejoin="round">
+    <rect x="196" y="34" width="88" height="72" rx="12" fill="#fffdf6"/>
+    <path d="M212 54 h44" stroke="#b9c7d8" stroke-width="4" stroke-linecap="round"/>
+    <path d="M212 68 h56" stroke="#b9c7d8" stroke-width="4" stroke-linecap="round"/>
+    <path d="M212 82 h32" stroke="#b9c7d8" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M228 132 h20 v36 l-10 -9 l-10 9 z" fill="#e8735a" stroke="#1a1a1a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M52 62 l4 12 l12 4 l-12 4 l-4 12 l-4 -12 l-12 -4 l12 -4 z" fill="#f6c453"/>
+
+</svg>

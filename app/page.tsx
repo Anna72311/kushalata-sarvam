@@ -20,6 +20,49 @@ const EXAMPLES = [
   "I'm starting my first job in Bengaluru",
 ];
 
+const FEATURES = [
+  {
+    title: "Guidebook",
+    text: "A pocket guidebook for your skill, as a Word file.",
+    art: "/art-guidebook.svg",
+    href: "#situation",
+  },
+  {
+    title: "Interactive games",
+    text: "Five games: listen, match, build a sentence, final challenge.",
+    art: "/art-games.svg",
+    href: "/games",
+  },
+  {
+    title: "Learning plan",
+    text: "A five-day plan, a few minutes each day.",
+    art: "/art-plan.svg",
+    href: "/plan",
+  },
+  {
+    title: "Voice tutor",
+    text: "Ask anything by voice; hear the answer read aloud.",
+    art: "/art-tutor.svg",
+    href: "/tutor",
+  },
+  {
+    title: "Chant",
+    text: "Turn your phrases into a chant you can repeat.",
+    art: "/art-chant.svg",
+    href: "/chant",
+  },
+  {
+    title: "Audio tour",
+    text: "Listen along to the words you'll hear where you're going.",
+    art: "/art-tour.svg",
+    href: "/tour",
+  },
+];
+
+const LANGUAGES = ["मराठी", "हिन्दी", "தமிழ்", "తెలుగు", "ಕನ್ನಡ", "മലയാളം", "বাংলা", "ગુજરાતી", "ਪੰਜਾਬੀ", "ଓଡ଼ିଆ"];
+
+const SARVAM_MODELS = ["Sarvam 105B", "Translate", "Bulbul v4", "Saaras v4", "Prism", "Mayura", "Document AI"];
+
 export default function Home() {
   const [situation, setSituation] = useState("I'm moving to Pune in March for a new job");
   const [plan, setPlan] = useState<Plan | null>(null);
@@ -144,8 +187,8 @@ export default function Home() {
             </div>
             <img
               className="hero-img"
-              src="/skills-tablet.jpg"
-              alt="A tablet showing a lightbulb marked Skills"
+              src="/hero-illustration.svg"
+              alt="An open book with a light bulb growing out of it like a plant"
             />
           </div>
 
@@ -197,6 +240,57 @@ export default function Home() {
               </div>
             </li>
           </ol>
+
+          <div className="divider"><span>WHAT YOU GET</span></div>
+          <div className="feature-grid">
+            {FEATURES.map((f) => (
+              <a className="feature-card" key={f.title} href={f.href}>
+                <img src={f.art} alt="" />
+                <b>{f.title}</b>
+                <span>{f.text}</span>
+              </a>
+            ))}
+          </div>
+
+          <div className="divider"><span>SEE A RESULT FIRST</span></div>
+          <div className="skill-card">
+            <h2>◎ Marathi for everyday life in Pune</h2>
+            <p>
+              <b>Why:</b> You&apos;re moving to Pune for a new job — Marathi gets you through the market, the
+              bus and the first week at work.
+            </p>
+          </div>
+          <div className="fact-card">
+            <div className="tag">DID YOU KNOW</div>
+            <p>Marathi is written in Devanagari, the same script as Hindi — so the letters you learn carry over.</p>
+          </div>
+
+          <div className="divider"><span>TEN LANGUAGES</span></div>
+          <div className="lang-strip">
+            {LANGUAGES.map((l) => (
+              <span className="lang-chip" key={l}>
+                {l}
+              </span>
+            ))}
+          </div>
+
+          <div className="divider"><span>BUILT ON SARVAM</span></div>
+          <div className="sarvam-band">
+            {SARVAM_MODELS.map((m) => (
+              <span key={m}>{m}</span>
+            ))}
+          </div>
+
+          <div className="divider"><span>YOUR PROGRESS</span></div>
+          <div className="skill-card progress-card">
+            <div>
+              <h2 style={{ marginBottom: 6 }}>Come back to your scores</h2>
+              <p>Your game scores are saved in this browser — open the dashboard to see what to revise next.</p>
+            </div>
+            <a className="button-link" href="/dashboard">
+              Open dashboard →
+            </a>
+          </div>
 
           {plan && (
             <>
