@@ -25,7 +25,8 @@ export const LOCALES = [
 ];
 
 const STORE_KEY = "kushalata_locale";
-const CACHE_PREFIX = "kushalata_tr_";
+// v2: the first version cached English strings when a call failed — ignore that cache
+const CACHE_PREFIX = "kushalata_tr2_";
 
 type Ctx = { locale: string; setLocale: (code: string) => void };
 const LocaleCtx = createContext<Ctx>({ locale: "en-IN", setLocale: () => {} });
@@ -89,6 +90,8 @@ function apply(dict: Record<string, string>, items: Item[]) {
 
 export function LocaleProvider({ children }: { children: ReactNode }) {
   const [locale, setLocaleState] = useState("en-IN");
+  const [working, setWorking] = useState(false);
+  const [note, setNote] = useState("");
 
   useEffect(() => {
     const saved = window.localStorage.getItem(STORE_KEY) || "en-IN";
@@ -107,6 +110,15 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
     let cancelled = false;
     let busy = false;
     let timer: ReturnType<typeof setTimeout> | null = null;
+    let retries = 0;
+
+    function saveCache() {
+      try {
+        window.localStorage.setItem(CACHE_PREFIX + saved, JSON.stringify(dict));
+      } catch {
+        // storage blocked — keep the in-memory cache
+      }
+    }
 
     async function run() {
       if (busy || cancelled) return;
@@ -120,31 +132,44 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
           new Set(items.map((i) => i.value).filter((v) => !dict[v] && !translated.has(v))),
         );
 
-        for (let i = 0; i < missing.length && !cancelled; i += 30) {
-          const chunk = missing.slice(i, i + 30);
-          try {
-            const res = await fetch("/api/translate", {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify({ texts: chunk, language: saved }),
-            });
-            const data = await res.json();
-            if (res.ok && Array.isArray(data.translations)) {
-              chunk.forEach((k, j) => {
-                dict[k] = data.translations[j];
+        if (missing.length) {
+          setWorking(true);
+
+          for (let i = 0; i < missing.length && !cancelled; i += 30) {
+            const chunk = missing.slice(i, i + 30);
+            try {
+              const res = await fetch("/api/translate", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ texts: chunk, language: saved }),
               });
-              try {
-                window.localStorage.setItem(CACHE_PREFIX + saved, JSON.stringify(dict));
-              } catch {
-                // storage blocked — keep the in-memory cache
+              const data = await res.json();
+              if (res.ok && Array.isArray(data.translations)) {
+                chunk.forEach((k, j) => {
+                  const tr = data.translations[j];
+                  // null = the API could not translate this string: do not cache it, try again later
+                  if (typeof tr === "string" && tr) dict[k] = tr;
+                });
+                saveCache();
+                setNote("");
+              } else {
+                setNote(data.error ?? "Could not translate — retrying…");
               }
+            } catch {
+              // network error — retried below
             }
-          } catch {
-            // network error — try again on the next change
+          }
+
+          if (!cancelled) apply(dict, collect());
+          setWorking(false);
+
+          // some strings failed — try again a few times
+          const stillMissing = collect().filter((i) => !dict[i.value]).length;
+          if (stillMissing && retries < 4 && !cancelled) {
+            retries++;
+            timer = setTimeout(run, 4000);
           }
         }
-
-        if (!cancelled) apply(dict, collect());
       } finally {
         busy = false;
       }
@@ -154,7 +179,7 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
 
     const observer = new MutationObserver(() => {
       if (timer) clearTimeout(timer);
-      timer = setTimeout(run, 500);
+      timer = setTimeout(run, 600);
     });
     observer.observe(document.body, { childList: true, subtree: true, characterData: true });
 
@@ -174,7 +199,13 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
     window.location.reload();
   }, []);
 
-  return <LocaleCtx.Provider value={{ locale, setLocale }}>{children}</LocaleCtx.Provider>;
+  return (
+    <LocaleCtx.Provider value={{ locale, setLocale }}>
+      {children}
+      {working && <div className="tr-pill">Translating…</div>}
+      {!working && note && <div className="tr-pill tr-pill-error">{note}</div>}
+    </LocaleCtx.Provider>
+  );
 }
 
 export function LocaleSwitcher() {

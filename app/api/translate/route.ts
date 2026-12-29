@@ -4,7 +4,10 @@ import { translate } from "@/lib/sarvam";
 export const runtime = "nodejs";
 export const maxDuration = 60;
 
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
 // Translate a batch of English UI strings into one Indian language (Sarvam-Translate).
+// Returns null for a string that could not be translated, so the client does not cache it.
 export async function POST(req: Request) {
   try {
     const { texts, language } = await req.json();
@@ -15,25 +18,40 @@ export async function POST(req: Request) {
       return NextResponse.json({ translations: texts });
     }
 
-    const list = texts.slice(0, 40).map((t: unknown) => String(t).slice(0, 400));
-    const out: string[] = new Array(list.length).fill("");
+    const list = texts.slice(0, 30).map((t: unknown) => String(t).slice(0, 400));
+    const out: (string | null)[] = new Array(list.length).fill(null);
+    let failed = 0;
 
-    // a few at a time, so we do not flood the translation API
     let cursor = 0;
     async function worker() {
       while (cursor < list.length) {
         const i = cursor++;
-        try {
-          out[i] = (await translate(list[i], "en-IN", language, "sarvam-translate:v1")) || list[i];
-        } catch {
-          out[i] = list[i];
+        const text = list[i];
+        // one retry after a short pause, in case of a rate limit or a blip
+        for (let attempt = 0; attempt < 2; attempt++) {
+          try {
+            const tr = await translate(text, "en-IN", language, "sarvam-translate:v1");
+            if (tr) {
+              out[i] = tr;
+              break;
+            }
+          } catch {
+            // try again
+          }
+          if (attempt === 0) await sleep(500);
         }
+        if (out[i] === null) failed++;
       }
     }
 
-    await Promise.all(
-      Array.from({ length: Math.min(6, list.length) }, () => worker()),
-    );
+    await Promise.all(Array.from({ length: Math.min(4, list.length) }, () => worker()));
+
+    if (failed === list.length) {
+      return NextResponse.json(
+        { error: "Sarvam-Translate could not translate these strings. Try again in a moment." },
+        { status: 502 },
+      );
+    }
 
     return NextResponse.json({ translations: out });
   } catch (err) {

@@ -1484,3 +1484,23 @@ button:active:not(:disabled) {
     grid-template-columns: 1fr;
   }
 }
+
+/* ---------- Website language ---------- */
+.tr-pill {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 100;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--card);
+  font-size: 12.5px;
+  font-weight: 600;
+  box-shadow: 0 6px 16px rgba(22, 24, 29, 0.25);
+}
+
+.tr-pill-error {
+  background: #b42318;
+  max-width: 320px;
+}
