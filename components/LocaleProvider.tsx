@@ -202,7 +202,11 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
   return (
     <LocaleCtx.Provider value={{ locale, setLocale }}>
       {children}
-      {working && <div className="tr-pill">Translating…</div>}
+      {working && (
+        <div className="tr-overlay" role="status" aria-live="polite">
+          <div className="tr-box">Translating…</div>
+        </div>
+      )}
       {!working && note && <div className="tr-pill tr-pill-error">{note}</div>}
     </LocaleCtx.Provider>
   );

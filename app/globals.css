@@ -1504,3 +1504,38 @@ button:active:not(:disabled) {
   background: #b42318;
   max-width: 320px;
 }
+
+.tr-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background: rgba(244, 241, 232, 0.45);
+  -webkit-backdrop-filter: blur(7px);
+  backdrop-filter: blur(7px);
+}
+
+.tr-box {
+  background: var(--accent);
+  color: #ffffff;
+  padding: 16px 32px;
+  border-radius: 16px;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  box-shadow: 0 12px 32px rgba(22, 24, 29, 0.28);
+  animation: tr-pulse 1.4s ease-in-out infinite;
+}
+
+@keyframes tr-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.04);
+    opacity: 0.9;
+  }
+}
