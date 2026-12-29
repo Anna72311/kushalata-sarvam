@@ -3,6 +3,7 @@
 import { useRef, useState } from "react";
 import Nav from "@/components/Nav";
 import Loading from "@/components/Loading";
+import Robot from "@/components/Robot";
 import guidebook from "@/data/guidebook.json";
 
 const LANGS = [
@@ -18,6 +19,7 @@ export default function TutorPage() {
   const [typed, setTyped] = useState("");
   const [status, setStatus] = useState("");
   const [recording, setRecording] = useState(false);
+  const [bot, setBot] = useState<"idle" | "listening" | "thinking" | "speaking">("idle");
   const recorderRef = useRef<MediaRecorder | null>(null);
   const chunksRef = useRef<Blob[]>([]);
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -32,7 +34,9 @@ export default function TutorPage() {
     const el = audioRef.current;
     if (el && audio) {
       el.src = `data:audio/wav;base64,${audio}`;
+      el.onended = () => setBot("idle");
       el.play().catch(() => {});
+      setBot("speaking");
     }
   }
 
@@ -42,6 +46,7 @@ export default function TutorPage() {
     const history = turnsRef.current.slice(-8);
     updateTurns([...turnsRef.current, { role: "user", content: q }]);
     setStatus("Thinking…");
+    setBot("thinking");
     try {
       const res = await fetch("/api/tutor", {
         method: "POST",
@@ -54,6 +59,7 @@ export default function TutorPage() {
       setStatus("");
       play(data.audio);
     } catch (err) {
+      setBot("idle");
       setStatus("Something went wrong: " + (err instanceof Error ? err.message : "unknown error"));
     }
   }
@@ -77,6 +83,7 @@ export default function TutorPage() {
         form.append("audio", blob, "question.webm");
         form.append("language_code", language);
         setStatus("Transcribing…");
+        setBot("thinking");
         try {
           const res = await fetch("/api/listen", { method: "POST", body: form });
           const data = await res.json();
@@ -84,13 +91,16 @@ export default function TutorPage() {
           setStatus("");
           await ask(data.transcript ?? "");
         } catch {
+          setBot("idle");
           setStatus("Could not transcribe.");
         }
       };
       mr.start();
       recorderRef.current = mr;
       setRecording(true);
+      setBot("listening");
     } catch {
+      setBot("idle");
       setStatus("Microphone permission was blocked.");
     }
   }
@@ -99,6 +109,7 @@ export default function TutorPage() {
     updateTurns([]);
     setStatus("");
     setTyped("");
+    setBot("idle");
   }
 
   return (
@@ -108,10 +119,8 @@ export default function TutorPage() {
       <main className="wrap">
         <section className="home-col">
           <h1>Voice tutor</h1>
-          <p className="sub">
-            Ask a question out loud. Saaras v4 hears it, Sarvam 105B answers, and Bulbul v4 Flash speaks
-            the answer — the tutor agent from Sarvam&apos;s cookbook, in your language.
-          </p>
+
+          <Robot state={bot} />
 
           <div className="lang-tabs" style={{ flexWrap: "wrap" }}>
             {LANGS.map((l) => (
