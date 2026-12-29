@@ -1,4 +1,6 @@
 import { NextResponse } from "next/server";
+import { parseModelJson } from "@/lib/json";
+import { chat } from "@/lib/sarvam";
 
 export const runtime = "nodejs";
 export const maxDuration = 60; // the Parse job can take up to a minute on Vercel Hobby
@@ -20,7 +22,22 @@ function collectText(node: unknown, out: string[] = []): string {
   return out.join("\n").trim();
 }
 
-// Sarvam Vision (Document AI) — parse an uploaded PDF or worksheet into text.
+const SYSTEM = `You are Kuśalatā, a tutor. The learner uploads a document — a chapter, worksheet or set of notes — and you recommend ONE skill to learn from it.
+
+Reply with JSON only, no markdown fences, in exactly this shape:
+{
+  "skill": "short skill name to learn from this document, e.g. Data Structures in Python",
+  "why": "one sentence on why this skill fits the document",
+  "fact": "one short, true fact about the subject",
+  "while": [
+    { "skill": "a small hands-on project or practice to go with it", "why": "one sentence on why it helps", "fact": "one short, true fact about it" },
+    { "skill": "...", "why": "...", "fact": "..." },
+    { "skill": "...", "why": "...", "fact": "..." }
+  ]
+}
+"while" lists 3 hands-on practice projects, each specific to this document.`;
+
+// Sarvam Vision (Document AI) — parse an uploaded PDF, then Sarvam 105B recommends a skill from it.
 export async function POST(req: Request) {
   try {
     const key = process.env.SARVAM_API_KEY;
@@ -67,7 +84,20 @@ export async function POST(req: Request) {
     });
     if (!res.ok) throw new Error(`Document AI results failed (${res.status}): ${await res.text()}`);
 
-    return NextResponse.json({ text: collectText(await res.json()) });
+    const text = collectText(await res.json());
+    if (!text) return NextResponse.json({ error: "No text found in this PDF" }, { status: 422 });
+
+    // 4. Sarvam 105B — recommend a skill from the document
+    const raw = await chat(
+      [
+        { role: "system", content: SYSTEM },
+        { role: "user", content: `Document text:\n\n${text.slice(0, 5000)}` },
+      ],
+      2500,
+    );
+    const plan = parseModelJson(raw);
+
+    return NextResponse.json({ ...plan, chars: text.length });
   } catch (err) {
     const message = err instanceof Error ? err.message : "Unknown error";
     return NextResponse.json({ error: message }, { status: 500 });

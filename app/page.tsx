@@ -69,7 +69,7 @@ export default function Home() {
   const [status, setStatus] = useState("");
   const [docStatus, setDocStatus] = useState("");
   const [pdfStatus, setPdfStatus] = useState("");
-  const [pdfText, setPdfText] = useState("");
+  const [pdfNote, setPdfNote] = useState("");
   const [recording, setRecording] = useState(false);
   const recorderRef = useRef<MediaRecorder | null>(null);
   const chunksRef = useRef<Blob[]>([]);
@@ -133,7 +133,7 @@ export default function Home() {
 
   async function parsePdf(file: File) {
     setPdfStatus("Reading your PDF with Sarvam Vision…");
-    setPdfText("");
+    setPdfNote("");
     try {
       const form = new FormData();
       form.append("file", file);
@@ -141,8 +141,14 @@ export default function Home() {
       const res = await fetch("/api/document", { method: "POST", body: form });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error ?? "failed");
-      setPdfText(data.text ?? "");
+      setPlan(data);
+      try {
+        localStorage.setItem("kushalata_skill", data.skill ?? "");
+      } catch {
+        // storage blocked — ignore
+      }
       setPdfStatus("");
+      setPdfNote(`Recommended from your PDF: ${data.skill}. See “Your 2026 skill” above.`);
     } catch (err) {
       setPdfStatus("Could not read the PDF: " + (err instanceof Error ? err.message : "unknown error"));
     }
@@ -360,10 +366,10 @@ export default function Home() {
           <div className="divider"><span>HAVE A COURSE PDF?</span></div>
 
           <div className="skill-card">
-            <h2>Upload a PDF — Kuśalatā reads it</h2>
+            <h2>Upload a PDF — Kuśalatā recommends a skill from it</h2>
             <p className="muted">
-              Drop a chapter, worksheet or your notes. Sarvam Vision (Document AI) pulls the text out so
-              you can study it here.
+              Drop a chapter, worksheet or your notes. Sarvam Vision (Document AI) reads it, then
+              Sarvam 105B recommends the skill to learn from it.
             </p>
             <input
               type="file"
@@ -378,7 +384,7 @@ export default function Home() {
             ) : (
               pdfStatus && <p className="muted">{pdfStatus}</p>
             )}
-            {pdfText && <pre className="pdf-text">{pdfText.slice(0, 1500)}</pre>}
+            {pdfNote && <p className="muted">{pdfNote}</p>}
           </div>
         </section>
       </main>
