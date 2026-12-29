@@ -68,6 +68,8 @@ export default function Home() {
   const [plan, setPlan] = useState<Plan | null>(null);
   const [status, setStatus] = useState("");
   const [docStatus, setDocStatus] = useState("");
+  const [pdfStatus, setPdfStatus] = useState("");
+  const [pdfText, setPdfText] = useState("");
   const [recording, setRecording] = useState(false);
   const recorderRef = useRef<MediaRecorder | null>(null);
   const chunksRef = useRef<Blob[]>([]);
@@ -126,6 +128,23 @@ export default function Home() {
       setDocStatus("");
     } catch (err) {
       setDocStatus("Could not make the guidebook: " + (err instanceof Error ? err.message : "unknown error"));
+    }
+  }
+
+  async function parsePdf(file: File) {
+    setPdfStatus("Reading your PDF with Sarvam Vision…");
+    setPdfText("");
+    try {
+      const form = new FormData();
+      form.append("file", file);
+      form.append("language", "en-IN");
+      const res = await fetch("/api/document", { method: "POST", body: form });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error ?? "failed");
+      setPdfText(data.text ?? "");
+      setPdfStatus("");
+    } catch (err) {
+      setPdfStatus("Could not read the PDF: " + (err instanceof Error ? err.message : "unknown error"));
     }
   }
 
@@ -337,6 +356,30 @@ export default function Home() {
               </div>
             </>
           )}
+
+          <div className="divider"><span>HAVE A COURSE PDF?</span></div>
+
+          <div className="skill-card">
+            <h2>Upload a PDF — Kuśalatā reads it</h2>
+            <p className="muted">
+              Drop a chapter, worksheet or your notes. Sarvam Vision (Document AI) pulls the text out so
+              you can study it here.
+            </p>
+            <input
+              type="file"
+              accept="application/pdf"
+              onChange={(e) => {
+                const f = e.target.files?.[0];
+                if (f) parsePdf(f);
+              }}
+            />
+            {pdfStatus === "Reading your PDF with Sarvam Vision…" ? (
+              <Loading text="Reading your PDF…" />
+            ) : (
+              pdfStatus && <p className="muted">{pdfStatus}</p>
+            )}
+            {pdfText && <pre className="pdf-text">{pdfText.slice(0, 1500)}</pre>}
+          </div>
         </section>
       </main>
     </>
