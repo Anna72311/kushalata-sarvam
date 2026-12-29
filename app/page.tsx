@@ -217,6 +217,8 @@ export default function Home() {
             />
           </div>
 
+          <div className="divider"><span>ASK YOUR QUESTION</span></div>
+
           <div className="prompt-row">
             <input
               id="situation"
@@ -275,19 +277,6 @@ export default function Home() {
                 <span>{f.text}</span>
               </a>
             ))}
-          </div>
-
-          <div className="divider"><span>SEE A RESULT FIRST</span></div>
-          <div className="skill-card">
-            <h2>◎ Marathi for everyday life in Pune</h2>
-            <p>
-              <b>Why:</b> You&apos;re moving to Pune for a new job — Marathi gets you through the market, the
-              bus and the first week at work.
-            </p>
-          </div>
-          <div className="fact-card">
-            <div className="tag">DID YOU KNOW</div>
-            <p>Marathi is written in Devanagari, the same script as Hindi — so the letters you learn carry over.</p>
           </div>
 
           <div className="divider"><span>TEN LANGUAGES</span></div>
