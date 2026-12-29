@@ -7,7 +7,10 @@ import guidebook from "@/data/guidebook.json";
 
 type Chant = { title: string; lines: string[]; audio: string };
 
-const LANGS = guidebook.languages.map((l) => ({ code: l.code, label: l.label }));
+const LANGS = [
+  { code: "en-IN", label: "English" },
+  ...guidebook.languages.map((l) => ({ code: l.code, label: l.label })),
+];
 
 export default function ChantPage() {
   const [topic, setTopic] = useState("");

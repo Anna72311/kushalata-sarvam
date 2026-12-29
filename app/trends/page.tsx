@@ -55,7 +55,7 @@ export default function TrendsPage() {
             alt="A wooden figure climbing steps towards a block marked SKILLS"
           />
 
-          <h1>Skills in 2026</h1>
+          <h1>Popular skills</h1>
           <p className="sub">
             Tell us your field — we&apos;ll show the skills in demand in 2026 and three things discovered
             in that field recently.
@@ -97,7 +97,7 @@ export default function TrendsPage() {
               </div>
 
               <div className="skill-card">
-                <h2>Top skills in 2026</h2>
+                <h2>Top 3 skills to learn this year</h2>
                 {data.skills.map((s, i) => (
                   <p key={i}>
                     <b>{i + 1}. {s.skill}</b> — {s.why}
@@ -106,7 +106,7 @@ export default function TrendsPage() {
               </div>
 
               <div className="fact-card" style={{ marginTop: 14 }}>
-                <div className="tag">NEW IN THIS FIELD</div>
+                <div className="tag">FRESH DISCOVERIES IN YOUR FIELD</div>
                 {data.discoveries.map((d, i) => (
                   <p key={i} style={{ marginBottom: 10 }}>
                     <b>{d.title}</b> — {d.detail}

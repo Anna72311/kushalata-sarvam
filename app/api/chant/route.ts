@@ -4,6 +4,7 @@ import { chat, textToSpeech } from "@/lib/sarvam";
 export const runtime = "nodejs";
 
 const LANG_NAMES: Record<string, string> = {
+  "en-IN": "English",
   "mr-IN": "Marathi",
   "hi-IN": "Hindi",
   "ta-IN": "Tamil",
@@ -18,7 +19,7 @@ const LANG_NAMES: Record<string, string> = {
 
 function systemPrompt(langName: string) {
   return `You are Kuśalatā, a tutor who turns a sentence into a short chant that is easy to remember.
-The user gives a sentence or a fact they want to remember. Write a chant about it in ${langName}, in its own script.
+The user gives a sentence or a fact they want to remember. Write a chant about it in ${langName}, in the script that language uses.
 Reply with JSON only, no markdown fences, in exactly this shape:
 {"title": "a short title for the chant", "lines": ["line 1", "line 2", "line 3", "line 4"]}
 Rules: 4 to 6 short lines; lines rhyme in pairs (AABB); simple everyday words; keep the meaning of the user's sentence; no emoji.`;

@@ -80,8 +80,8 @@ scripts/smoke.mjs       key check from the terminal
 | --- | --- |
 | `/` | Home — one sentence in, a skill, a fact, "while you're there" local skills, and a **Download guidebook (.docx)** button (Sarvam 105B) |
 | `/games` | Five interactive games: Listen and pick, Complete the sentence, Match the pairs, Build the sentence, Final challenge |
-| `/trends` | Skills 2026 — tell us your field, get the top skills of 2026 and three recent discoveries in it (Sarvam 105B) |
-| `/plan` | Learning plan — give a skill and your schedule, get a five-step roadmap and a calendar filled with study days (Sarvam 105B) |
+| `/trends` | Popular skills — tell us your field, get the top 3 skills to learn this year and fresh discoveries in it (Sarvam 105B) |
+| `/plan` | Learning plan — give a skill and your schedule, get a five-step roadmap, a calendar of study days and an email reminder (Sarvam 105B; email via Resend, `RESEND_API_KEY`) |
 | `/chant` | Chant — type a sentence you want to remember and get a short chant you can play (Sarvam 105B + Bulbul) |
 | `/tour` | Audio tour — an eight-stop narrated guide to using the site, in English and 10 Indian languages (Mayura + Bulbul) |
 | `/dashboard` | Your game scores with an accuracy bar chart and a donut chart of questions tried, plus what to revise next (Sarvam Prism) |

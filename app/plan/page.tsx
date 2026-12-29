@@ -49,6 +49,10 @@ export default function PlanPage() {
   const [done, setDone] = useState<Record<string, boolean>>({});
   const [monthOffset, setMonthOffset] = useState(0);
   const [selected, setSelected] = useState<string | null>(null);
+  const [email, setEmail] = useState("");
+  const [remDate, setRemDate] = useState("");
+  const [remTime, setRemTime] = useState("08:00");
+  const [remStatus, setRemStatus] = useState("");
 
   useEffect(() => {
     try {
@@ -108,6 +112,43 @@ export default function PlanPage() {
   const sel = selected ? sessionByDate.get(selected) : undefined;
   const selMilestone = sel && plan ? plan.milestones[sel.milestone] : null;
   const doneCount = sessions.filter((s) => done[s.date]).length;
+
+  useEffect(() => {
+    if (!plan || remDate) return;
+    const next = sessions.find((s) => !done[s.date]) ?? sessions[0];
+    if (next) setRemDate(next.date);
+  }, [plan, sessions, done, remDate]);
+
+  async function setReminder() {
+    if (!plan) return;
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+      setRemStatus("Type your email first.");
+      return;
+    }
+    if (!remDate) {
+      setRemStatus("Pick a date for the reminder.");
+      return;
+    }
+    setRemStatus("Sending…");
+    try {
+      const res = await fetch("/api/reminder", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          email: email.trim(),
+          skill: skill.trim() || plan.title,
+          date: remDate,
+          time: remTime,
+          title: `Kuśalatā: practise ${skill.trim() || plan.title}`,
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error ?? "failed");
+      setRemStatus("Reminder sent — check your inbox for the calendar invite.");
+    } catch (err) {
+      setRemStatus("Could not send: " + (err instanceof Error ? err.message : "unknown error"));
+    }
+  }
 
   function toggleDone(date: string) {
     setDone((prev) => {
@@ -281,6 +322,55 @@ export default function PlanPage() {
                   Tap a highlighted day to see what to study that day, then mark it done.
                 </p>
               )}
+
+              <div className="divider">
+                <span>REMIND ME BY EMAIL</span>
+              </div>
+
+              <div className="skill-card while-card">
+                <h2>Get an email alarm for your next session</h2>
+                <p className="muted">
+                  Pick a date and time — we email you a calendar invite that rings at that moment.
+                </p>
+
+                <div className="reminder-row">
+                  <input
+                    type="email"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    placeholder="you@example.com"
+                    aria-label="Email address"
+                  />
+                  <input
+                    type="date"
+                    value={remDate}
+                    onChange={(e) => setRemDate(e.target.value)}
+                    aria-label="Reminder date"
+                  />
+                  <input
+                    type="time"
+                    value={remTime}
+                    onChange={(e) => setRemTime(e.target.value)}
+                    aria-label="Reminder time"
+                  />
+                  <button
+                    className="primary"
+                    onClick={setReminder}
+                    disabled={remStatus === "Sending…"}
+                  >
+                    {remStatus === "Sending…" ? "Sending…" : "Set reminder"}
+                  </button>
+                </div>
+
+                {remStatus && remStatus !== "Sending…" && <p className="muted">{remStatus}</p>}
+
+                <a
+                  className="button-link"
+                  href={`/api/reminder?skill=${encodeURIComponent(skill.trim() || plan.title)}&date=${remDate}&time=${remTime}`}
+                >
+                  Or download the calendar alarm (.ics)
+                </a>
+              </div>
             </>
           )}
         </section>

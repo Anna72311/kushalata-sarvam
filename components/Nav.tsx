@@ -4,7 +4,7 @@ import { useState } from "react";
 
 const LINKS = [
   { href: "/", label: "Home" },
-  { href: "/trends", label: "Skills 2026" },
+  { href: "/trends", label: "Popular skills" },
   { href: "/plan", label: "Learning plan" },
   { href: "/dashboard", label: "Dashboard" },
   { href: "/games", label: "Interactive Games" },
