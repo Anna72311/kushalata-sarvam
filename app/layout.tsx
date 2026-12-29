@@ -28,17 +28,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <LocaleProvider>
           {children}
-          <footer className="site-footer">
-          <div>
-            <b>कुशलता · Kuśalatā</b> — learn a new skill from what&apos;s changing in your life.
-          </div>
-          <div>
-            Sarvam Year-End Hackathon 2026 · Learn a New Skill ·{" "}
-            <a href="https://github.com/Anna72311/kushalata-sarvam" target="_blank" rel="noreferrer">
-              GitHub
-            </a>
-            </div>
-          </footer>
         </LocaleProvider>
       </body>
     </html>
