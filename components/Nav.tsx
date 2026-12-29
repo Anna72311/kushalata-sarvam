@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { LocaleSwitcher } from "@/components/LocaleProvider";
 
 const LINKS = [
   { href: "/", label: "Home" },
@@ -46,6 +47,7 @@ export default function Nav({ active }: { active: string }) {
       </nav>
 
       <div className="nav-right">
+        <LocaleSwitcher />
         <div className="avatar">A</div>
       </div>
     </header>

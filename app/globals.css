@@ -96,6 +96,10 @@ body {
   }
 
   .nav-right {
+    display: flex;
+  }
+
+  .nav-right .avatar {
     display: none;
   }
 
@@ -1112,6 +1116,10 @@ button:hover:not(:disabled) {
   }
 
   .nav-right {
+    display: flex;
+  }
+
+  .nav-right .avatar {
     display: none;
   }
 

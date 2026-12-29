@@ -89,4 +89,12 @@ scripts/smoke.mjs       key check from the terminal
 
 API routes: `/api/skill` (105B recommendation), `/api/guidebook` (105B pocket guidebook as a Word document), `/api/game/*`, `/api/tour` (translate + narrate a stop), `/api/say`, `/api/listen`, `/api/classify`, `/api/dictate`, `/api/document`, `/api/dashboard/next`.
 
-Live: https://kushalata.vercel.app 
+Live: https://kushalata.vercel.app
+
+## Website language
+
+The language picker in the top bar switches the whole interface to any of the 10 Indian languages.
+`components/LocaleProvider.tsx` walks the page text and translates each English string with
+**Sarvam-Translate** (`POST /api/translate`), then caches it in `localStorage` (`kushalata_tr_<lang>`),
+so every string is translated once per browser. Text the models already return in the learner's
+language (Indic script) is left untouched.

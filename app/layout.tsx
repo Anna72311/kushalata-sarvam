@@ -1,4 +1,5 @@
 import "./globals.css";
+import { LocaleProvider } from "@/components/LocaleProvider";
 
 export const metadata = {
   metadataBase: new URL("https://kushalata.vercel.app"),
@@ -25,8 +26,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body>
-        {children}
-        <footer className="site-footer">
+        <LocaleProvider>
+          {children}
+          <footer className="site-footer">
           <div>
             <b>कुशलता · Kuśalatā</b> — learn a new skill from what&apos;s changing in your life.
           </div>
@@ -35,8 +37,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <a href="https://github.com/Anna72311/kushalata-sarvam" target="_blank" rel="noreferrer">
               GitHub
             </a>
-          </div>
-        </footer>
+            </div>
+          </footer>
+        </LocaleProvider>
       </body>
     </html>
   );
