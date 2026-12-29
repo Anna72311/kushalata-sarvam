@@ -8,6 +8,7 @@ const LINKS = [
   { href: "/plan", label: "Learning plan" },
   { href: "/dashboard", label: "Dashboard" },
   { href: "/games", label: "Interactive Games" },
+  { href: "/tutor", label: "Voice tutor" },
   { href: "/chant", label: "Chant" },
   { href: "/tour", label: "Audio tour" },
 ];

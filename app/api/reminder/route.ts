@@ -71,9 +71,9 @@ export async function POST(req: Request) {
       return NextResponse.json(
         {
           error:
-            "Email is not set up yet. Add RESEND_API_KEY to the environment, or download the .ics alarm instead.",
+            "Email reminders are not switched on for this site yet. Use \"Send it from your email app\" to mail the reminder to yourself, or download the calendar alarm (.ics) — it rings at the time you pick.",
         },
-        { status: 501 },
+        { status: 503 },
       );
     }
 

@@ -82,6 +82,7 @@ scripts/smoke.mjs       key check from the terminal
 | `/games` | Five interactive games: Listen and pick, Complete the sentence, Match the pairs, Build the sentence, Final challenge |
 | `/trends` | Popular skills — tell us your field, get the top 3 skills to learn this year and fresh discoveries in it (Sarvam 105B) |
 | `/plan` | Learning plan — give a skill and your schedule, get a five-step roadmap, a calendar of study days and an email reminder (Sarvam 105B; email via Resend, `RESEND_API_KEY`) |
+| `/tutor` | Voice tutor — ask a question by voice; Saaras v4 hears it, Sarvam 105B answers, Bulbul v4 Flash speaks it (from the Sarvam cookbook tutor agent) |
 | `/chant` | Chant — type a sentence you want to remember and get a short chant you can play (Sarvam 105B + Bulbul) |
 | `/tour` | Audio tour — an eight-stop narrated guide to using the site, in English and 10 Indian languages (Mayura + Bulbul) |
 | `/dashboard` | Your game scores with an accuracy bar chart and a donut chart of questions tried, plus what to revise next (Sarvam Prism) |

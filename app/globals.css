@@ -1263,3 +1263,9 @@ button:active:not(:disabled) {
   flex: 1;
   min-width: 150px;
 }
+
+.reminder-links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}

@@ -144,7 +144,10 @@ export default function PlanPage() {
         }),
       });
       const data = await res.json();
-      if (!res.ok) throw new Error(data.error ?? "failed");
+      if (!res.ok) {
+        setRemStatus(data.error ?? "Could not send the reminder.");
+        return;
+      }
       setRemStatus("Reminder sent — check your inbox for the calendar invite.");
     } catch (err) {
       setRemStatus("Could not send: " + (err instanceof Error ? err.message : "unknown error"));
@@ -162,6 +165,13 @@ export default function PlanPage() {
       return next;
     });
   }
+
+  const reminderTitle = `Kuśalatā: practise ${skill.trim() || plan?.title || "your skill"}`;
+  const mailtoHref = `mailto:${encodeURIComponent(email.trim())}?subject=${encodeURIComponent(
+    reminderTitle,
+  )}&body=${encodeURIComponent(
+    `Reminder: ${reminderTitle} on ${remDate} at ${remTime}.\n\nOpen your Kuśalatā learning plan to continue.`,
+  )}`;
 
   return (
     <>
@@ -365,12 +375,17 @@ export default function PlanPage() {
 
                 {remStatus && remStatus !== "Sending…" && <p className="muted">{remStatus}</p>}
 
-                <a
-                  className="button-link"
-                  href={`/api/reminder?skill=${encodeURIComponent(skill.trim() || plan.title)}&date=${remDate}&time=${remTime}`}
-                >
-                  Or download the calendar alarm (.ics)
-                </a>
+                <div className="reminder-links">
+                  <a className="button-link" href={mailtoHref}>
+                    Send it from your email app
+                  </a>
+                  <a
+                    className="button-link"
+                    href={`/api/reminder?skill=${encodeURIComponent(skill.trim() || plan.title)}&date=${remDate}&time=${remTime}`}
+                  >
+                    Download the calendar alarm (.ics)
+                  </a>
+                </div>
               </div>
             </>
           )}
