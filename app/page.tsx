@@ -244,6 +244,35 @@ export default function Home() {
 
           {status === "Thinking…" ? <Loading text="Finding your skill…" /> : <div className="status">{status}</div>}
 
+          {plan && (
+            <>
+              <div className="divider"><span>YOUR 2026 SKILL</span></div>
+
+              <div className="skill-card">
+                <h2>◎ {plan.skill}</h2>
+                <p><b>Why:</b> {plan.why}</p>
+              </div>
+
+              <div className="fact-card">
+                <div className="tag">DID YOU KNOW</div>
+                <p>{plan.fact}</p>
+              </div>
+
+              {whileList.length > 0 && (
+                <>
+                  <div className="divider"><span>WHILE YOU&apos;RE THERE</span></div>
+                  {whileList.map((w, i) => (
+                    <div className="skill-card while-card" key={w.skill + i}>
+                      <h2>✦ {w.skill}</h2>
+                      <p><b>Why:</b> {w.why}</p>
+                      {w.fact && <p className="muted">{w.fact}</p>}
+                    </div>
+                  ))}
+                </>
+              )}
+            </>
+          )}
+
           <ol className="steps-strip">
             <li>
               <span className="steps-num">1</span>
@@ -308,31 +337,6 @@ export default function Home() {
 
           {plan && (
             <>
-              <div className="divider"><span>YOUR 2026 SKILL</span></div>
-
-              <div className="skill-card">
-                <h2>◎ {plan.skill}</h2>
-                <p><b>Why:</b> {plan.why}</p>
-              </div>
-
-              <div className="fact-card">
-                <div className="tag">DID YOU KNOW</div>
-                <p>{plan.fact}</p>
-              </div>
-
-              {whileList.length > 0 && (
-                <>
-                  <div className="divider"><span>WHILE YOU&apos;RE THERE</span></div>
-                  {whileList.map((w, i) => (
-                    <div className="skill-card while-card" key={w.skill + i}>
-                      <h2>✦ {w.skill}</h2>
-                      <p><b>Why:</b> {w.why}</p>
-                      {w.fact && <p className="muted">{w.fact}</p>}
-                    </div>
-                  ))}
-                </>
-              )}
-
               <div className="divider"><span>TAKE IT WITH YOU</span></div>
 
               <div className="skill-card">
