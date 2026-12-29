@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { parseModelJson } from "@/lib/json";
 import { chat, textToSpeech } from "@/lib/sarvam";
 
 export const runtime = "nodejs";
@@ -16,12 +17,6 @@ const LANG_NAMES: Record<string, string> = {
   "od-IN": "Odia",
 };
 
-function parseJson(text: string) {
-  const cleaned = text.replace(/^```(?:json)?/i, "").replace(/```$/, "").trim();
-  const start = cleaned.indexOf("{");
-  const end = cleaned.lastIndexOf("}");
-  return JSON.parse(start >= 0 && end > start ? cleaned.slice(start, end + 1) : cleaned);
-}
 
 export async function POST(req: Request) {
   try {
@@ -40,7 +35,7 @@ Reply with JSON only, no markdown fences, in exactly this shape:
       ],
       500,
     );
-    const q = parseJson(raw);
+    const q = parseModelJson(raw);
     if (!q.sentence || !q.answer) throw new Error("Model returned no sentence");
 
     // Bulbul — reads the sentence with the blank as a pause

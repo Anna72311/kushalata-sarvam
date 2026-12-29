@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { parseModelJson } from "@/lib/json";
 import { chat } from "@/lib/sarvam";
 
 export const runtime = "nodejs";
@@ -18,18 +19,6 @@ Rules:
 - Simple English, written for a beginner.
 - Make the milestones specific to this skill.`;
 
-function parseJson(text: string) {
-  const cleaned = text.replace(/^```(?:json)?/i, "").replace(/```$/, "").trim();
-  if (!cleaned) throw new Error("Model returned an empty response");
-  const start = cleaned.indexOf("{");
-  const end = cleaned.lastIndexOf("}");
-  const candidate = start >= 0 && end > start ? cleaned.slice(start, end + 1) : cleaned;
-  try {
-    return JSON.parse(candidate);
-  } catch {
-    throw new Error(`Model reply was not valid JSON (len ${cleaned.length}): ${cleaned.slice(0, 200)}`);
-  }
-}
 
 export async function POST(req: Request) {
   try {
@@ -47,9 +36,9 @@ export async function POST(req: Request) {
           content: `Skill: ${skill}\nTime: ${minutes} minutes a day, ${daysPerWeek} days a week, for ${weeks} weeks.`,
         },
       ],
-      900,
+      2500,
     );
-    const data = parseJson(raw);
+    const data = parseModelJson(raw);
 
     const milestones = Array.isArray(data.milestones)
       ? data.milestones.slice(0, 5).map((m: { title?: unknown; points?: unknown }) => ({

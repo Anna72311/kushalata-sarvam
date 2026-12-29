@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { parseModelJson } from "@/lib/json";
 import { Document, HeadingLevel, Packer, Paragraph, TextRun } from "docx";
 import { chat } from "@/lib/sarvam";
 
@@ -30,12 +31,6 @@ type Phrase = { native: string; english: string; say?: string };
 type Section = { title: string; phrases: Phrase[] };
 type Guide = { title?: string; language?: string; sections?: Section[] };
 
-function parseJson(text: string) {
-  const cleaned = text.replace(/^```(?:json)?/i, "").replace(/```$/, "").trim();
-  const start = cleaned.indexOf("{");
-  const end = cleaned.lastIndexOf("}");
-  return JSON.parse(start >= 0 && end > start ? cleaned.slice(start, end + 1) : cleaned);
-}
 
 export async function POST(req: Request) {
   try {
@@ -52,7 +47,7 @@ export async function POST(req: Request) {
       ],
       3000,
     );
-    const guide = parseJson(raw) as Guide;
+    const guide = parseModelJson(raw) as Guide;
 
     const children: Paragraph[] = [
       new Paragraph({ text: guide.title || `Guidebook: ${skill}`, heading: HeadingLevel.TITLE }),

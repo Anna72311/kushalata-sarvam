@@ -18,7 +18,7 @@ function ymd(d: Date) {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 }
 
-function buildSessions(start: Date, weeks: number, daysPerWeek: number): Session[] {
+function buildSessions(start: Date, weeks: number, daysPerWeek: number, milestoneCount = 5): Session[] {
   const study =
     daysPerWeek >= 7 ? [0, 1, 2, 3, 4, 5, 6] : daysPerWeek >= 5 ? [1, 2, 3, 4, 5] : [1, 3, 5];
   const total = weeks * daysPerWeek;
@@ -31,7 +31,7 @@ function buildSessions(start: Date, weeks: number, daysPerWeek: number): Session
       sessions.push({
         date: ymd(d),
         index: sessions.length,
-        milestone: Math.min(4, Math.floor((sessions.length * 5) / total)),
+        milestone: Math.min(milestoneCount - 1, Math.floor((sessions.length * milestoneCount) / total)),
       });
     }
     d.setDate(d.getDate() + 1);
@@ -66,7 +66,8 @@ export default function PlanPage() {
   }, []);
 
   const sessions = useMemo(
-    () => (plan ? buildSessions(new Date(), weeks, daysPerWeek) : []),
+    () =>
+      plan ? buildSessions(new Date(), weeks, daysPerWeek, Math.max(1, plan.milestones.length)) : [],
     [plan, weeks, daysPerWeek],
   );
 
@@ -286,7 +287,7 @@ export default function PlanPage() {
                         className={cls}
                         disabled={!s}
                         onClick={() => s && setSelected(date)}
-                        title={s ? `Session ${s.index + 1} · ${plan.milestones[s.milestone].title}` : undefined}
+                        title={s ? `Session ${s.index + 1} · ${plan.milestones[s.milestone]?.title ?? ""}` : undefined}
                       >
                         {Number(date.slice(-2))}
                       </button>

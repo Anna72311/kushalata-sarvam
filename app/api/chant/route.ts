@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { parseModelJson } from "@/lib/json";
 import { chat, textToSpeech } from "@/lib/sarvam";
 
 export const runtime = "nodejs";
@@ -25,18 +26,6 @@ Reply with JSON only, no markdown fences, in exactly this shape:
 Rules: 4 to 6 short lines; lines rhyme in pairs (AABB); simple everyday words; keep the meaning of the user's sentence; no emoji.`;
 }
 
-function parseJson(text: string) {
-  const cleaned = text.replace(/^```(?:json)?/i, "").replace(/```$/, "").trim();
-  if (!cleaned) throw new Error("Model returned an empty response");
-  const start = cleaned.indexOf("{");
-  const end = cleaned.lastIndexOf("}");
-  const candidate = start >= 0 && end > start ? cleaned.slice(start, end + 1) : cleaned;
-  try {
-    return JSON.parse(candidate);
-  } catch {
-    throw new Error(`Model reply was not valid JSON (len ${cleaned.length}): ${cleaned.slice(0, 200)}`);
-  }
-}
 
 export async function POST(req: Request) {
   try {
@@ -52,9 +41,9 @@ export async function POST(req: Request) {
         { role: "system", content: systemPrompt(langName) },
         { role: "user", content: topic },
       ],
-      700,
+      1200,
     );
-    const chant = parseJson(raw);
+    const chant = parseModelJson(raw);
     const lines: string[] = Array.isArray(chant.lines)
       ? chant.lines.map((l: unknown) => String(l)).slice(0, 6)
       : [];

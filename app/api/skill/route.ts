@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { parseModelJson } from "@/lib/json";
 import { chat } from "@/lib/sarvam";
 
 export const runtime = "nodejs";
@@ -19,18 +20,6 @@ Reply with JSON only, no markdown fences, in exactly this shape:
 }
 "while" lists 3 hands-on local skills of the destination (craft, food, festival, dance or trade), not a language.`;
 
-function parseJson(text: string) {
-  const cleaned = text.replace(/^```(?:json)?/i, "").replace(/```$/, "").trim();
-  if (!cleaned) throw new Error("Model returned an empty response");
-  const start = cleaned.indexOf("{");
-  const end = cleaned.lastIndexOf("}");
-  const candidate = start >= 0 && end > start ? cleaned.slice(start, end + 1) : cleaned;
-  try {
-    return JSON.parse(candidate);
-  } catch {
-    throw new Error(`Model reply was not valid JSON (len ${cleaned.length}): ${cleaned.slice(0, 200)}`);
-  }
-}
 
 export async function POST(req: Request) {
   try {
@@ -44,7 +33,7 @@ export async function POST(req: Request) {
       { role: "system", content: SYSTEM },
       { role: "user", content: situation },
     ], 2500);
-    const plan = parseJson(raw);
+    const plan = parseModelJson(raw);
 
     return NextResponse.json(plan);
   } catch (err) {

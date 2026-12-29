@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { parseModelJson } from "@/lib/json";
 import { chat } from "@/lib/sarvam";
 
 export const runtime = "nodejs";
@@ -20,18 +21,6 @@ Rules:
 - Use real, widely reported developments from 2024-2026. Never invent a name, a date or a number.
 - Write for a student: simple words, no jargon.`;
 
-function parseJson(text: string) {
-  const cleaned = text.replace(/^```(?:json)?/i, "").replace(/```$/, "").trim();
-  if (!cleaned) throw new Error("Model returned an empty response");
-  const start = cleaned.indexOf("{");
-  const end = cleaned.lastIndexOf("}");
-  const candidate = start >= 0 && end > start ? cleaned.slice(start, end + 1) : cleaned;
-  try {
-    return JSON.parse(candidate);
-  } catch {
-    throw new Error(`Model reply was not valid JSON (len ${cleaned.length}): ${cleaned.slice(0, 200)}`);
-  }
-}
 
 export async function POST(req: Request) {
   try {
@@ -46,9 +35,9 @@ export async function POST(req: Request) {
         { role: "system", content: SYSTEM },
         { role: "user", content: about },
       ],
-      900,
+      1500,
     );
-    const data = parseJson(raw);
+    const data = parseModelJson(raw);
 
     const skills = Array.isArray(data.skills)
       ? data.skills.slice(0, 3).map((s: { skill?: unknown; why?: unknown }) => ({
